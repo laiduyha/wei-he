@@ -1,0 +1,1 @@
+bundler exec jekyll clean && bundler exec jekyll serve --port 4500
