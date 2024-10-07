@@ -43,6 +43,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1883 (17 tuổi) - Pháp chiếm Hà Nội và các tỉnh Bắc Kỳ
 * 1885 (19 tuổi) - Lập Sĩ tử Cần Vương đội nhưng thất bại; Ở nhà dạy học, săn sóc bịnh cha trong 9 năm
 
+### <a href="/pbc-buoi-dau">Kỳ 2: Buổi đầu</a>
 * 1896 (29 tuổi) - Vào Huế dạy học; Tạo liên kết với các chí sĩ yêu nước
 * 1903 (36 tuổi) - Tìm đường khởi nghĩa; Tôn Kỳ Ngoại Hầu Cường Để làm minh chủ
 * 1904 (37 tuổi) - Viết *"Lưu Cầu Huyết Lệ Tân Thư"* 
