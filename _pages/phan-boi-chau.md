@@ -48,6 +48,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1903 (36 tuổi) - Tìm đường khởi nghĩa; Tôn Kỳ Ngoại Hầu Cường Để làm minh chủ
 * 1904 (37 tuổi) - Viết *"Lưu Cầu Huyết Lệ Tân Thư"* 
 
+### <a href="/pbc-chien-tranh-nga-nhat">Kỳ 3: Chiến tranh Nga - Nhật</a>
 * 1904 (37 tuổi) - Lập Duy Tân Hội
 * 1905 (38 tuổi) - Nhật thắng Nga; Được hội đề cử đi Nhật để xin viện trợ
 
