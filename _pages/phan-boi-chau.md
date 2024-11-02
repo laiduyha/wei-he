@@ -56,6 +56,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 ### <a href="/pbc-xuat-duong">Kỳ 4: Xuất dương</a>
 * 1905 (38 tuổi) - Lần đầu xuất dương
 
+### <a href="/pbc-gap-luong-khai-sieu-va-cac-chinh-khach-nhat">Kỳ 5: Gặp Lương Khải Siêu và các chính khách Nhật</a>
 * 1905 (38 tuổi) - Gặp Lương Khải Siêu
 * 1905 (38 tuổi) - Gặp các chính khách của Nhật Bản
 
