@@ -60,6 +60,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1905 (38 tuổi) - Gặp Lương Khải Siêu
 * 1905 (38 tuổi) - Gặp các chính khách của Nhật Bản
 
+### <a href="/pbc-ho-hao-sang-nhat">Kỳ 6: Hô hào thanh niên sang Nhật</a>
 * 1906 (39 tuổi) - Gặp Tôn Trung Sơn
 * 1906 (39 tuổi) - Thu xếp cho lứa du học sinh đầu tiên sang Nhật học
 
