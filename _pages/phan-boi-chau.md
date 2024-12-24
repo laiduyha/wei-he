@@ -79,6 +79,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 ### <a href="/pbc-nuong-nau">Kỳ 10: Nương náu</a>
 * 1911 (44 tuổi) - Qua Thái nương náu
 
+### <a href="/pbc-viet-nam-quang-phuc-hoi">Kỳ 11: Lập Việt Nam Quang Phục Hội</a>
 * 1912 (45 tuổi) - Lập *"Việt Nam Quang Phục Hội"*
 
 * 1912 (45 tuổi) - Tiến hành bạo động
