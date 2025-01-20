@@ -86,6 +86,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1912 (45 tuổi) - Tiến hành bạo động
 * 1913 (46 tuổi) - Bị bắt ở Quảng Châu
 
+### <a href="/pbc-the-chien-thu-i">Kỳ 13: Thế chiến thứ I</a>
 * 1913 (46 tuổi) - Bị bắt ở Quảng Châu
 * 1914 (47 tuổi) - Thế chiến thứ I nổ ra (Pháp-Đức gây chiến)
 * 1915 (48 tuổi) - Giao thiệp với Đức-Áo
