@@ -92,6 +92,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1915 (48 tuổi) - Giao thiệp với Đức-Áo
 * 1917 (49 tuổi) - Được thả khỏi tù tìm đường về nước
 
+### <a href="/pbc-lan-loi-sau-the-chien">Kỳ 14: Lăn lộn sau thế chiến</a>
 * 1918 (50 tuổi) - Thế chiến kết thúc, Pháp thắng Đức thua.
 * 1920 (52 tuổi) - Giao thiệp với Đảng Cộng Sản Nga
 
