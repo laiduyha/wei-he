@@ -96,6 +96,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1918 (50 tuổi) - Thế chiến kết thúc, Pháp thắng Đức thua.
 * 1920 (52 tuổi) - Giao thiệp với Đảng Cộng Sản Nga
 
+### <a href="/pbc-nhung-ngay-cuoi-o-nuoc-ngoai">Kỳ 15: Những ngày cuối ở nước ngoài</a>
 * 1922 (54 tuổi) - Về Hàng Châu làm nghề viết báo
 * 1924 (56 tuổi) - Cải tổ *"Việt Nam Quang Phục Hội"* thành *"Việt Nam Quốc Dân Đảng"*
 * 1925 (57 tuổi) - Bị mật thám Pháp bắt ở Thượng Hải
