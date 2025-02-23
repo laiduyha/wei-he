@@ -103,3 +103,4 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 
 ## Ngoại truyện
 ### <a href="/pbc-thu-gui-cu-tay-ho">Ngoại truyện: Thư gửi cụ Tây Hồ</a>
+### <a href="/pbc-phap-viet-de-hue">Ngoại truyện: Pháp - Việt đề huề chính kiến thư</a>
