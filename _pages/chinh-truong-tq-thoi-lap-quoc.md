@@ -29,3 +29,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-van-co-mao-tuong">Kỳ 1: Ván cờ Mao - Tưởng</a>
 
+### <a href="/dcstq-dai-hoi-lan-thu-nhat-quoc-dan-dang">Kỳ 2: Đại hội lần thứ nhất Quốc Dân Đảng</a>
+
