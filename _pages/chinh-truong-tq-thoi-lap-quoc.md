@@ -31,3 +31,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-dai-hoi-lan-thu-nhat-quoc-dan-dang">Kỳ 2: Đại hội lần thứ nhất Quốc Dân Đảng</a>
 
+### <a href="/dcstq-van-ly-truong-chinh">Kỳ 3: Vạn lý Trường chinh</a>
+
