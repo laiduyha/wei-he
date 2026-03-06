@@ -33,3 +33,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-van-ly-truong-chinh">Kỳ 3: Vạn lý Trường chinh</a>
 
+### <a href="/dcstq-nuoc-co-mat-su">Kỳ 4: Nước cờ mật sứ</a>
+
