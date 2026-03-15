@@ -35,3 +35,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-nuoc-co-mat-su">Kỳ 4: Nước cờ mật sứ</a>
 
+### <a href="/dcstq-dau-tri-o-tay-an">Kỳ 5: Đấu trí ở Tây An</a>
+
