@@ -37,3 +37,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-dau-tri-o-tay-an">Kỳ 5: Đấu trí ở Tây An</a>
 
+### <a href="/dcstq-hop-tac-lan-hai">Kỳ 6: Hợp tác lần hai – Tưởng Giới Thạch diễn kịch</a>
+
