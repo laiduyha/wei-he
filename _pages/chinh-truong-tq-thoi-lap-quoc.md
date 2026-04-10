@@ -39,3 +39,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-hop-tac-lan-hai">Kỳ 6: Hợp tác lần hai – Tưởng Giới Thạch diễn kịch</a>
 
+### <a href="/dcstq-may-mu-van-vu">Kỳ 7: Mây mù vần vũ</a>
+
