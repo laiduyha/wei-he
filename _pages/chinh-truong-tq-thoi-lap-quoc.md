@@ -41,3 +41,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-may-mu-van-vu">Kỳ 7: Mây mù vần vũ</a>
 
+## Phần 2: Đặng Tiểu Bình ba lần vào ra Trung Nam Hải
+
+### <a href="/dcstq-vao-trung-nam-hai">Kỳ 8: Vào Trung Nam Hải</a>
+
