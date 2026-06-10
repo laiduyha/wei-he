@@ -49,3 +49,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-na-phao-vao-bo-tu-lenh">Kỳ 10: Nã pháo vào Bộ Tư lệnh</a>
 
+### <a href="/dcstq-mao-moi-quan-su">Kỳ 11: Mao mời quân sư</a>
+
