@@ -51,3 +51,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-mao-moi-quan-su">Kỳ 11: Mao mời quân sư</a>
 
+### <a href="/dcstq-cong-ty-gang-thep">Kỳ 12: Công ty gang thép</a>
+
