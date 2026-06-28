@@ -53,3 +53,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-cong-ty-gang-thep">Kỳ 12: Công ty gang thép</a>
 
+### <a href="/dcstq-lan-thu-ba-tro-lai">Kỳ 13: Lần thứ ba trở lại</a>
+
