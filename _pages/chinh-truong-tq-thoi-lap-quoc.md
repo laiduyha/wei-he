@@ -55,3 +55,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-lan-thu-ba-tro-lai">Kỳ 13: Lần thứ ba trở lại</a>
 
+### <a href="/dcstq-dang-tieu-binh-di-nhat">Ngoại truyện: Đặng Tiểu Bình đi Nhật và Singapore</a>
+
