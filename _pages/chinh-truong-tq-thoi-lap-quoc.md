@@ -57,3 +57,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-dang-tieu-binh-di-nhat">Ngoại truyện: Đặng Tiểu Bình đi Nhật và Singapore</a>
 
+## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
+
+### <a href="/dcstq-khong-phai-chu-soai">Kỳ 14: Không phải chủ soái</a>
+
