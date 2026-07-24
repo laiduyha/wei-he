@@ -61,3 +61,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-khong-phai-chu-soai">Kỳ 14: Không phải chủ soái</a>
 
+### <a href="/dcstq-uong-thay">Kỳ 15: Uống thay</a>
+
