@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/01/14/ly-quang-dieu-ve-dna-va-vn/">
 Lee Kuan Yew (2013). "Southeast Asia", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 159-203.
 </a>
+</cite>
 
 Nhiều người giành nhiều hy vọng cho Việt Nam khi họ quyết định áp dụng cải cách thị trường tự do trong những năm 1980, vài năm sau khi Trung Quốc có động thái tương tự. Đổi Mới, hay "thay đổi sang điều mới" như cách gọi cải cách trong tiếng Việt, đã bắt đầu đầy hứng khởi. Trong số những bước đi đầu tiên đất nước này thực hiện tách biệt khỏi chủ nghĩa xã hội là trả lại quyền kiểm soát những mảnh ruộng mênh mông đã bị tập thể hóa cho các nông dân. Điều này dẫn tới sự gia tăng mạnh sản lượng nông nghiệp trong vòng vài năm. Nhiều người cả trong và ngoài nước đã nghĩ rằng Việt Nam đang đi đúng hướng. Quả thực khi cả thế giới thấy rõ sự mở cửa của Trung Quôc là một thành công kinh tế không thể tin được thì những ai không quan sát kỹ Việt Nam cũng bắt đầu cho rằng chương trình cải cách của họ cũng sẽ đi theo quỹ đạo tương tự.
 {: .text-justify}

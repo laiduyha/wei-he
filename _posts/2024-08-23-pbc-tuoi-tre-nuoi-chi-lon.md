@@ -12,10 +12,10 @@ parent:
 >  \
 > Các thí sinh nhận đề rồi cắm cúi làm bài hồi lâu thì Phan mới đến. Chánh chủ khảo gốc Quảng Nam cho Phan vào, nhưng buộc Phan nhận đề thi riêng.\
 >  \
-> Tiết cuối xuân, trông thấy cây mai bên hiên chỉ còn lưa thưa dăm đoá, quan Hoàng Giáp liền ra đề: "Hoa khai bất cập xuân" 花开不及春 (Hoa nở không kịp mùa xuân). Đề thi ngụ ý phê bình tội trễ tràng của chàng trai huyện Nam Đàn nổi tiếng thông minh. Phan nhoẻn cười, nhanh nhẹn phóng bút 4 dòng trên. Liếc mắt, Phạm Hoàng Giáp sững sờ, bảo Phan: "Khỏi làm bài nữa. Chỉ cần 4 dòng mở đầu thế này dư sức đỗ đầu xứ rồi."
+> Tiết cuối xuân, trông thấy cây mai bên hiên chỉ còn lưa thưa dăm đoá, quan Hoàng Giáp liền ra đề: "Hoa khai bất cập xuân" 花開不及春 (Hoa nở không kịp mùa xuân). Đề thi ngụ ý phê bình tội trễ tràng của chàng trai huyện Nam Đàn nổi tiếng thông minh. Phan nhoẻn cười, nhanh nhẹn phóng bút 4 dòng trên. Liếc mắt, Phạm Hoàng Giáp sững sờ, bảo Phan: "Khỏi làm bài nữa. Chỉ cần 4 dòng mở đầu thế này dư sức đỗ đầu xứ rồi."
 {: .notice--info .text-justify}
 
-> **花开不及春 – 潘佩珠**\
+> **花開不及春 – 潘佩珠**\
 > *Hoa khai bất cập xuân*\
 >  \
 > 東皇曾酌眼,\

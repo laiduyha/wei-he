@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/01/14/ly-quang-dieu-ve-dna-va-vn/">
 Lee Kuan Yew (2013). "Southeast Asia", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 159-203.
 </a>
+</cite>
 
 Sự phát triển quan trọng nhất trong nền chính trị Indonesia kể từ cuối thời kỳ cầm quyền của Tổng thống Suharto là một sự phát triển không ấn tượng một cách đáng ngạc nhiên. Nó không liên quan đến các cuộc biểu tình đường phố ồn ào kêu gọi những thay đổi sâu rộng hay các kế hoạch táo bạo của chính phủ để thay đổi nền kinh tế đất nước. Bạn không thể tạo ra một bom tấn Hollywood từ điều đó. Tuy nhiên, tôi tin rằng các sử gia, những người nhìn lại nhiều năm trước, sẽ nhận ra bản chất rất quan trọng của nó. Sự phát triển mà tôi đang đề cập đến chính là sự khu vực hóa, còn được gọi là sự phân quyền (hay phi tập trung hóa – NHĐ).
 {: .text-justify}

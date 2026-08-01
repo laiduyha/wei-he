@@ -15,6 +15,7 @@ parent:
 <a target="_blank" href="https://www.baike.com/wikiid/5644319668872120399">
 龙国屏《登山听泉》- Long Quốc Bình《Lên Núi Nghe Nguồn》
 </a>
+</cite>
 
 Thiền sư Đạo Thụ xây dựng một ngôi chùa, gần một *"miếu quán"* của một đạo sĩ. Đạo sĩ ngứa mắt vì ngôi chùa bên cạnh nên hằng ngày đều dùng pháp thuật gọi một số yêu ma quỷ quái đến gây rối với chúng tăng. Hôm thì mưa to gió lớn, hôm thì đom đóm lập lòe... để dọa chúng tăng sợ hãi bỏ đi.
 {: .text-justify}
@@ -41,6 +42,7 @@ Người lại hỏi:
 {: .notice .text-justify}
 
 Thiền sư trả lời:
+{: .text-justify}
 
 > Họ có (hữu) pháp thuật, nhưng hữu là hữu hạn, hữu tận, hữu lượng, hữu biên. Còn tôi không (vô) có pháp thuật. Vô là vô hạn, vô tận, vô lượng, vô biên.\
 >  \

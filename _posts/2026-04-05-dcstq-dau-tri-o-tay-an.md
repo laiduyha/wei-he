@@ -56,7 +56,7 @@ Tin sự biến Tây An lan đến Moscow, Stalin phản ứng ngay. Đối vớ
 > (3) Tranh thủ hòa bình giải quyết vấn đề Tây An, nhân cơ hội hợp tác với Tưởng Giới Thạch, khiến ông tán thành kháng Nhật, rồi tự động phóng thích.
 {: .notice--warning .text-justify}
 
-Stalin còn trực tiếp nhắn nhủ: *"Đảng Cộng sản Trung Quốc đầu tiên nên hiểu rằng: Tưởng Giới Thạch là kháng Nhật, nếu đảo Tưởng, tất yếu sẽ ra nội chiến và chỉ có lợi cho quân xâm lược Nhật."* Tiếp thu ý kiến này, ngày 21 Trung Cộng điện cho Chu Ân Lai: **"Nới rộng kích thước với Tưởng Giới Thạch!"**
+Stalin còn trực tiếp nhắn nhủ: *"Đảng Cộng sản Trung Quốc đầu tiên nên hiểu rằng: Tưởng Giới Thạch là kháng Nhật, nếu đảo Tưởng, tất yếu sẽ ra nội chiến và chỉ có lợi cho quân xâm lược Nhật."* Tiếp thu ý kiến này, ngày 21 Trung Cộng điện cho Chu Ân Lai: *"Nới rộng kích thước với Tưởng Giới Thạch!"*
 {: .text-justify}
 
 ## Chu Ân Lai – chủ trì thương lượng ở Tây An

@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
 </a>
+</cite>
 
 Khi châu Âu vực dậy từ đống hoang toàn của hai cuộc chiến tranh thế giới, ý tưởng về việc sát nhập châu Âu là rất tự nhiên. Chúng ta có một châu lục với các quốc gia sở hữu nhiều điểm chung. Tất cả họ đều đã trải qua thời kỳ Phục Hưng và thời kỳ Khai Sáng và kết quả để lại là một nền văn hóa châu Âu, một cách tư duy giống nhau về bản thân họ và về thế giới. Thiên Chúa Giáo là tôn giáo thống trị. Quay trở lại lịch sử, những quốc gia này đã cùng chia sẻ di sản từ những năm tháng của đế chế La Mã, điều này mang lại cho họ một sự đồng nhất nào đó trong cách tổ chức xã hội. Tuy nhiên, mặc cho tất cả các điểm chung đó, điều đáng chú ý ở thế kỷ 20 chính là sự bất đồng và chia rẽ giữa họ, vì họ bị dẫn dắt bởi những thiên thần tội lỗi để lâm vào những cuộc chiến tàn bạo, kéo dài, giết hại lẫn nhau, để lại hậu quả là hàng triệu người chết. Sau đó, hợp nhất trở thành sứ mệnh trung tâm của những nhà lãnh đạo châu Âu. Điều này thể hiện hy vọng tột cùng cho một nền hòa bình lâu dài. Cách rõ ràng nhất để thực hiện điều này là các quốc gia phát triển dựa trên những điểm tương đồng, bỏ qua một bên những khác biệt và ràng buộc vận mệnh dân tộc lại gần nhau hơn để họ không bao giờ phải chịu đựng những hệ quả kinh hoàng mà có thể nói là do chính họ gây nên.
 {: .text-justify}
@@ -88,7 +89,7 @@ Những điều này tạo nên sự khác biệt. Nếu người Anh để lạ
 **Hỏi:** *Ông có tin rằng họ cần các biện pháp thắt lưng buộc bụng?*
 {: .text-justify}
 
-**Đáp:** Tôi không nghĩ rằng các nhà lãnh đạo có lí trí của Pháp và Đức sẽ ủng hộ một động thái không hợp lòng dân và đi ra tranh cử nếu họ không tin tưởng một cách sâu sắc rằng động thái đó là cần thiết. Pháp đã lựa chọn thay đổi, Đức thì không. Người Đức ủng hộ mạnh mẽ Angela Merkel. Tôi không nghĩ Tổng thống Francois Hollande sắp sửa thay đổi quan điểm của bà Merkel. Người Pháp chỉ là chọn phương pháp dễ dàng hơn.
+**Đáp:** Tôi không nghĩ rằng các nhà lãnh đạo có lý trí của Pháp và Đức sẽ ủng hộ một động thái không hợp lòng dân và đi ra tranh cử nếu họ không tin tưởng một cách sâu sắc rằng động thái đó là cần thiết. Pháp đã lựa chọn thay đổi, Đức thì không. Người Đức ủng hộ mạnh mẽ Angela Merkel. Tôi không nghĩ Tổng thống Francois Hollande sắp sửa thay đổi quan điểm của bà Merkel. Người Pháp chỉ là chọn phương pháp dễ dàng hơn.
 {: .text-justify}
 
 **Hỏi:** *Có các chuyên gia, đặc biệt đến từ Mỹ, đã cho rằng thắt lưng buộc bụng là giải pháp tồi tệ nhất có thể trong lúc khủng hoảng, và trong khi điều này cần trong dài hạn, thì tăng trưởng là thứ cần trong ngắn hạn để kích thích nền kinh tế. Ông ủng hộ lập luận nào?*
