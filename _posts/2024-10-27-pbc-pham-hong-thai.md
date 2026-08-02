@@ -15,7 +15,10 @@ Chân dung Phạm Hồng Thái trong hồ sơ "Attentat de Shameem 19 Juin 1924"
 </a>
 </cite>
 
-Ngày 19 tháng 5, măm Giáp Tý (1924), tôi đang ngồi ở nhà biên tập, mở báo xem, thấy các báo Thượng Hải đăng những điện văn ở Quảng Đông gửi lại với hàng chữ viết to tướng.
+> Phần kể dưới đây là lời Phan Bội Châu trong *"Tự Phán"* (viết năm 1929, bản Việt văn của chính tác giả, Anh Minh, Huế, 1956); wei-he sửa chính tả, chia đoạn, thêm ảnh và chú thích ảnh.
+{: .notice--info .text-justify}
+
+Ngày 19 tháng 5, năm Giáp Tý (1924), tôi đang ngồi ở nhà biên tập, mở báo xem, thấy các báo Thượng Hải đăng những điện văn ở Quảng Đông gửi lại với hàng chữ viết to tướng.
 {: .text-justify}
 
 > Kinh thiên động địa chi ám sát... Việt Nam cách mạng đảng chi chá đạn thanh
@@ -39,7 +42,7 @@ Tuy nhiên bọn nó đề phòng càng chặt, thì bên này cũng ra công ph
 Thượng tuần tháng 5, năm Giáp Tý (1924), Merlin từ Nhật Bản về lại Hồng Kông, toan qua Quảng Đông để can thiệp vào việc Chính quyền tàng trữ đảng ta. Chiếc tàu của Merlin là tàu binh của Pháp, vậy nên giờ nào đi, giờ nào đến người ngoài không thể dò biết được. Thế mà cuối cùng bên ta cũng có được thông tin về hành trình này của Merlin và nó đến được tai của Phạm Hồng Thái.
 {: .text-justify}
 
-Phạm Hồng Thái lúc đầu xuất dương đã ngầm mang chí lớn, tự thề làm An Trọng Căn nước Việt. Một ngày tháng 3, ở Quảng Đông đã nghe được Merlin sắp đi tới nơi, lưỡi gươm ở trong vỏ đã thực sự muốn rút ra. Phạm quân lúc này cùng với người bạn kín là Lê Tản Anh cùng nhau tính việc hành thích. Một mặt thì lo bịt tai mắt bọn trinh thám, một mặt thì tranh thủ nhằm rình chụp thời cơ.
+Phạm Hồng Thái lúc đầu xuất dương đã ngầm mang chí lớn, tự thề làm An Trọng Căn nước Việt. [Trước đó,] một ngày tháng 3, ở Quảng Đông đã nghe được Merlin sắp đi tới nơi, lưỡi gươm ở trong vỏ đã thực sự muốn rút ra. Phạm quân lúc này cùng với người bạn kín là Lê Tản Anh cùng nhau tính việc hành thích. Một mặt thì lo bịt tai mắt bọn trinh thám, một mặt thì tranh thủ nhằm rình chụp thời cơ.
 {: .text-justify}
 
 May lúc đó có người đang làm giáo viên của trường sĩ quan Hoàng Phố, đảng nhân ta có người theo nhờ chế tạo thuốc súng, lựu đạn. Người ấy cũng vui lòng chế ra hai quả lựu đạn bằng trái quýt. Sau lại nhờ quan quân Trung Hoa mượn được hai khẩu súng lục, rồi giao lại hết cho Phạm quân.
@@ -64,13 +67,13 @@ Vị trí khách sạn Victoria (chữ X màu đỏ) trên phần tô giới Sa 
 </a>
 </cite>
 
-Đồng hồ vừa chỉ vào 6h tối, Lãnh Sự và kiều dân Pháp, nào trai nào gái bước vào tửu điếm. Phút chốc có một thanh niên trai tráng theo chân đến. Người ấy sắc mặc pha vàng trắng, mà dưới bóng đèn điện thì thấy hơi hồng hồng. Mui trên có râu ngắn, kiểu râu Tây, đi giày Tây, tay xách kẹp da Tây, đi thẳng từ cửa mà vào trong sảnh. Hai tên cảnh binh, vẫn là người Tây, cũng nhận lầm là người Pháp vào ăn tiệc. Bởi vì toàn thân trang phục và phong thái y hệt người Pháp, lính cảnh binh đều không chút nghi ngờ.
+Đồng hồ vừa chỉ vào 6h tối, Lãnh sự và kiều dân Pháp, nào trai nào gái bước vào tửu điếm. Phút chốc có một thanh niên trai tráng theo chân đến. Người ấy sắc mặt pha vàng trắng, mà dưới bóng đèn điện thì thấy hơi hồng hồng. Môi trên có râu ngắn, kiểu râu Tây, đi giày Tây, tay xách kẹp da Tây, đi thẳng từ cửa mà vào trong sảnh. Hai tên cảnh binh, vẫn là người Tây, cũng nhận lầm là người Pháp vào ăn tiệc. Bởi vì toàn thân trang phục và phong thái y hệt người Pháp, lính cảnh binh đều không chút nghi ngờ.
 {: .text-justify}
 
 Đồng hồ đánh 7h vừa dứt, dao kèm thìa muỗng ở trên bàn bắt đầu có tiếng lanh canh, mà trên bàn ăn lúc này bỗng nghe tiếng *"đùng"*! Ngói gạch nhà lầu rung rạo rạo! Người Pháp hai bên bàn ăn bị nổ chết bốn người: một là vợ chồng quan chức Lãnh sự Pháp, hai là vợ chồng trưởng ngân hàng Pháp. Cả hai người nữa bị trọng thương là Viện trưởng Quốc Y Viện và một tùy viên, cũng mấy ngày sau thì chết.
 {: .text-justify}
 
-Khi lựu đạn đã bùng ra, cảnh binh Anh, Pháp và thủy binh trên tàu chạy tứ tung bắt người đánh bon. Lúc đó Phạm tiên sinh không muốn chết trong tay người Pháp nên chạy ra cửa cầu. Nhưng vì cảnh binh đã đón tận trước mặt, phải chạy quay lại bờ sông. Cảnh binh đuổi theo rất sát, liền rút súng lục trong túi ra, nhằm vào cảnh binh bắn hai phát, sau rồi gieo mình xuống sông Châu Giang.
+Khi lựu đạn đã bùng ra, cảnh binh Anh, Pháp và thủy binh trên tàu chạy tứ tung bắt người đánh bom. Lúc đó Phạm tiên sinh không muốn chết trong tay người Pháp nên chạy ra cửa cầu. Nhưng vì cảnh binh đã đón tận trước mặt, phải chạy quay lại bờ sông. Cảnh binh đuổi theo rất sát, liền rút súng lục trong túi ra, nhằm vào cảnh binh bắn hai phát, sau rồi gieo mình xuống sông Châu Giang.
 {: .text-justify}
 
 Nguyên vì việc này mà canh phòng sau đó càng cẩn mật, Merlin cuối cùng vẫn thoát nạn. Phạm liệt sĩ ở dưới chín suối chắc còn vỗ ngực thở dài! Nhưng vẫn phải gọi là thành công. Bởi vì mục đích của Đảng không cốt ở giết người, mà cố muốn đe dọa bọn cầm quyền chính trị. Nay đạt được việc này cũng coi là thành công rồi.
@@ -82,7 +85,7 @@ Sau việc ấy đã 5, 7 ngày, các báo Hoa, Dương đều tán dương rằ
 Vài tuần sau, Công sứ Pháp ở Bắc Kinh giao thiệp với Chính phủ Quảng Đông vài ba lần. Yêu cầu trục xuất người Việt Nam và bồi thường tổn hại. Lúc đó Tôn tiên sinh đang ở phủ Đại Nguyên Soái tỉnh Quảng Đông với Hồ Hán Dân làm tỉnh trưởng, trả lời rằng:
 {: .text-justify}
 
-> Ta chưa nghe nói có người Việt Nam nào ở đây. Nếu có nữa tất là người tốt, không ai là hung thủ. Toàn quyền Đông Dương đi lần này, kinh qua địa phận Quảng Đông, tất thẩy đều yên ổn như núi Thái Sơn. Vừa vào đến tô giới là quyền hạn của người Tây thì phát sinh tấn kịch nguy hiểm này. Đó là do bọn cảnh binh Anh Pháp bất lực, không thể chối từ được.\
+> Ta chưa nghe nói có người Việt Nam nào ở đây. Nếu có nữa tất là người tốt, không ai là hung thủ. Toàn quyền Đông Dương đi lần này, kinh qua địa phận Quảng Đông, tất thảy đều yên ổn như núi Thái Sơn. Vừa vào đến tô giới là quyền hạn của người Tây thì phát sinh tấn kịch nguy hiểm này. Đó là do bọn cảnh binh Anh Pháp bất lực, không thể chối từ được.\
 >  \
 > Từ đây về sau Chính phủ Pháp muốn cho những việc nguy hiểm đó không phát sinh nữa, nên cho phép cảnh binh Trung Hoa vào tô giới bảo hộ cho người quý quốc thì hay lắm.
 {: .notice .text-justify}
@@ -90,13 +93,14 @@ Vài tuần sau, Công sứ Pháp ở Bắc Kinh giao thiệp với Chính phủ
 Sau Phạm tiên sinh tuận quốc đã hai tháng, tức tháng 7 năm Giáp Tý (1924), việc Trung-Pháp giao thiệp xong rồi, tôi về Quảng Đông trồng cái bia tạm ở trước mộ liệt sĩ.
 {: .text-justify}
 
-Đến tháng 12 năm ấy, các lãnh tụ của *"Trung Quốc Quốc Dân Đảng"* như Liêu Trọng Khải, Uông Tinh Vệ muốn kỷ niệm Phạm liệt sĩ để biểu thị cảm tình người Trung Quốc với Đảng ta. Mới đem 3000$ giao cho người Đảng ta, dời mộ Phạm liệt sĩ cải táng nơi một hòn núi nhỏ trước Hoàng Hoa Cương. Hoàng Hoa Cương là một 72 liệt sĩ, vì cách mạng với Mãn Thanh mà đồng thời tuận quốc. Bây giờ hợp táng nơi này, đối diện thì là mộ tiên sinh, kiến trúc tráng vĩ, có dựng bia đình, chữ mặt bia có đề rằng:
+Đến tháng 12 năm ấy, các lãnh tụ của *"Trung Quốc Quốc Dân Đảng"* như Liêu Trọng Khải, Uông Tinh Vệ muốn kỷ niệm Phạm liệt sĩ để biểu thị cảm tình người Trung Quốc với Đảng ta. Mới đem 3000$ giao cho người Đảng ta, dời mộ Phạm liệt sĩ cải táng nơi một hòn núi nhỏ trước Hoàng Hoa Cương. Hoàng Hoa Cương là mộ 72 liệt sĩ, vì cách mạng với Mãn Thanh mà đồng thời tuận quốc. Bây giờ hợp táng nơi này, đối diện thì là mộ tiên sinh, kiến trúc tráng vĩ, có dựng bia đình, chữ mặt bia có đề rằng:
 {: .text-justify}
 
-> Việt Nam Liệt Sĩ Phạm Hồng Thái Tiên Sinh Chi Mộ\
->  \
-> Người đề chữ là Trần Lộ tiên sinh.
+> Việt Nam Liệt Sĩ Phạm Hồng Thái Tiên Sinh Chi Mộ
 {: .notice--warning .text-justify}
+
+Người đề chữ là Trần Lộ tiên sinh.
+{: .text-justify}
 
 ![alt]({{ 'assets/images/mo-liet-si-pham-hong-thai.jpg' | absolute_url }})
 > <cite>

@@ -1,5 +1,5 @@
 ---
-title: "Ngoại truyện: Pháp-Việt đề huề chính thư"
+title: "Ngoại truyện: Pháp - Việt đề huề chính kiến thư"
 permalink: /pbc-phap-viet-de-hue
 layout: single
 classes: wide
@@ -8,7 +8,12 @@ parent:
   url: phan-boi-chau
 ---
 
-> Lúc đầu tôi vẫn không tin lời Lê lắm, nhưng lại nghĩ nếu thật như lời họ nói thì việc mình viết bản luận này mà tương kế tựu kế chắc là cũng có chỗ hay. Tôi mới mưu cùng bàn việc với Bá Ngọc. Bá Ngọc lúc đó là người cộng sự nhiều năm với tôi, từng cùng nhau vào sinh ra tử không ít lần, kể ra thật không ai hơn Phan Bá Ngọc. Phan lúc này mới nói với tôi rằng:\
+> Văn bản dưới đây chép theo bản *"Pháp-Việt đề huề chính kiến thư"* do Tân Dân thư quán in năm 1926 (Wikisource), giữ chính tả gạch nối của bản in, chỉ sửa vài lỗi in; đoạn dẫn đầu bài trích Kỳ 14.
+{: .notice--info .text-justify}
+
+> Cũng trong đợt này, Lê [Lê Dư] và Phan [Phan Bá Ngọc] hẹn gặp tôi ở Hàng Châu, bàn với tôi thảo ra một bản luận là *"Pháp-Việt đề huề"*.\
+>  \
+> Lúc đầu tôi vẫn không tin lời Lê lắm, nhưng lại nghĩ nếu thật như lời họ nói thì việc mình viết bản luận này mà tương kế tựu kế chắc là cũng có chỗ hay. Tôi mới mưu cùng bàn việc với Bá Ngọc. Bá Ngọc lúc đó là người cộng sự nhiều năm với tôi, từng cùng nhau vào sinh ra tử không ít lần, kể ra thật không ai hơn Phan Bá Ngọc [con cụ Phan Đình Phùng]. Phan lúc này mới nói với tôi rằng:\
 >  \
 > "Muốn việc thành đại sự phải có âm mưu. Nay tiên sinh chỉ nên làm một bài lý luận chuyên nói về chuyện Pháp-Việt đề huề, hai bên đều có ích cả.\
 >  \
@@ -17,7 +22,7 @@ parent:
 > Theo như lời ông Lê nói cũng là đắc sách lắm. Tôi tin lời hai người làm một bài văn đề rằng *"Pháp-Việt đề huề luận"*, dưới đề *"Độc Tinh Tử soạn"*, cuối bài có viết 5 chữ *"Phan Bá Ngọc phụng thơ"*. Đoạn Lê cầm bài văn ấy về nước. Bốn năm tháng sau, người con yêu của cụ Phan Đình Phùng quả thật quay ra làm tôi trung cho Pháp!
 {: .notice--info .text-justify}
 > <cite>
-<a href="/pbc-lan-loi-sau-the-chien#pháp-việt-đề-huề-luận">Kỳ 14 - Lăn lộn sau thế chiến</a>
+<a href="/pbc-lan-loi-sau-the-chien#pháp-việt-đề-huề-luận">Kỳ 14: Lăn lộn sau thế chiến</a>
 </cite>
 
 ![alt]({{ 'assets/images/bia-phap-viet-de-hue.jpg' | absolute_url }})

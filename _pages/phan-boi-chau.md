@@ -30,7 +30,7 @@ Có người nói rằng ông ngây thơ, và ngay cả chính ông cũng tự n
 
 ---
 
-Các bài viết dưới đây được tổng hợp lại viết theo văn phong và từ ngữ thời bây giờ. Các câu chuyện chủ yếu được trích từ hai cuốn tự truyện của ông là *"Ngục Trung Thư"* và *"Tự Phán"* .
+Các kỳ dưới đây chép lời Phan Bội Châu từ hai cuốn tự truyện của ông: *"Ngục Trung Thư"* theo bản dịch của Đào Trinh Nhất (*"Đời cách mạng Phan Bội Châu"*, Hà Nội, 1945) và *"Tự Phán"* theo bản Việt văn của chính tác giả (Anh Minh, Huế, 1956). Giọng văn giữ như bản dịch; blog chỉ sửa chính tả theo lối nay, chia kỳ, đặt tên mục và thêm vài ghi chú trong khung. Các ngoại truyện dẫn lại bài báo, có ghi nguồn ở từng bài.
 {: .text-justify}
 
 Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng Châu năm 1913 (46 tuổi). Tại thời điểm đó ông nghĩ mình sẽ bị xử tử nên viết cuốn này coi như là di ngôn để lại cho thế hệ sau. Còn với *"Tự Phán"* thì ông viết vào năm 1929 (62 tuổi), sau khi bị bắt ở Thượng Hải vào năm 1925 (58 tuổi) và bị thực dân Pháp đưa về nước, giam lỏng ở Bến Ngự, Huế.
@@ -48,7 +48,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 * 1903 (36 tuổi) - Tìm đường khởi nghĩa; Tôn Kỳ Ngoại Hầu Cường Để làm minh chủ
 * 1904 (37 tuổi) - Viết *"Lưu Cầu Huyết Lệ Tân Thư"* 
 
-### <a href="/pbc-chien-tranh-nga-nhat">Kỳ 3: Chiến tranh Nga-Nhật</a>
+### <a href="/pbc-chien-tranh-nga-nhat">Kỳ 3: Chiến tranh Nga - Nhật</a>
 * 1904 (37 tuổi) - Lập Duy Tân Hội
 * 1905 (38 tuổi) - Nhật thắng Nga; Được hội đề cử đi Nhật để xin viện trợ
 
@@ -103,7 +103,7 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 
 ## Ngoại truyện
 ### <a href="/pbc-thu-gui-cu-tay-ho">Ngoại truyện: Thư gửi cụ Tây Hồ</a>
-### <a href="/pbc-phap-viet-de-hue">Ngoại truyện: Pháp-Việt đề huề chính thư</a>
+### <a href="/pbc-phap-viet-de-hue">Ngoại truyện: Pháp - Việt đề huề chính kiến thư</a>
 ### <a href="/pbc-vu-am-sat-phan-ba-ngoc">Ngoại truyện: Vụ ám sát Phan Bá Ngọc</a>
 ### <a href="/pbc-pham-hong-thai">Ngoại truyện: Chuyện về Liệt Sĩ Phạm Hồng Thái</a>
 ### <a href="/pbc-nguyen-ai-quoc">Ngoại truyện: Phan Bội Châu và Nguyễn Ái Quốc</a>

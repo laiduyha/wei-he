@@ -28,6 +28,9 @@ chualalongkorn:
 > Nhắm cuộc năm châu tủm tỉm cười.
 {: .notice--warning .text-justify}
 
+> Phần kể ở ngôi "tôi" là lời Phan Bội Châu, ghép từ *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956) và *"Ngục Trung Thư"* (bản dịch Đào Trinh Nhất, *"Đời cách mạng Phan Bội Châu"*, Hà Nội, 1945); wei-he sửa chính tả, lược đoạn và chia mục.
+{: .notice--info .text-justify}
+
 ## Bán sách
 Từ tháng 3 năm Canh Tuất (1910) trở đi, tôi bước vào cái thời kỳ hết sức thê lương.
 {: .text-justify}
@@ -35,10 +38,10 @@ Từ tháng 3 năm Canh Tuất (1910) trở đi, tôi bước vào cái thời k
 Tin tức nước nhà, có khi cả mấy tháng trời, tôi không tiếp được mảy may nào. Vì bảo hộ thẳng tay làm chính sách khám xét thư từ và tịch thâu tiền bạc trong nước gửi ra ngoài cho chúng tôi.
 {: .text-justify}
 
-Thỉnh thoảng có người làm dưới tàu Tây qua đây nói một vài tin miệng cho mình nghe, đều là những tin tức kinh tâm động phách. Nếu không phải là tin Đàm Kỳ Sanh bị đày, thì cũng là tin Lê Võ bị bắt. Những tin nói đảng nhân này, đảng nhân kia bị bêu đầu bằm xác, thường thường theo tiếng còi tàu mà đưa đến tai tôi. Thật đau lòng hết sức!
+Thỉnh thoảng có người làm dưới tàu Tây qua đây nói một vài tin miệng cho mình nghe, đều là những tin tức kinh tâm động phách. Nếu không phải là tin Đàm Kỳ Sanh bị đày, thì cũng là tin Lê Võ bị bắt. Những tin nói đảng nhân này, đảng nhân kia bị bêu đầu bằm xác, thường thường theo tiếng còi tàu mà đưa đến tai tôi. Thành ra những tin tức đau lòng đứt ruột, không ngày nào không quấn quýt bên mình tôi.
 {: .text-justify}
 
-Tôi lúc này dời về Quảng Châu. Đem những thứ sách còn lại, dấu tên bịt họ, đi bán sách rao. Lúc bấy giờ các học sinh, thương khách Trung Quốc, phần nhiều có tư tưởng cách mạng, thấy tôi đem sách bán, thường cũng có nhiều người hỏi mua. Có một điều rất buồn cười là nếu người trẻ đi bán toàn về tay không, duy tôi đi bán thì ngày hoặc 2, 3 đồng, cũng có ngày được đến 5, 6 đồng. Có lẽ vì tôi râu mày bặm trợn, quần áo lang thang, nhiều người thấy lạ lại thương mà chịu mua đắt cho. Thế nên tiền bán sách của tôi cũng được khá.
+Tôi lúc này dời về Quảng Châu. Đem những thứ sách còn lại, giấu tên bịt họ, đi bán sách rao. Lúc bấy giờ các học sinh, thương khách Trung Quốc, phần nhiều có tư tưởng cách mạng, thấy tôi đem sách bán, thường cũng có nhiều người hỏi mua. Có một điều rất buồn cười là nếu người trẻ đi bán toàn về tay không, duy tôi đi bán thì ngày hoặc 2, 3 đồng, cũng có ngày được đến 5, 6 đồng. Có lẽ vì tôi râu mày bặm trợn, quần áo lang thang, nhiều người thấy lạ lại thương mà chịu mua đắt cho. Thế nên tiền bán sách của tôi cũng được khá.
 {: .text-justify}
 
 Thường ngày sớm ra tối về, được ít đồng thì lại được nhóm năm ba đồng chí uống điên say liều. Tiền bán sách được bao nhiêu hầu hết đều đem đi đánh chén ráo. Có ngày kia rượu giữa bàn hết, ông Lương Lập Nham biết trong túi tôi còn tiền bảo mua thêm. Tôi bảo không tiền, Lương thò tay móc trong túi tôi được vài mươi xu, thét to mà rằng: 
@@ -48,7 +51,7 @@ Thường ngày sớm ra tối về, được ít đồng thì lại được nh
 {: .notice .text-justify}
 
 ## Chu Sư Thái
-Từ đó về sau suốt 5, 6 tháng tôi chỉ làm ông thầy đồ già bán sách. Sớm tối nương dựa vào một bà nữ sĩ nghĩa hiệp trên 70 tuổi đầu. Bà họ Chu, tên là Bách Linh, là nữ giáo đầu. Tục Quảng Đông gọi nữ giáo đầu là Sư Thái, nên bà được gọi là Chu Sư Thái. Chu ân nhân là người huyện Hương Sơn, Quảng Đông, tinh thông Hán Văn. Bà ở góa từ ngày còn trẻ, mở trường tư dạy học trò gái, sinh nhai bằng nghề ruộng bút.
+Từ đó về sau suốt 5, 6 tháng tôi chỉ làm ông thầy đồ già bán sách. Sớm tối nương dựa vào một bà nữ sĩ nghĩa hiệp trên 70 tuổi đầu, làm như bà Phiếu mẫu nuôi cơm cho tôi ăn. Bà họ Chu, tên là Bách Linh, là nữ giáo đầu. Tục Quảng Đông gọi nữ giáo đầu là Sư Thái, nên bà được gọi là Chu Sư Thái. Chu ân nhân là người huyện Hương Sơn, Quảng Đông, tinh thông Hán Văn. Bà ở góa từ ngày còn trẻ, mở trường tư dạy học trò gái, sinh nhai bằng nghề ruộng bút.
 {: .text-justify}
 
 Con trai bà là Chu Thiết Sinh cũng làm nghề dạy học. Thiết Sinh gặp tôi bán sách ở giữa đường, dắt tôi vào chào mẹ. Bà sẵn có tính nghĩa hiệp, khi gặp biết chúng tôi là người cách mạng Việt Nam, tỏ ý mừng lắm, bảo với chúng tôi rằng:
@@ -57,7 +60,7 @@ Con trai bà là Chu Thiết Sinh cũng làm nghề dạy học. Thiết Sinh g�
 > Các anh bây giờ trong lúc cùng đường thì mượn nhà tôi làm nơi đạo chủ, cũng không ngại gì.
 {: .notice .text-justify}
 
-Lúc đó chúng tôi cùng quẫn quá, thuê nhà thiếu tiền, mới kéo nhau đền nhà bà nhờ làm chỗ quán ở. Từ đó, Hoàng Sa Chu Thị Lữ quán mới thành ra một cơ sở trong đảng, già hay trẻ, trai hay gái, không một người nào không ăn ngủ nhà bà.
+Lúc đó chúng tôi cùng quẫn quá, thuê nhà thiếu tiền, mới kéo nhau đến nhà bà nhờ làm chỗ quán ở. Từ đó, Hoàng Sa Chu Thị Lữ quán mới thành ra một cơ sở trong đảng, già hay trẻ, trai hay gái, không một người nào không ăn ngủ nhà bà.
 {: .text-justify}
 
 Lúc đó, khi có chén rượu chúng tôi thường ngâm thơ. Có một bài được Chu Sư Thái tán thưởng lắm, thường khi gặp mặt tôi, bà ngâm bài này:
@@ -87,13 +90,13 @@ Lúc đó, khi có chén rượu chúng tôi thường ngâm thơ. Có một bà
 Mỗi khi chúng tôi có việc khẩn dùng, trong nhà không sẵn tiền thì bà cầm đồ đạc, bán nữ trang liệu giùm cho chúng tôi. Bà chẳng những trọng nghĩa khí, mà can đảm cũng phi thường. Chúng tôi thường để lựu đạn, hỏa khí ở trong nhà mà bà cũng tự nhiên không sợ.
 {: .text-justify}
 
-Ông Trần Hữu lực và ông Đặng Tử Mẫn một đêm nọ mượn dao chặt củi của bà, giết một tên mật thám, sáng ngày bà dậy cười mà hỏi rằng:
+Ông Trần Hữu Lực và ông Đặng Tử Mẫn một đêm nọ mượn dao chặt củi của bà, giết một tên mật thám, sáng ngày bà dậy cười mà hỏi rằng:
 {: .text-justify}
 
 > Chúng mày hôm qua có làm thịt được một con heo phải không?
 {: .notice .text-justify}
 
-Con trai bà cũng vì chuyện của tôi mà bị Long Tế Quang (Tổng đốc Quảng Đông) giam cầm hơn 10 ngày, bà cũng thản nhiên.
+Con trai bà [chuyện về sau, từ năm 1913] cũng vì chuyện của tôi mà bị Long Tế Quang (Đô đốc Quảng Đông) giam cầm hơn 10 ngày, bà cũng thản nhiên.
 {: .text-justify}
 
 Lữ quán có ba tên trước ở nhờ nhà bà, đến sau làm mật thám vào hỏi dò việc của đảng. Vào nhà đem số tiền khá nhiều tặng bà. Bà nói chuyện và dò ý, khi biết lai lịch số tiền đó, liền giận ra mặt:
@@ -119,6 +122,9 @@ Vua Thái Lan Chulalongkorn – Rama V
 </a>
 </cite>
 
+> Mục này lùi về năm 1908, lúc cụ Phan sang Thái lần đầu, rồi kể tiếp tới năm 1911.
+{: .notice--info .text-justify}
+
 Trước kia khoảng mùa xuân, hạ năm Mậu Thân (1908) khi *"Cống Hiến Hội"* mới thành lập, sau khi chuyện học sinh được xử trí ổn thỏa, tôi đã sang Bangkok, Thái Lan một lần. 
 {: .text-justify}
 
@@ -128,10 +134,10 @@ Lúc đó vua Thái Lan là một vị anh chúa, đã du lịch khắp Châu Â
 Tôi đi Thái cùng với thư giới thiệu của Bá Tước Okuma Shigenobu tới một ông quan ngoại giao của Nhật ở Thái Lan. Ông này thường đi lại với một vị Thân Vương Hoàng Thúc. Lúc đó tôi đem việc mượn đất cày khẩn mà thương thảo với Thân Vương Hoàng Thúc, Vương vui lòng nhận lời.
 {: .text-justify}
 
-Qua đến năm sau, người trong đảng như bọn các ông Tử Kính, Vĩnh Long, Ngọ Sanh và Minh Chung, cả thảy đều lục tục qua Thái. Rủ nhau chịu khó cày cấy ruộng nương, chăn nuôi gà  vịt, để làm kế trữ sức lâu dài.
+Qua đến năm sau, người trong đảng như bọn các ông Tử Kính, Vĩnh Long, Ngọ Sanh và Minh Chung, cả thảy đều lục tục qua Thái. Rủ nhau chịu khó cày cấy ruộng nương, chăn nuôi gà vịt, để làm kế trữ sức lâu dài.
 {: .text-justify}
 
-Tháng 2 năm Tân Hợi (1911), sau khi bị Nhật trục xuất, các ông viết thư sang Hồng Kông kêu tôi qua. Tôi suy nghĩ muốn bắt chước Ngũ Tử Tư ngày xưa cày ruộng đợi thời, cũng là kế hay bèn đáp tàu sang Thái.
+Tháng 2 năm Tân Hợi (1911), các ông viết thư sang Hồng Kông kêu tôi qua. Tôi suy nghĩ muốn bắt chước Ngũ Tử Tư ngày xưa cày ruộng đợi thời, cũng là kế hay bèn đáp tàu sang Thái.
 {: .text-justify}
 
 Sang đây, tôi tới ở sở ruộng Bạn Thầm (tỉnh Phichit, Thái Lan), tắm gió gội sương, dầm mưa trải nắng, cùng mấy anh em chia sẻ đắng cay, nhằm cho tiêu bớt nỗi đau thương, ăn không ngồi rồi.
@@ -140,7 +146,7 @@ Sang đây, tôi tới ở sở ruộng Bạn Thầm (tỉnh Phichit, Thái Lan)
 Tôi sống cái đời nông phu cực nhọc trước sau 8 tháng.
 {: .text-justify}
 
-Nhưng trong 8 tháng đó, tôi thấy trong mình vui vẻ, thư thái lạ lùng. Lúc khát gặp suối thì uống, lúc đói vớ được trái cây thì ăn, cái ngày giờ cảm khái vô liêu của tôi lúc này, chôn đứt ở trong cảnh sống ăn sương hút gió, kể cũng là một cách sống thú vị của anh tráng sĩ đang cơn túng thế cùng đường. Bởi vậy, tôi cho đây cũng là một câu chuyện đáng để ghi chép lại.
+Nhưng trong 8 tháng đó, tôi thấy trong mình vui vẻ, thư thái lạ lùng. Lúc khát gặp suối thì uống, lúc đói vớ được trái cây thì ăn, cái ngày giờ cảm khái vô liêu của tôi lúc này, chôn đứt ở trong cảnh sống ăn sương hút gió, kể cũng là một cách sống thú vị của anh tráng sĩ đang cơn túng thế cùng đường. Bởi vậy, tôi cho câu chuyện đáng ghi chép là phải.
 {: .text-justify}
 
 Hồi này rảnh rang nhàn rỗi, tôi soạn ra được nhiều bài văn Quốc Ngữ. Nào truyện Lê Thái Tổ, nào truyện Trưng nữ Vương, nào là những khúc hát, bài ca cổ vũ tấm lòng yêu nước, yêu nòi, yêu giống. Tôi đem những bài ấy ra dạy cho những người ở trong sở ruộng học, sớm tối họ thường nghêu ngao ca hát làm vui. Ấy là tôi muốn gieo hạt giống cách mạng ở giữa khoảng non xanh nước biếc này vậy.

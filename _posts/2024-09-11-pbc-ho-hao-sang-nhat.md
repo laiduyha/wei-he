@@ -21,6 +21,12 @@ chan-vo-hoc-hieu:
     title: "Tưởng Giới Thạch (đứng bên trái), cựu học sinh của trường"   
 ---
 
+> Phần kể kỳ này là lời Phan Bội Châu, chép theo *"Đời cách mạng Phan Bội Châu"* (*"Ngục Trung Thư"*), Đào Trinh Nhất dịch, 1945, riêng đoạn gặp Tôn Trung Sơn theo *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956); wei-he sửa chính tả và chia mục.
+{: .notice--info .text-justify}
+
+Mở đầu kỳ này là bài *Ái quốc* của Phan Bội Châu:
+{: .text-justify}
+
 > **Ái quốc – Phan Bội Châu**\
 >  \
 > Nay ta hát một thiên ái quốc,\
@@ -67,10 +73,10 @@ Phan Bội Châu và Kỳ Ngoại Hầu Cường Để ở Nhật
 </cite>
 
 ## Về nước
-Ban đầu tôi xuất dương chỉ cố chú ý vào vấn đề quân giới. Trong khoảng mấy tháng cơm hàng ngủ trọ ở Tokyo, tôi được nhân dịp biết rõ câu chuyện Nhật Nga đánh nhau và thấy được cái hiện trạng của nước Nhật về chính trị, giáo dục, ngoại giao, công thương nghiệp.
+Ban đầu tôi xuất dương chỉ cố chú ý vào vấn đề quân giới. Trong khoảng mấy tháng cơm hàng ngủ trọ ở Tokyo, tôi được nhân dịp biết rõ câu chuyện Nhật Nga đánh nhau và thấy được cái hiện trạng của nước Nhật về chính trị, giáo dục, ngoại giao, thực nghiệp.
 {: .text-justify}
 
-Thấy người ta rồi, mình hết sức hổ thầm cho mình lúc trước kia chỉ ngồi co ro trong nước, hèn gì mà chẳng kiến văn mù mờ, tư tưởng bế tắc, không biết gì cả. Hết thảy anh em đồng chí với tôi cũng đều như tôi cả; tôi nghĩ lấy làm tiếc sao không dời được tất cả bà con mình qua ở Anh hoa tam đảo (tức là Nhật Bản) để cho khối óc và tầm nhìn thay đổi mới lạ hẳn đi!
+Thấy người ta rồi, mình hết sức hổ thầm cho mình lúc trước kia chỉ ngồi co ro trong nước, hèn gì mà chẳng kiến văn mù mờ, tư tưởng bế tắc, không biết gì cả. Hết thảy anh em đồng chí với tôi cũng đều như tôi cả; tôi nghĩ lấy làm tiếc sao không dời được tất cả bà con mình qua ở Anh hoa tam đảo (tức là Nhật Bản) để cho khối óc và tầm con mắt thay đổi mới lạ hẳn đi!
 {: .text-justify}
 
 Sau khi quyết định rước Hội chủ xuất dương, tôi tính phải về nước một chuyến mới được. Thượng tuần tháng 7 năm Ất Tỵ (1905) tôi với ông Đặng Tử Kính đáp tàu ở Yokohama về nước. Tôi qua Nhật Bản chuyến này, đối với việc đảng sai khiến phó thác, mà tôi bỏ dở dang nửa đường như vầy, thật không khỏi tự lấy làm hổ thẹn. Nhưng có hai việc, có thể gỡ tội cho mình.
@@ -79,13 +85,13 @@ Sau khi quyết định rước Hội chủ xuất dương, tôi tính phải v�
 Một là mưu phò được Hội chủ xuất dương, thì càng thêm vững lòng khuynh hướng của anh em trong nước, mà lại khỏi lo có sự gì nguy hiểm gì xảy tới.
 {: .text-justify}
 
-Hai là đem những sự tai nghe mắt thấy mới lạ, cùng là việc mình mưu toan, để bộc bạch với anh em đồng bào, chắc hẳn có phần bổ ích cho cuộc cách mạng mai sau.
+Hai là đem những sự tai nghe mắt thấy mới lạ, cùng là việc mình mưu toan, để bộc bạch với anh em đồng bào, chắc hẳn có phần bổ ích cho cuộc cải lương tấn phát mai sau.
 {: .text-justify}
 
 Vịn vào hai lẽ đó, tôi mạnh dạn trở về.
 {: .text-justify}
 
-Tháng 8, về tới Hải Phòng, ở nhà một người bạn trong đảng. Sự vui mừng không tả ra cho hết. Là vì lúc tôi đến Bắc Hải, Quảng Tây, đánh liều đáp xuống một chiếc tàu Tây, nhờ cậy được một người đồng bào đốt than trong tàu che chở dùm. Tới lúc người Tây xuống tàu khám xét thì bèn giấu tôi ở khoang tàu dưới chót, chung quanh chất đầy than đá, tôi nằm lọt vô giữa im lìm không giám hó hé. Nhờ vậy mà người Tây không hay, tôi mới lén về trong nước được. Đó cũng là một việc mạo hiểm mà thành công.
+Tháng 8, về tới Hải Phòng, ở nhà một người bạn trong đảng. Sự vui mừng không tả ra cho hết. Là vì lúc tôi đến Bắc Hải, đánh liều đáp xuống một chiếc tàu Tây, nhờ cậy được một người đồng bào đốt than trong tàu che chở dùm. Tới lúc người Tây xuống tàu khám xét thì va giấu tôi ở khoang tàu dưới chót, chung quanh chất đầy than đá, tôi nằm lọt vô giữa im lìm không dám hó hé. Nhờ vậy mà người Tây không hay, tôi mới lén về trong nước được. Đó cũng là một việc mạo hiểm mà thành công.
 {: .text-justify}
 
 ---
@@ -110,10 +116,10 @@ Vừa may gặp ông Trần Đông Phong đem lại 15 nén bạc và 200 đồn
 
 ---
 
-Lúc ra đi, tôi lưu Tử Kính ở lại Huế, dặn dò ông Đặng Thái Thên lo việc hộ vệ Hội chủ xuất dương cho thật vẹn toàn; lại viết thư nhắc nhở cho anh em phải liệu định sẵn sàng món tiền mua sắm và chuyên chở khí giới để sắp đặt khởi sự mai sau.
+Lúc ra đi, tôi lưu Tử Kính ở lại Huế, dặn dò ông Đặng Thái Thân lo việc hộ vệ Hội chủ xuất dương cho thật vẹn toàn; lại viết thư nhắc nhở cho anh em phải liệu định sẵn sàng món tiền mua sắm và chuyên chở khí giới để sắp đặt khởi sự mai sau.
 {: .text-justify}
 
-Thượng tuần tháng 9, tôi vời Nguyễn Quân Thức Canh từ bến đò Chế Giang ra đi. Cuối tháng ấy chúng tôi tới Hải Phòng, gặp được một người làm bồi dưới chiếc tàu Tây, tên là Lý Tuệ, tính dùm cho tôi cái kế thoát hiểm. 
+Thượng tuần tháng 9, tôi vời Nguyễn quân Thức Canh từ bến đò Chế Giang ra đi. Cuối tháng ấy chúng tôi tới Hải Phòng, gặp được một người làm bồi dưới chiếc tàu Tây, tên là Lý Tuệ, tính dùm cho tôi cái kế thoát hiểm. 
 {: .text-justify}
 
 Lý Tuệ là người có gan dạ, mưu mô, thâm hiểu nghĩa lớn. Về sau ông ta ngầm giúp công việc kia khác cho đảng chúng tôi được nhiều lắm. Lúc này tìm cách đưa tôi xuất dương, ấy là bước đường thứ nhứt của ông ta dấn mình vào quốc sự vậy. Thật là một người hăm hở làm việc nghĩa, gặp nạn coi chết như không. Tôi không ngờ giữa lúc mình gió bụi xông pha lại gặp được người như thế. Nghe nói bây giờ ông ta đã bị đày, còn sống hay chết rồi không rõ.
@@ -171,10 +177,10 @@ Chấn Võ học hiệu – Tokyo Shinbu Gakkō – 東京振武学校 (1896-191
 </a>
 </cite>
 
-Sau những buổi gặp mặt này tôi đã xác định nuôi dựng nhân tài là việc cần kíp của mình, không đợi phải nói nữa. Song muốn nuôi dựng nhân tài ta phải làm sao bây giờ, vì cái thực quyền giáo dục nằm cả trong tay Chính phủ Pháp bảo hộ? Dầu vậy mặc lòng, anh em chúng tôi còn đây, không lẽ nào bó tay chịu chết sao đành.
+[Từ lời khuyên của Lương Khải Siêu,] nuôi dựng nhân tài là việc cần kíp của mình, không đợi phải nói nữa. Song muốn nuôi dựng nhân tài ta phải làm sao bây giờ, vì cái thực quyền giáo dục nằm cả trong tay Chính phủ Pháp bảo hộ? Dầu vậy mặc lòng, anh em chúng tôi còn đây, không lẽ nào bó tay chịu chết sao đành.
 {: .text-justify}
 
-Giờ chỉ có cách là kêu gào bọn thiếu niên trong nước tỉnh dậy, liều mình trốn ra nước ngoài học tập, như thế thì ta được tự do mở mang trí khôn, mà nước nhà mới chóng có nhân tài đẻ ra được nhiều. Tôi bèn đặt ra bài văn cổ động bà con trong nước giúp tiền cho thanh niên qua Nhật cầu học. Bài *"Khuyên Thanh Niên du học"* này chỉ viết có lơ thơ mấy ngàn chữ, nhưng thật là một bài văn sinh bình tôi lấy làm đắc ý thứ nhất.
+Giờ chỉ có cách là kêu gào bọn thiếu niên trong nước tỉnh dậy, liều mình trốn ra nước ngoài học tập, như thế thì ta được tự do mở mang trí khôn, mà nước nhà mới chóng có nhân tài đẻ ra được nhiều. Tôi bèn đặt ra bài văn cổ động bà con trong nước giúp tiền cho thanh niên qua Nhật cầu học. Bài *"Khuyên thanh niên du học"* này chỉ viết có lơ thơ mấy ngàn chữ, nhưng thật là một bài văn sinh bình tôi lấy làm đắc ý thứ nhất.
 {: .text-justify}
 
 Là vì công việc tôi sắp đặt lo toan từ trước đến giờ, đều chuyên chú vào hiện tượng trước mắt: đến sự mưu đồ sự nghiệp lâu dài bền vững cho nước nhà, thời chỉ có bài văn này thôi. Nếu như có hiệu quả, người nước ta du học ngày thêm đông, nhân tài ngày thêm nhiều, dân trí ngày thêm cao, thì không gì nước Nam ta không có cơ sống lại.
@@ -189,7 +195,7 @@ Than ôi! Tài hèn sức mỏng, trăm việc làm đều không được như 
 Bài viết xong rồi, thuê in ra mấy ngàn tập, giao cho Tăng quân Bạt Hổ đem về nước phát hành. Mùa đông tháng chạp năm Ất Tỵ (1906), Tăng quân về nước, cốt lo cổ động anh em qua học bên Nhật. Vừa khi đó ông Nguyễn Hải Thần ở nước nhà trốn qua tới Nhật, gặp tôi ở Yokohama, được đọc bài văn của tôi, ông lấy làm mừng lắm, tình nguyện gánh vác khoản tiền tổn phí cổ động du học sinh.
 {: .text-justify}
 
-Không bao lâu, tiếng vang dội của bài văn tôi làm rung động xôn xao cả trong nước. Tháng giêng năm Bính Ngọ (1906), tôi đến nhà ông Inukai để bàn tính về việc đưa học sinh Việt Nam sang học, sắp đặt cho anh em trường học, chổ ở sẵn sàng.
+Không bao lâu, tiếng vang dội của bài văn tôi làm rung động xôn xao cả trong nước. Tháng giêng năm Bính Ngọ (1906), tôi đến nhà ông Inukai để bàn tính về việc đưa học sinh Việt Nam sang học, sắp đặt cho anh em trường học, chỗ ở sẵn sàng.
 {: .text-justify}
 
 Lúc đó ông Fukushima Yasumasa (Phước Đảo) đang làm hiệu trưởng Chấn Võ học hiệu (Tokyo Shinbu Gakkō – 東京振武学校) tại Tokyo, tôi liền xin cho Trần Hữu Công (tức Nguyễn Thức Canh), Lương Lập Nham và Nguyễn Điển 3 người vô học trường ấy. Còn 1 người nữa là Lương Nghị Khanh thì vô học Đồng Văn thư viện. Nước ta 4 ngàn năm nay chưa hề có người nào du học ngoại quốc, có chăng là tự 4 người này trước hết.
