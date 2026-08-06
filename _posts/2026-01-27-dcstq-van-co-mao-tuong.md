@@ -9,17 +9,9 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-> Cách mạng Tân Hợi (1911) khép lại chế độ phong kiến kéo dài hàng nghìn năm ở Trung Quốc, mở ra một nền cộng hòa.\
+> Cách mạng Tân Hợi (10/1911) chấm dứt nhà Thanh, và ngày 1/1/1912 Trung Hoa Dân Quốc ra đời. Người dựng nền là Tôn Trung Sơn với chủ nghĩa Tam dân: dân tộc, dân quyền, dân sinh. Tôn mất năm 1925 khi đất nước còn nằm trong tay các quân phiệt. Hơn hai mươi năm sau đó, chính trường Trung Quốc xoay quanh hai đảng, Quốc dân đảng và Đảng Cộng sản. Hai đảng hợp tác hai lần (1924 - 1927 và 1937 - 1945), quãng còn lại là nội chiến, cho tới năm 1949 thì một bên lập nước ở Bắc Kinh, một bên dời chính phủ ra Đài Bắc.\
 >  \
-> Tôn Trung Sơn – người khởi xướng chủ nghĩa Tam dân (Dân tộc độc lập, Dân quyền tự do, Dân sinh hạnh phúc) sớm qua đời, để lại lời nhắn: "Cách mạng chưa thành công, đồng chí vẫn phải nỗ lực".\
->  \
-> Đảng Cộng sản với Mao Trạch Đông và Đảng Quốc dân với Tưởng Giới Thạch mỗi bên đi theo một hướng riêng. Có lúc cùng hợp tác – cùng tiến hành Bắc phạt, kề vai trong kháng Nhật – nhưng toàn cục vẫn là đấu tranh và nội chiến. Một bên là tư tưởng Mao Trạch Đông, một bên là chủ nghĩa Tưởng Giới Thạch; chính trường Trung Quốc hiếm khi yên ả.\
->  \
-> Năm 1949, lịch sử ngả về Đảng Cộng sản và Mao Trạch Đông. Nước Cộng hòa Nhân dân Trung Hoa ra đời, còn Quốc Dân Đảng Tưởng Giới Thạch rút ra Đài Loan và tiếp tục giữ tên Trung Hoa Dân Quốc.\
->  \
-> Ở ngoài kia, Tưởng thúc đẩy kinh tế, biến Đài Loan thành "con rồng nhỏ". Ở trong này, Mao cải tạo với ba ngọn cờ hồng – Đường lối chung, Công xã nhân dân, Đại nhảy vọt – rồi đến Cách mạng văn hóa kéo dài hơn một thập kỷ.\
->  \
-> Về sau, Đặng Tiểu Bình đề xướng cải cách, mở cửa, mở ra một giai đoạn mới: thực hiện Bốn hiện đại, xây dựng chủ nghĩa xã hội mang màu sắc Trung Quốc và quyết tâm thống nhất đất nước, kể cả theo mô hình "nhất quốc lưỡng chế".
+> Series *Chính trường TQ thời lập quốc* kể giai đoạn này qua hai người cầm đầu hai đảng: Tưởng Giới Thạch và Mao Trạch Đông. Các kỳ sau kể diễn biến, từ Đại hội I Quốc dân đảng, hợp tác rồi đối đầu, Trường chinh, Tây An tới hợp tác lần hai. Kỳ đầu này đặt hai người cạnh nhau.
 {: .notice--info .text-justify}
 
 ![alt]({{ 'assets/images/chiang-kai-shek-and-mao-ze-dong.jpg' | absolute_url }})
@@ -29,132 +21,74 @@ Chiang Kai-shek and Mao Zedong during the Chongqing meeting. The Chongqing Negot
 </a>
 </cite>
 
-## Tiểu dẫn
-Trung Hoa thế kỷ XX hiện ra như một ván cờ lớn, nơi từng nước đi đã quyết định vận mệnh của cả một dân tộc. Trên bàn cờ ấy nổi bật hai nhân vật lớn, hai cực đối lập: người chỉ huy quân xanh và người dẫn dắt quân đỏ.
-
-### Vị thống soái quân xanh: Tưởng Giới Thạch
-Người cầm quân xanh xuất hiện với vẻ nghiêm cẩn: đầu trọc, khoác trường bào, phong thái của một nho sĩ cổ điển, kỹ tính. Ông nói Quan thoại đậm giọng Triết Giang, nhấn nhá từng câu, giữ lời trong khuôn phép. Nhưng sau vẻ đạo mạo ấy là một cá tính nóng nảy; lúc vội hay giận, ông thường buột miệng mắng: "娘希匹 (Niáng xī pǐ)!" (Mẹ kiếp!).
+Ngày 28/8/1945, Mao Trạch Đông bay từ Diên An tới Trùng Khánh, thủ đô thời chiến của chính phủ Quốc dân, có đại sứ Mỹ Patrick Hurley đi cùng. Trước đó Tưởng Giới Thạch đã gửi liền ba bức điện mời ông tới bàn việc nước, vào các ngày 14, 20 và 23/8. Hai bên ngồi với nhau từ 29/8 tới 10/10, bốn mươi ba ngày, rồi ký Hiệp định Song thập. Tấm ảnh đầu bài chụp hai người trong dịp này. Mười tám năm trước đó, tháng 4/1927, Tưởng cho thanh trừng đảng viên Cộng sản ở Thượng Hải, và từ đó hai người là kẻ thù của nhau.
 {: .text-justify}
 
-Vị thống soái ấy chính là Tưởng Trung Chính. Cuộc đời ông gắn với nhiều tên gọi, phản ánh những ước vọng lớn: từ tên phổ Chu Thái, học danh Chí Thanh, đến tự Giới Thạch. Chữ "Giới" nghĩa là lớn, "Giới Thạch" gợi hình ảnh tảng đá vững chãi (Cự thạch) – một cách diễn giải rút ra từ chữ "Thái" trong tên thuở nhỏ.
+Cờ tướng có một luật người mới học hay quên: hai quân tướng không được đứng đối mặt trên cùng một đường dọc khi giữa hai bên không còn quân nào. Người chơi gọi thế đó là lộ mặt tướng, và nước đi nào làm lộ mặt tướng thì không được đi. Hai quân tướng chỉ nằm chung một cột khi có quân khác chắn ở giữa. Mùa thu năm 1945, quân chắn cuối cùng giữa Mao và Tưởng vừa rời bàn: Nhật Bản đầu hàng, tám năm hai đảng cùng đánh Nhật khép lại, và ba bức điện mời Mao được gửi đi đúng những ngày Nhật đầu hàng.
 {: .text-justify}
 
-### Người chèo lái quân đỏ: Mao Trạch Đông
-Đối trọng trên bàn cờ là người cầm quân đỏ với phong thái khác hẳn. Tóc dài chải ngược, bộ đồ Trung Sơn giản dị, ông dẫn dắt bằng giọng Hồ Nam trầm bổng, điềm đạm. Ông hóm hỉnh, hay nói hay cười, nhưng khi nổi giận cũng không ngại văng lời tục: "放屁 (Fàng pì)!" (Nói láo/Đánh rắm!).
+## Hai quân tướng
+
+Tưởng Giới Thạch sinh ngày 31/10/1887 ở Khê Khẩu, huyện Phụng Hóa, tỉnh Chiết Giang. Thuở nhỏ ông tên Thụy Nguyên; về sau lấy tên Trung Chính (中正), tự Giới Thạch (介石). Cả hai chữ đều từ quẻ Dự trong *Kinh Dịch*. Hào lục nhị viết *"介于石，不終日，貞吉"*: vững như đá, chẳng đợi hết ngày, giữ chính thì tốt. Lời Tượng giải vì sao tốt: *"以中正也"*, vì giữ được trung chính. Tên chữ lấy hình hòn đá, tên chính lấy câu giải nghĩa cho hình hòn đá.
 {: .text-justify}
 
-Đó là Mao Trạch Đông, từng dùng bút danh ẩn ý "Nhị Thập Bát Hoa Sinh" – một lối chơi chữ dựa trên 28 nét phồn thể của ba chữ Mao - Trạch - Đông. Chữ "Trạch" thuộc thứ tự tộc danh Tổ - Ân - Di - Trạch - Viễn, còn chữ "Đông" hướng về phía mặt trời mọc. Kính trọng <a href="/pbc-gap-luong-khai-sieu-va-cac-chinh-khach-nhat" target="_blank">Lương Khải Siêu (biệt hiệu Tử Nhậm)</a>, ông chọn tên chữ là Nhuận Chi. "Trạch" và "Nhuận" cùng gốc nghĩa, gợi hình ảnh "vũ lộ tư nhuận" – mưa móc tưới khắp thế gian, hàm chứa khát vọng đổi thay một thời đại.
+Ông nói quan thoại nặng giọng Ninh Ba quê nhà, câu chửi quen miệng là *"娘希匹"*, đại ý "mẹ kiếp". Ông không hút thuốc, không uống rượu, không uống trà, chỉ uống nước đun sôi để nguội. Ông dậy sớm và viết nhật ký gần như mỗi ngày; những cuốn còn lại trải từ năm 1917 tới năm 1972. Bản gốc từng lưu ở Viện Hoover, Đại học Stanford, đã trả về Đài Loan tháng 9/2023.
 {: .text-justify}
 
-Hai người sinh cùng thời, Tưởng Giới Thạch hơn Mao Trạch Đông 5 tuổi và mất trước 1 năm. Tưởng thọ 88 tuổi, Mao thọ 84; như vậy họ có tới 83 năm cùng sống trên thế gian này.
+Mao Trạch Đông sinh ngày 26/12/1893 ở Thiều Sơn, huyện Tương Đàm, tỉnh Hồ Nam, kém Tưởng sáu tuổi. Chữ Trạch (澤) trong tên ông không phải chữ đặt riêng mà theo thứ tự đời trong tộc phổ họ Mao: đời cha là chữ Di (cha ông tên Mao Di Xương), tới đời ông là chữ Trạch. Tên chữ Nhuận Chi (潤之) đi cùng nghĩa với tên, vì trạch là ơn thấm xuống, nhuận là thấm ướt. Ông nói giọng Hồ Nam suốt đời không đổi, quen miệng mắng *"放屁"*, nghĩa là nói láo, nghĩa đen là đánh rắm. Ông hút thuốc rất nhiều, ăn cay, làm việc ban đêm, ngủ ban ngày và đọc đi đọc lại bộ *Tư trị thông giám*. Tính từ ngày Mao chào đời tới ngày Tưởng mất, hai người cùng sống trên đời khoảng tám mươi mốt năm.
 {: .text-justify}
 
-Về khí chất, hai người rất khác. Tưởng Giới Thạch mang phong thái quân nhân, dậy sớm luyện tập, thường đọc Tam Bảo Thư: "Truyện Bismarck", "Tằng hồ trị binh ngữ lực" và "Tằng văn chính công gia thư". Ông không hút thuốc, không uống rượu, thậm chí không uống trà, chỉ dùng nước đun sôi; thích hải sản tươi, rau muối xào cá hoặc rau khô Thiệu Hưng.
+## Hai đường tới nòng súng
+
+Tưởng đi đường binh. Từ năm 1908 ông học quân sự ở Nhật, tại Trường Chấn Võ, rồi về nước dự Cách mạng Tân Hợi rồi theo Tôn Trung Sơn. Tháng 8/1923 ông dẫn một phái đoàn sang Liên Xô xem Hồng quân tổ chức ra sao, ở lại khoảng ba tháng. Tháng 5/1924 ông làm hiệu trưởng Trường Sĩ quan Lục quân của Quốc dân đảng ở Hoàng Phố, Quảng Châu, ngôi trường mà năm 1924 [Phan Bội Châu cùng Nguyễn Hải Thần tới thăm để bàn việc đưa học sinh Việt vào học](/pbc-nhung-ngay-cuoi-o-nuoc-ngoai). Tháng 6/1926 ông làm Tổng tư lệnh Quân Cách mạng Quốc dân, và ngày 9/7 tuyên thệ mở cuộc Bắc phạt đánh các quân phiệt phương bắc.
 {: .text-justify}
 
-Mao Trạch Đông thiên về khí chất thi nhân, giỏi sáng tác thơ, thảo chương, đề từ; thức khuya dậy muộn, sách vở luôn kề bên. Ông đọc "Tư trị thông giám" không biết bao lần, từ rối loạn lịch sử tìm ra vài điều kinh bang tế thế. Mao chỉ uống chút rượu nho, nhưng hút thuốc rất nhiều, ưa trà đậm, ăn cay, và thường dùng thịt nướng như thuốc bổ não.
+Mao đi đường đảng. Tháng 7/1921 ông là một trong những người dự Đại hội I Đảng Cộng sản Trung Quốc ở Thượng Hải, khi ấy là người cầm bút chứ chưa phải người cầm quân. Sau cuộc thanh trừng ở Thượng Hải, tại hội nghị ngày 7/8/1927 ở Hán Khẩu, Mao nói *"chính quyền là do nòng súng mà giành được"*. Tháng 9/1927 ông cầm đầu khởi nghĩa Thu Thu ở vùng giáp Hồ Nam - Giang Tây, rồi dẫn quân rút lên núi Tỉnh Cương Sơn. Tháng 4/1928 Chu Đức kéo quân tới hội, hai người lập Hồng quân công nông quân đoàn 4, Chu làm quân trưởng, Mao làm đại biểu Đảng, và từ đó có tên "Hồng quân Chu - Mao".
 {: .text-justify}
 
-## Về hành trình chính trị
-
-Hành trình chính trị của hai người có nhiều điểm tương tự.
+Hai con đường dẫn tới cùng một chỗ. Năm 1938, trong bài *Vấn đề chiến tranh và chiến lược*, Mao nhắc tới Tưởng (dịch theo bản trong Mao tuyển tập):
 {: .text-justify}
 
-Năm 1924, Tưởng Giới Thạch được bổ nhiệm làm hiệu trưởng Trường sĩ quan lục quân Quốc dân đảng Trung Quốc (vì đóng quân tại Hoàng Phố - Quảng Châu nên thường gọi là Trường quân sự Hoàng Phố; đây cũng là nơi <a href="/pbc-nhung-ngay-cuoi-o-nuoc-ngoai" target="_blank">Phan Bội Châu liên hệ đưa thanh niên Việt Nam sang học một thời gian</a>). Từ đó, thế lực của ông trong quân đội lớn dần, nắm quân quyền từ uỷ viên hội đồng quân sự lên Tổng giám, rồi Tổng Tư lệnh Quân cách mạng Quốc dân đảng. Với Tưởng, quân đội là sinh mệnh của đời mình.
+> Có quân thì có quyền, chiến tranh giải quyết tất cả: điểm cốt yếu ấy ông ta nắm rất chặt. Về điểm này chúng ta nên học ông ta. Về điểm này, Tôn Trung Sơn và Tưởng Giới Thạch đều là thầy của chúng ta.
+{: .notice--warning .text-justify}
+
+Trong cùng bài, Mao viết người cộng sản không tranh binh quyền cho cá nhân mà tranh cho Đảng, cho nhân dân, và cả thế giới chỉ có thể cải tạo bằng súng. Chỗ hai người khác nhau là quân đội thuộc về ai; chỗ hai người giống nhau là quyền nằm ở quân đội. Từ năm 1928, Trung Quốc có hai đạo quân, mỗi đạo theo một đảng, và người cầm đầu mỗi đảng đều tin rằng ai giữ quân thì giữ nước.
 {: .text-justify}
 
-Còn Mao Trạch Đông, mùa thu năm 1927 phát động khởi nghĩa nông dân ở Hồ Nam, giữ chức bí thư ban chấp hành tiền phương. Sau đó ông cùng Chu Đức hội quân tại Tĩnh Cương Sơn - Giang Tây, lập Quân cách mạng công nông Trung Quốc; Chu Đức làm chỉ huy, còn Mao là đại diện của Đảng Cộng sản Trung Quốc. Từ đây Hồng quân Chu - Mao bắt đầu đối địch với Tưởng Giới Thạch, và câu nói "họng súng đẻ ra chính quyền" cũng từ  đấy mà lan truyền.
+## Quân chắn ở giữa
+
+Lần đầu hai người đứng chung một hàng là nhờ Tôn Trung Sơn. Năm 1924 Tôn bắt tay với Liên Xô và nhận đảng viên Cộng sản vào Quốc dân đảng. Mao lúc đó mang thẻ Quốc dân đảng, có thời gian làm việc ở ban Tuyên truyền Trung ương của đảng này, còn Tưởng ngồi ghế hiệu trưởng Hoàng Phố. Cả hai đứng dưới một người, và người ấy đứng giữa họ. Ngày 12/3/1925 Tôn mất ở Bắc Kinh, để lại di chúc có câu:
 {: .text-justify}
 
-Mao Trạch Đông từng nói Tưởng Giới Thạch "xem quân đội như sinh mạng", "có quân đội là có chính quyền, đấu tranh giải quyết tất cả". Ông cười và ví quân đội đối với Tưởng như "hòn đá treo trên cổ Giả Bảo Ngọc"; ông mỉa mai:
+> 革命尚未成功，同志仍須努力。\
+> Cách mạng chưa thành công, đồng chí còn phải gắng sức.
+{: .notice--warning .text-justify}
+
+Di chúc giao việc cho "đồng chí" mà không nói đồng chí nào cầm quân. Hai năm sau, khi đạo quân Bắc phạt tiến tới Thượng Hải, câu hỏi ấy có lời đáp:
 {: .text-justify}
 
-> Về điểm này cần học ông ấy, và Tưởng Giới Thạch quả là tiên sinh của chúng ta!
-{: .notice .text-justify}
+> Ngày 12/4/1927, Tưởng thanh trừng đảng viên Cộng sản ở Thượng Hải. Hợp tác Quốc - Cộng lần thứ nhất chấm dứt từ đó.
+{: .notice--danger .text-justify}
 
-Mao Trạch Đông cũng nói "Đảng viên cộng sản không dành binh quyền cho cá nhân, mà vì đảng và nhân dân". Ông cho rằng "họng súng đẻ ra tất cả", "thế giới chỉ có thể cải tạo bằng súng ống".
+Tháng 12/1927 Tưởng cưới Tống Mỹ Linh, em vợ Tôn Trung Sơn, và ba năm sau chịu rửa tội theo đạo Tin Lành của nhà vợ. Người nắm quân của Tôn nay thành người trong nhà Tôn.
 {: .text-justify}
 
-Mao Trạch Đông và Tưởng Giới Thạch đều là bạn của Nixon (Tổng thống Mỹ). Nixon đã so sánh sự giống và khác giữa hai người như sau:
+Mười năm sau đó là mười năm đường dọc bỏ trống. Quốc dân đảng rao khẩu hiệu "một chủ nghĩa, một chính đảng, một lãnh tụ", tức chủ nghĩa Tam dân, Quốc dân đảng và Tưởng Giới Thạch; theo khẩu hiệu này, bàn cờ chỉ có chỗ cho một quân tướng. Phía Tưởng gọi đối phương là "Cộng phỉ", "Xích phỉ", gọi Mao là "Mao phỉ"; phía Mao gọi Tưởng là "độc phu dân tặc", "Tưởng phỉ". Với Mao, cuộc chiến còn là chuyện nhà: tháng 11/1930, Dương Khai Tuệ, người vợ ông cưới năm 1920 ở Trường Sa, bị quân Quốc dân đảng xử bắn.
 {: .text-justify}
 
-> Hai ông đều là người phương Đông và có những trùng hợp lạ: Mao Trạch Đông ra nước ngoài chỉ 2 lần, năm 1949 và 1957, đều sang Moscow gặp lãnh đạo Liên Xô; Tưởng Giới Thạch cũng 2 lần, năm 1923 sang Liên Xô và năm 1943 dự hội nghị Cairo với tư cách một trong bốn cường quốc.\
->  \
-> Ngoài công vụ, cả hai dành nhiều thời gian ở nhà, hiếm khi xuất ngoại; Mao làm thơ, Tưởng thì đi bộ, ngâm vịnh cổ thi. Mao phản đối sự chuyên chế của người cha và chế độ xã hội đương thời, Tưởng phản đối sự hủ bại và lệ thuộc nước ngoài của triều Mãn Thanh, cắt bím tóc đuôi sam trước Mao 7 năm; cả hai đều là nhà cách mạng.\
->  \
-> Sự khác nhau giữa họ có điểm nhìn thấy ngay, có điểm sâu kín. Mao nói cười tự tại, trào lộng, châm biếm; Tưởng ít khi hàm tiếu và kín đáo hơn. Chữ viết của Mao như rồng bay phượng múa, không phân rõ hàng lối; còn Tưởng viết rất đoan chính, vuông vức, cách ô cách hàng cẩn thận.\
->  \
-> Cả hai đều xem Trung Quốc là thiêng liêng, nhưng thể hiện khác nhau: Mao muốn quét sạch quá khứ, Tưởng chủ trương xây dựng từ nền cũ. Sau khi thắng lợi, Mao giản hoá chữ Hán để người dân dễ học (và theo tôi, điều này đã xoá bớt những lớp nghĩa lịch sử trong phồn thể). Tưởng thua trận, khi rút ra Đài Loan chỉ kịp mang theo 400.000 văn vật đồ cổ, để lại gần như toàn bộ trợ thủ, thuộc hạ từng trung thành ở lại Hoa Lục.
-{: .notice .text-justify}
-
-Tưởng Giới Thạch ưa sạch sẽ, ngăn nắp; văn phòng và doanh trại của ông luôn chỉnh tề, bóng loáng. Có lần lưu trú tại chiêu đãi sở Phúc Đại - Đài Loan, khi tản bộ ông thấy bãi phân chó bên vệ cỏ. Ông nổi giận, mắng viên chủ quản, khiến người này uất ức rồi chết. Mao Trạch Đông cũng sạch sẽ: trong cuộc Vạn lý trường chinh từ Hoa Nam lên Diên An, ông chưa từng ngủ trên giường của ai, mà qua đêm bằng các tấm ván cửa. Ông ưa sạch nhưng không ngăn nắp; văn phòng, thư phòng và giường ngủ đều bề bộn những chồng sách đọc dở. Mao thích đọc nhiều sách nội dung khác nhau, còn Tưởng đọc xong cuốn này mới chuyển sang cuốn khác.
+Trong thập niên đó, mỗi người còn phải dẹp đối thủ trong đảng mình. Tưởng có Uông Tinh Vệ và Hồ Hán Dân; Mao có Vương Minh, Bác Cổ và Trương Quốc Đào. Hội nghị Tuân Nghĩa (15 - 17/1/1935), họp giữa đường Trường chinh, đưa Mao vào Thường vụ Bộ Chính trị và trả lại cho ông tiếng nói trong việc chỉ huy quân sự; tháng 11/1935 ông làm Chủ tịch Quân ủy Tây Bắc. Ghế đầu tiên Mao giữ chắc là ghế cầm quân. Ghế Chủ tịch Bộ Chính trị phải đợi tới tháng 3/1943, còn ghế Chủ tịch Trung ương Đảng tới tháng 6/1945, ngay sau Đại hội VII.
 {: .text-justify}
 
-Các văn bản phát biểu của Tưởng Giới Thạch phần lớn do thư ký dự thảo, ông sửa đi sửa lại nhiều lần. Ngược lại, Mao Trạch Đông có duyên cầm bút, tự thảo những gì sẽ nói sẽ đọc; một số bài phát biểu miệng do thư ký ghi tại chỗ rồi chỉnh lý, trình duyệt sau. Không những thế, Mao còn lấy danh nghĩa người bình luận của Tân Hoa xã, Nhân Dân nhật báo, Giải Phóng nhật báo để viết xã luận lấy tên Chu Đức hoặc Bành Đức Hoài.
+Quân chắn thứ hai tới từ ngoài bàn cờ. Tháng 7/1937 Nhật đánh lớn vào Trung Quốc, và hai đảng hợp tác lần nữa để kháng Nhật. Lần hợp tác này không làm đạo quân nào đổi chủ. Ngày 1/4/1938, tại Đại hội đại biểu toàn quốc lâm thời họp ở Vũ Hán, Tưởng thành Tổng tài Quốc dân đảng; bảy tháng sau, Mao viết đoạn văn gọi Tưởng là thầy về binh quyền. Suốt tám năm kháng chiến quân Nhật đứng giữa hai quân tướng, và mỗi người giữ trọn đạo quân của mình phía sau quân chắn ấy.
 {: .text-justify}
 
-Mao và Tưởng đối lập suốt cả đời. Với Tưởng, hai chữ "chống cộng" luôn là trục chính, và ngay cả khái niệm một nước Trung Hoa mà họ nhắc đến cũng khác nhau: một bên là Cộng hòa Nhân dân Trung Hoa, một bên là Trung Hoa Dân Quốc.
+## Bốn mươi ba ngày
+
+Tháng 8/1945 Nhật đầu hàng, quân chắn rời bàn, và bốn mươi ba ngày ở Trùng Khánh là lúc hai quân tướng nhìn thẳng mặt nhau trên một đường dọc trống. Hiệp định Song thập được ký ngày 10/10, nhưng điều cả hai đã viết và đã làm suốt hai mươi năm, có quân thì có quyền, khiến không bên nào giao quân của mình cho bên kia. Chưa đầy một năm sau, nội chiến lan ra khắp nước.
 {: .text-justify}
 
-Đối thủ của Tưởng Giới Thạch trong Quốc dân đảng là Uông Tinh Vệ và Hồ Hán Dân; qua nhiều vòng đấu tranh, đến hội nghị Vũ Xương tháng 3 năm 1939 ông mới được bầu làm Tổng tài, xác lập vị trí lãnh tụ. Đối thủ của Mao Trạch Đông là Vương Minh, Bác Cổ, Trương Quốc Đào; tới tháng 1 năm 1935, tại hội nghị Tuân Nghĩa, ông mới trúng cử Chủ tịch Bộ Chính trị Trung ương Đảng Cộng sản Trung Quốc, trở thành lãnh tụ của đảng này.
+Ngày 1/10/1949 Mao tuyên bố lập nước Cộng hòa Nhân dân Trung Hoa. Chính phủ Trung Hoa Dân Quốc dời ra Đài Bắc trong tháng 12; Tưởng bay từ Thành Đô tới Đài Bắc ngày 10/12/1949 và phục chức Tổng thống tháng 3/1950. Mao giữ đại lục rộng khoảng 9,6 triệu km²; Tưởng giữ một hòn đảo, cùng một phần lớn cổ vật Cố cung đã chở ra trong hai năm 1948 - 1949. Về sau mỗi bên còn viết chữ Hán theo một lối: năm 1956 đại lục công bố phương án chữ giản thể, Đài Loan giữ chữ phồn thể.
 {: .text-justify}
 
-## Về đường gia thất
-
-Về hôn nhân, hai người có những điểm khá tương đồng.
-{: .text-justify}
-
-Năm 14 tuổi, do thân mẫu Vương Thái Ngọc chủ hôn, Tưởng Giới Thạch lấy Mao Phức Mai lớn hơn mình 5 tuổi làm vợ (về sau do chữ "Phức" khó nhận, nên sau đổi lại là Mao Phúc Mai). Khi lên Thượng Hải, ông chung sống với Diêu Di Thành người huyện Ngô, tỉnh Giang Tô, sau đó là Trần Khiết Như người Tô Châu; cuối cùng, với Tống Mỹ Linh kết thành vợ chồng chính trị. Người đời thường ghép chữ "Trung" trong Tưởng Trung Chính và chữ "Mỹ" trong Tống Mỹ Linh để gọi đó là cuộc hôn nhân "Trung Mỹ".
-{: .text-justify}
-
-Mao Trạch Đông cũng có bốn lần hôn thú. Năm 14 tuổi, ông vâng lời cha mẹ lấy con gái họ La hơn mình 4 tuổi, nhưng hai người chưa từng ăn ở với nhau. Sau đó, ở Trường Sa, Mao yêu Dương Khai Tuệ và kết hôn. Khi lên Tỉnh Cương Sơn, ông chung sống với Hạ Tử Trân, người Vĩnh Tân - Giang Tây. Thời kỳ ở Diên An, Giang Thanh – nữ diễn viên điện ảnh Thượng Hải (nghệ danh Lam Bình, tên thật Lý Vân Hạc) xuất hiện, và cuối cùng Mao chọn người này.
-{: .text-justify}
-
-## Ván cờ Mao Trạch
-
-Tưởng Giới Thạch là một lãnh tụ độc tài với bàn tay sắt, thực hiện hình thức thống trị "tam nhất" (ba một):
-- Một chính đảng: tức Quốc dân đảng
-- Một chủ nghĩa: chủ nghĩa Tam dân
-- Một lãnh tụ: chỉ Tưởng Giới Thạch mà thôi
-{: .text-justify}
-
-Tháng 7 năm 1945, tại Diên An, Mao Trạch Đông nói:
-{: .text-justify}
-
-> Tưởng tiên sinh cho rằng thiên vô nhị nhật, dân vô nhị chủ, tôi không tin thuyết ấy nên cứ để hai mặt trời mọc lên cho ông ấy xem.
-{: .notice .text-justify}
-
-Quả nhiên, Trung Quốc xuất hiện cục diện "thiên hữu nhị nhật, dân hữu nhị chủ"; thật ra trước khi Mao nêu luận thuyết trên, cục diện này đã hình thành và tồn tại cho tới khi cả Tưởng Giới Thạch và Mao Trạch Đông đều qua đời.
-{: .text-justify}
-
-Tưởng Giới Thạch một bên, Mao Trạch Đông một bên, bàn cờ là 9,6 triệu km2 lãnh thổ Trung Quốc; hai bên đã chơi một ván cờ làm chấn động cả một vùng trời.
-{: .text-justify}
-
-Ghi lại cuộc cờ này là ghi lại một bộ lịch sử hiện đại của Trung Quốc. Trong cuộc đấu tranh ấy có đủ cảnh gươm đao, súng đạn, pháo kích, lửa cháy; cũng có lúc hai bên cử mật sứ, bàn việc nội trướng, vừa đánh vừa đàm, đàm rồi lại đánh. Hai bên không tiếc lời công kích: Tưởng chửi Mao là Mao phỉ, phỉ đỏ, cộng phỉ, gian đảng, gian quân...; ngược lại Mao chửi Tưởng là độc phu dân tặc, kẻ thù chung của nhân dân, tội phạm chiến tranh số một, bọn phỉ Tưởng... ngôn từ có phần phong phú hơn.
-{: .text-justify}
-
-Có lúc hai vị chủ soái lại tay bắt mặt mừng, cụng ly, xưng hô lịch sự Mao tiên sinh, Tưởng tiên sinh. Những ngày hoà đàm ở Sơn Thành, Mao biết Tưởng không hút thuốc và không ưa người hút thuốc khi nói chuyện. Bạn bè cận thần của Tưởng là tay ghiền thuốc, mỗi lần gặp ông đều phải súc miệng sạch, tránh hơi thuốc. Mao không đến nỗi phải súc miệng, nhưng để tôn trọng Tưởng, ông cai thuốc khi ngồi vào bàn hoà đàm hay nói chuyện ngoài hành lang. Tiểu tiết ấy khiến Tưởng rất cảm động, ông nói với thuộc hạ: 
-{: .text-justify}
-
-> Mao Trạch Đông, con người này không thể xem thường. Ông ta nghiện thuốc, hết điếu này sang điếu khác, nghe nói cả ngày phải cả ống (khoảng 50 điếu), vậy mà lúc biết ta không hút thuốc, Mao tiên sinh đã tạm ngừng khi đôi bên trò chuyện; tinh thần và quyết tâm ấy thật đáng trọng thị.
-{: .notice .text-justify}
-
-Còn Mao vốn dí dỏm, khi trả lời phỏng vấn báo chí Quốc dân đảng:
-{: .text-justify}
-
-> — Ngài có ấn tượng gì về Tưởng tiên sinh?\
->  \
-> — Chữ Tưởng là chữ Tướng dưới bộ Thảo, nên có thể gọi Thảo đầu tướng quân! (ông tướng có cỏ trên đầu)
-{: .notice .text-justify}
-
-Một năm sau đàm phán ở Trùng Khánh – 1946, nữ ký giả người Mỹ hỏi Mao về ấn tượng đối với Tưởng Giới Thạch. Ông chỉ trả lời gọn: "con hổ giấy!"
-{: .text-justify}
-
-Quả nhiên, ba năm sau, Mao Trạch Đông chiếm trọn lục địa và chiến thắng Tưởng Giới Thạch!
-{: .text-justify}
-
-Hôm nay, khói súng đã tan, trọng pháo thôi gầm; hai kỳ thủ, người trước người sau, đều đã rời nhân thế. Nghiên cứu hai kỳ thủ – cũng là hai người cầm cờ của hai đảng – và các thế cờ của cuộc cờ thế kỷ, ta thấy ảnh hưởng của họ lên vận mệnh Trung Quốc là điều đáng suy ngẫm.
-{: .text-justify}
-
-Kỳ ngạn có câu "quân cờ làm bằng gỗ, nếu thua chơi lại!" (Kỳ tử mộc đầu tác, thâu liễu trùng lai quá), nhưng những ván cờ lịch sử thì không có cách chơi lại. Dẫu vậy, quay về quá khứ để suy tư và gợi mở, cũng không hề thừa.
+Ván cờ không kết thúc bằng một nước chiếu bí. Từ cuối năm 1949, giữa hai quân tướng có eo biển Đài Loan nằm chắn, và nhờ quân chắn ấy mà hai người cùng đứng được trên bàn thêm hai mươi lăm năm, mỗi người cầm đầu một nước Trung Hoa, cho tới khi Tưởng mất ở Đài Bắc ngày 5/4/1975 và Mao mất ở Bắc Kinh ngày 9/9/1976.
 {: .text-justify}
