@@ -9,118 +9,177 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-![alt]({{ 'assets/images/tuong-gioi-thach-1934-thoi-ky-bao-vay-giang-tay.jpg' | absolute_url }})
-> <cite>
-<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Đại thống chế Tưởng Giới Thạch, năm 1934 (thời kỳ bao vây Giang Tây)</a>
-</cite>
-
-## Thế gọng kìm của Tưởng Giới Thạch
-
-Sau hai nước cờ "Chiến hạm Trung Sơn" và "Chỉnh lý đảng vụ" nhằm thanh lọc sức ảnh hưởng của phe Cộng sản, Tưởng Giới Thạch đã giáng một đòn chí mạng bằng "Chính biến 04/12". Cuộc tàn sát đẫm máu ấy chính thức chấm dứt chương đầu tiên của sự hợp tác Quốc - Cộng, đẩy hai bên vào một cuộc đối đầu không khoan nhượng. 
-{: .text-justify}
-
-Năm 1926, Tưởng Giới Thạch thăng tiến như diều gặp gió. Trong tay nắm giữ tam quyền: quân sự, chính trị và đảng vụ, Tưởng dẫn dắt mười vạn tinh binh Bắc phạt, đánh tan quân phiệt và nhanh chóng làm chủ Vũ Xương. Ngày 9 tháng 7 năm 1926 được xem như lễ "đăng cơ" của Tưởng trên cương vị Tổng tư lệnh.
-{: .text-justify}
-
-Nhưng vinh quang ấy không hề yên ả. Những cuộc tranh đoạt quyền lực trong nội bộ Quốc dân đảng giữa Tưởng, Uông Tinh Vệ và Hồ Hán Dân liên tục diễn ra với những kịch bản "hai chọi một" đầy kịch tính. Nhiều phen Tưởng phải tuyên bố từ chức, rút về quê nhà Khê Khẩu để chờ thời. Cuối cùng, một "thể chế Tưởng - Uông" đầy khiên cưỡng được xác lập: Uông nắm chính quyền, Tưởng nắm quân đội, chia sẻ quyền lãnh đạo đảng, còn Hồ Hán Dân được chia phần ở Tây Nam và Lưỡng Quảng (Quảng Tây và Quảng Đông).
-{: .text-justify}
-
-Phía bên kia chiến tuyến, Mao Trạch Đông sau khi rời Quảng Châu đã tìm thấy con đường cho riêng mình. Từ những chiêm nghiệm tại quê nhà Hồ Nam, ông đã đúc rút nên một kết luận lịch sử: "Chính quyền đẻ ra từ họng súng". Mùa thu năm 1927, Mao dẫn quân lên Tỉnh Cương Sơn, kết hợp với Chu Đức lập nên quân đội Chu - Mao.
-{: .text-justify}
-
-Từ năm 1930, Tưởng Giới Thạch bắt đầu lo ngại trước sự phát triển mau lẹ và mạnh mẽ của Đảng Cộng sản tại căn cứ Giang Tây, nên tập trung sức mạnh vào việc tiêu diệt. Đảng Cộng sản, đứng đầu là Mao Trạch Đông, áp dụng chiến thuật:
-{: .text-justify}
-
-> Địch tiến, ta lui.\
-> Địch dừng lại, ta quấy rối.\
-> Địch không muốn, ta tấn công.\
-> Địch rút lui, ta truy kích.
-{: .notice--warning .text-justify}
-
-Nhờ chiến thuật đó, Đảng Cộng sản đánh thắng được ba đợt bao vây đầu tiên của Quốc dân đảng. Năm 1931, Tưởng tập trung một lực lượng hùng hậu trên 300 ngàn binh sĩ, với ý định tràn ngập căn cứ Xô viết Giang Tây. Đảng Cộng sản lúc này chỉ có 30 ngàn quân. Nhưng đúng lúc đó, quân Nhật tiến chiếm Mãn Châu, khiến Tưởng Giới Thạch phải tạm hoãn chiến dịch để lo đối phó với quân Nhật. Nhờ vậy, Đảng Cộng sản có đủ thời giờ dưỡng sức, đánh bại được đợt bao vây lần thứ tư của Quốc dân đảng.
-{: .text-justify}
-
-Năm 1933, Tưởng Giới Thạch tập trung 1 triệu quân, bao vây căn cứ Xô viết Giang Tây. Đảng Cộng sản lúc này chỉ có 30 ngàn quân. Tưởng Giới Thạch áp dụng chiến thuật bao vây và phong tỏa, cắt đứt nguồn cung cấp lương thực và vũ khí của Hồng quân. Cuộc bao vây kéo dài hơn một năm, Hồng quân bị suy yếu nghiêm trọng buộc Đảng Cộng sản quyết định tiến hành cuộc rút lui vĩ đại "Vạn lý Trường chinh".
-{: .text-justify}
-
-## Vạn lý Trường chinh
+> [Kỳ 3](/dcstq-mao-tuong-guang-chau) kết ngày 9/7/1926 ở Quảng Châu, khi Quốc dân Cách mạng quân tuyên thệ Bắc phạt dưới quyền Tổng tư lệnh Tưởng Giới Thạch, còn Mao Trạch Đông đứng đầu một sở dạy nghề tổ chức nông dân, trong tay không có súng.\
+>  \
+> Kỳ này kể chín năm tiếp theo, 1926 - 1935: hợp tác Quốc - Cộng tan, người cộng sản lên núi, năm lần quân Tưởng bao vây căn cứ Giang Tây, rồi cuộc rút chạy hơn một năm tới miền bắc Thiểm Tây. Trên đường ấy, quyền cầm quân của Hồng quân đổi tay mấy lần, và có một lần nó trở về với Mao.
+{: .notice--info .text-justify}
 
 ![alt]({{ 'assets/images/map-of-the-long-march-1934-1935.png' | absolute_url }})
 > <cite>
-<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Bản đồ cuộc Vạn lý Trường chinh (Lộ trình từ Giang Tây sang phía Tây tới Tây Tạng, rồi ngược lên phía Bắc đến Diên An, tỉnh Thiểm Tây)</a>
+<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Bản đồ cuộc Vạn lý Trường chinh (Lộ trình từ Giang Tây sang phía tây, vòng qua vùng người Tạng ở miền tây Tứ Xuyên, rồi ngược lên phía bắc đến Thiểm Bắc)</a>
 </cite>
 
-Cuộc hành trình "Nhị vạn ngũ thiên lý" (25 ngàn dặm) khởi đầu với hơn 86 ngàn người, được chia thành hai lộ quân chủ lực: lộ quân thứ nhất do Diệp Kiếm Anh dẫn dắt, lộ quân thứ hai do Lý Quế Nhân và Đặng Phát chỉ huy. 
+Tháng 10/1926 quân Bắc phạt chiếm Vũ Xương, và mùa xuân năm sau họ đã xuống tới hạ lưu Dương Tử. Ngày 12/4/1927 Tưởng Giới Thạch cho thanh trừng người cộng sản ở Thượng Hải. Sáu ngày sau ông lập chính phủ ở Nam Kinh, đối lập với chính phủ Vũ Hán do Uông Tinh Vệ đứng đầu. Tới ngày 15/7, phía Vũ Hán cũng tách khỏi người cộng sản. Hợp tác Quốc - Cộng lần thứ nhất, mà [Kỳ 3](/dcstq-mao-tuong-guang-chau) đã kể từ Hoàng Phố tới ngày tuyên thệ Bắc phạt, tan trong ba tháng ấy.
 {: .text-justify}
 
-Tương quan lực lượng lúc bấy giờ vô cùng chênh lệch. Trong khi Hồng quân có khoảng 90.000 quân, Tưởng Giới Thạch đã huy động tới 100 trung đoàn, tương đương từ 300 đến 400 ngàn quân tinh nhuệ ráo riết truy đuổi.
+Người cộng sản đáp lại bằng súng. Ngày 1/8/1927 Chu Ân Lai, Hạ Long, Diệp Đĩnh, Lưu Bá Thừa và Chu Đức khởi nghĩa ở Nam Xương; quân khởi nghĩa thua và tản đi phía nam. Sáu ngày sau, Trung ương Đảng Cộng sản họp khẩn cấp ở Hán Khẩu, hội nghị về sau gọi là hội nghị Bát Thất. Mao nói ở đó một ý mà về sau người ta chép thành câu *"槍桿子裡面出政權"*, chính quyền ra từ nòng súng. Lùi lại vài tháng: tháng 3/1927 *Báo cáo khảo sát phong trào nông dân Hồ Nam* của ông được đăng lần đầu trên tuần san "Chiến sĩ". Người viết về nông dân nay nói về súng.
 {: .text-justify}
 
-Để bảo toàn tối đa lực lượng và tránh tầm mắt của địch, đoàn quân Trường chinh thực hiện chiến thuật ngày nghỉ đêm đi, chủ yếu băng qua những lối mòn hiểm trở và tuyệt đối tránh xa các trục lộ chính. Lúc đầu, Tưởng Giới Thạch vẫn đinh ninh rằng Hồng quân đã bị dồn vào ngõ cụt và sắp sửa bị tận diệt trong vòng vây thép của mình.
+## Lên núi
+
+Tháng 9/1927 Mao cầm đầu cuộc khởi nghĩa Thu Thu ở vùng giáp ranh Hồ Nam - Giang Tây. Khởi nghĩa thua, và tháng 10 ông dẫn số quân còn lại lên Tỉnh Cương Sơn, một vùng núi trên ranh giới hai tỉnh. Tháng 4/1928, Chu Đức đưa phần quân Nam Xương còn giữ được lên núi hội quân. Hai cánh hợp thành Hồng quân công nông quân đoàn 4: Chu Đức làm quân trưởng, Mao làm đảng đại biểu. Người ta gọi đạo quân ấy bằng tên hai người cầm đầu, quân Chu - Mao.
 {: .text-justify}
 
-Ngày 21/10/1934, Hồng quân vượt qua vòng vây đầu tiên tại cực nam Giang Tây sau khi đánh tan một đơn vị kháng cự yếu ớt của Quốc quân. Tuy nhiên, chính chiến thắng nhỏ này đã khiến Tưởng Giới Thạch bừng tỉnh và nhận ra cuộc di chuyển quy mô lớn của đối phương.
+Ở Tỉnh Cương Sơn năm 1928, quân Chu - Mao gom cách đánh của mình vào mười sáu chữ:
 {: .text-justify}
 
-Ngay lập tức, Thống chế Tưởng ra lệnh tổng truy kích. Ngày 30/10/1934, ông bổ nhiệm sứ quân Hồ Giản của tỉnh Hồ Nam làm Tổng tư lệnh lực lượng truy đuổi, phối hợp cùng hai tướng thiện chiến là Sử Du và Chu Hùng Viện dẫn dắt 15 sư đoàn thiết lập thế trận phục kích tại sông Tương Giang (thuộc huyện Đạo, tỉnh Hồ Nam và huyện Toàn Châu, tỉnh Quảng Tây).
+> 敵進我退，敵駐我擾，敵疲我打，敵退我追。\
+> Địch tiến thì ta lui, địch dừng thì ta quấy, địch mệt thì ta đánh, địch lui thì ta đuổi.
+{: .notice--warning .text-justify}
+
+Trong bốn vế không có chữ nào nói về giữ đất. Một đạo quân nhỏ, thiếu súng, đánh theo lối này thì nhường đất cho đối phương vào, chờ đối phương dàn mỏng và mệt rồi mới chọn chỗ đánh. Lối đánh ấy đòi người cầm quân chịu mất một vùng để giữ lấy quân, và đòi cả đạo quân tin rằng lui không phải là thua.
 {: .text-justify}
 
-Trận huyết chiến sông Tương Giang kéo dài suốt một tuần (từ 25/11 đến 03/12) đã giáng một đòn nặng nề vào Hồng quân Trung Quốc:
-- Sư đoàn Thanh niên cộng sản, Sư đoàn 34, Trung đoàn 18 của Quân đoàn 3 và phần lớn Quân đoàn 8 bị xóa sổ hoàn toàn.  
-- Sư đoàn 1 vốn có 2.800 binh sĩ lúc khởi hành, sau khi qua sông chỉ còn lại 1.400 người.  
-- Hàng loạt trang thiết bị quý giá như máy chiếu điện, súng lớn, máy phát điện đều phải bỏ lại hoặc ném xuống lòng sông để giảm nhẹ trọng lượng hành quân.
+Năm 1929 quân Chu - Mao xuống miền nam Giang Tây và miền tây Phúc Kiến, dựng căn cứ quanh Thụy Kim. Tháng 12/1929 hội nghị Cổ Điền đặt nguyên tắc đảng lãnh đạo quân đội. Đời riêng của Mao cũng đổi trong mấy năm ấy. Trên núi ông chung sống với Hạ Tử Trân. Người vợ trước, Dương Khai Tuệ, ở lại Hồ Nam với các con; ngày 14/11/1930 bà bị xử bắn theo lệnh Hà Kiện, chủ tịch tỉnh Hồ Nam.
 {: .text-justify}
 
-Nguyên soái Lưu Bá Thừa sau này đã xót xa nhận định: 
+## Tưởng ở Nam Kinh
+
+Đường của Tưởng trong mấy năm ấy không thẳng. Ngày 13/8/1927 ông tuyên bố từ chức, về Khê Khẩu, rồi sang Nhật. Ngày 1/12/1927 ông cưới Tống Mỹ Linh ở Thượng Hải, và đầu năm 1928 ông trở lại nắm quân. Tháng 6/1928 quân Bắc phạt vào Bắc Kinh. Tháng 10 Tưởng làm chủ tịch Chính phủ Quốc dân ở Nam Kinh, và ngày 29/12/1928 Trương Học Lương ở Đông Bắc treo cờ của chính phủ ấy. Trên bản đồ, Trung Quốc lại về một mối.
 {: .text-justify}
 
-> Mặc dù Hồng quân đã vượt qua được sông Tương Giang, nhưng cái giá phải trả là quá đắt. Hơn một nửa lực lượng đã vĩnh viễn nằm lại.
+Trên thực tế, các tướng từng cùng Tưởng Bắc phạt nay đứng thành phe chống ông. Từ tháng 5 tới tháng 11/1930, Trung Nguyên đại chiến nổ ra giữa Tưởng và liên minh Diêm Tích Sơn, Phùng Ngọc Tường, có Uông Tinh Vệ đứng về phía họ. Trương Học Lương đem quân Đông Bắc vào giúp Tưởng, và Tưởng thắng. Cuối năm 1930, rảnh tay ở miền bắc, ông quay sang Giang Tây.
+{: .text-justify}
+
+## Ba lần vây đầu
+
+Lần bao vây thứ nhất kéo từ cuối năm 1930 tới tháng 1/1931, lần thứ hai vào tháng 4 - 5/1931, lần thứ ba từ tháng 7 tới tháng 9/1931. Cả ba lần Hồng quân đánh theo lối mười sáu chữ: rút vào sâu trong căn cứ, để các cánh quân Tưởng tiến vào đất trống, rồi đánh từng cánh khi chúng tách xa nhau. Cả ba lần Hồng quân thắng. Lần thứ ba Tưởng có mặt ở Giang Tây, và chiến dịch dừng không phải vì thắng thua ở Giang Tây mà vì ngày 18/9/1931 quân Nhật đánh Thẩm Dương, Tưởng phải về Nam Kinh.
+{: .text-justify}
+
+Nhật chiếm trọn Đông Bắc, còn Tưởng giữ chủ trương *"攘外必先安內"*, muốn chống giặc ngoài trước hết phải yên trong nhà. Trong nhà ông lúc ấy không yên. Cuối tháng 2/1931 ông giam Hồ Hán Dân ở Thang Sơn, Nam Kinh, vì bất đồng về ước pháp, và các tướng Quảng Đông, Quảng Tây lập chính phủ đối lập ở Quảng Châu. Ngày 15/12/1931 Tưởng từ chức lần thứ hai. Tháng 1/1932 ông bắt tay lại với Uông Tinh Vệ: Uông làm viện trưởng Hành chính viện, còn Tưởng giữ chức Chủ tịch Ủy ban Quân sự. Chính phủ về tay Uông, quân về tay Tưởng.
+{: .text-justify}
+
+Ở Thụy Kim, người cộng sản dựng chính quyền của mình. Ngày 7/11/1931 Cộng hòa Xô viết Trung Hoa ra đời; ngay trong tháng ấy Mao được bầu làm chủ tịch Ủy ban Chấp hành Trung ương và chủ tịch Hội đồng Ủy viên nhân dân. Đó là hai chức đứng đầu chính quyền xô viết. Việc của Đảng thì từ năm 1931 do Trung ương lâm thời ở Thượng Hải nắm, người phụ trách là Bác Cổ, tên thật Tần Bang Hiến.
+{: .text-justify}
+
+## Ninh Đô
+
+Tháng 10/1932 các lãnh đạo ở căn cứ họp ở Ninh Đô. Hội nghị lấy của Mao quyền chỉ huy quân sự: ông thôi chức tổng chính ủy Phương diện quân một, và Chu Ân Lai thay ông. Mao giữ các chức chính quyền, nhưng từ đó không còn cầm quân.
+{: .text-justify}
+
+Đầu năm 1933 Tưởng mở lần bao vây thứ tư. Chu Ân Lai và Chu Đức chỉ huy, Hồng quân thắng lần nữa. Cũng đầu năm ấy, Trung ương Đảng dời từ Thượng Hải vào Thụy Kim, và Bác Cổ có mặt ngay tại căn cứ. Tháng 9/1933 Lý Đức, tức Otto Braun, cố vấn quân sự của Quốc tế Cộng sản, tới căn cứ. Từ đó việc quân ở Giang Tây do Bác Cổ và Lý Đức quyết.
+{: .text-justify}
+
+## Lô cốt
+
+Lần bao vây thứ năm, từ tháng 9/1933 tới tháng 10/1934, Tưởng đánh theo cách khác. Ông có cố vấn quân sự Đức, trong đó Hans von Seeckt sang Trung Quốc trong những năm 1933 - 1935. Từ tháng 5/1933 ông đặt hành dinh ở Nam Xương để chỉ huy việc bao vây, và tháng 2/1934 mở phong trào Tân sinh hoạt ngay tại đó. Quân Tưởng không ào vào căn cứ như ba lần đầu. Họ xây lô cốt, tiến từng đoạn ngắn, xây xong tuyến mới mới tiến tiếp, và phong tỏa muối cùng hàng hóa vào vùng đỏ.
+{: .text-justify}
+
+![alt]({{ 'assets/images/tuong-gioi-thach-1934-thoi-ky-bao-vay-giang-tay.jpg' | absolute_url }})
+> <cite>
+<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Tưởng Giới Thạch, năm 1934 (thời kỳ bao vây Giang Tây)</a>
+</cite>
+
+Lối mười sáu chữ cần đối phương tiến sâu, dàn mỏng. Quân Tưởng lần này không tiến sâu, và không có cánh quân nào tách khỏi tuyến lô cốt đủ xa để bị đánh riêng. Bác Cổ và Lý Đức thì chọn đánh trận địa, chặn ở ngoài, giữ từng vùng đất. Hai bên cùng đánh để giữ đất, và bên có nhiều quân, nhiều súng hơn là bên của Tưởng. Tháng 4/1934 Hồng quân thua lớn ở Quảng Xương. Tới mùa thu, căn cứ đã hẹp lại tới mức không giữ được nữa.
+{: .text-justify}
+
+## Rời Giang Tây
+
+Giữa tháng 10/1934, Trung ương và Hồng quân trung ương rời căn cứ từ vùng Thụy Kim và Vu Đô, với khoảng 86.000 người. Việc rút do "bộ ba" Bác Cổ, Lý Đức, Chu Ân Lai quyết. Hạng Anh và Trần Nghị ở lại với một phần quân. Mao đi theo đoàn, không có quyền chỉ huy.
+{: .text-justify}
+
+Đạo quân phải vượt bốn tuyến phong tỏa để ra khỏi vòng vây. Phía sau và hai bên là quân truy kích của nhiều phe. Hà Kiện, chủ tịch tỉnh Hồ Nam, người bốn năm trước ra lệnh bắn Dương Khai Tuệ, làm Tổng tư lệnh quân truy tiễu. Tiết Nhạc làm tiền địch tổng chỉ huy, cầm quân trung ương bám sau; Chu Hồn Nguyên cầm một cánh quân trung ương khác, chiếm Đạo huyện ngày 26/11/1934. Quân Hồ Nam của Lưu Kiến Tự chiếm Toàn Châu. Phía trước, quân Quảng Tây của Bạch Sùng Hy chặn ở sông Tương. Cuối tháng 11/1934 Tưởng điều 25 sư đoàn, 77 trung đoàn lập tuyến phong tỏa thứ tư dọc sông Tương, ở miền bắc Quảng Tây.
+{: .text-justify}
+
+Ba tuyến đầu Hồng quân qua được. Tuyến thứ tư là một con sông, và đạo quân tới bờ sông cùng toàn bộ Trung ương đi theo:
+{: .text-justify}
+
+> Trận sông Tương kéo từ cuối tháng 11 sang đầu tháng 12/1934 và là tổn thất nặng nhất của cả cuộc rút. Sư đoàn 34 ở lại chặn hậu cho đại quân qua sông và bị diệt. Sang tới bờ tây, đạo quân rời Giang Tây với khoảng 86.000 người chỉ còn khoảng 30.000 - 40.000.
 {: .notice--danger .text-justify}
 
-Đây chính là trận chiến khốc liệt và đẫm máu nhất trong suốt hành trình Vạn lý Trường chinh. 
+Sau sông Tương, kế hoạch cũ của bộ ba là lên miền tây Hồ Nam hội quân với Hạ Long. Quân Tưởng đã chờ sẵn trên đường ấy. Ngày 12/12/1934, ở hội nghị Thông Đạo, Mao đề xuất bỏ hướng tây Hồ Nam và chuyển sang Quý Châu, nơi quân phòng thủ yếu. Hội nghị nghe theo. Ngày 18/12, hội nghị Lê Bình xác nhận đi Quý Châu. Từ tháng 10/1932, đây là lần đầu một ý kiến quân sự của Mao quyết định đường đi của cả đạo quân.
 {: .text-justify}
 
-Sau thảm kịch Tương Giang, tinh thần quân sĩ suy sụp nghiêm trọng, nội bộ lãnh đạo nảy sinh những bất mãn và khao khát một sự thay đổi quyết liệt. Trong bối cảnh ngặt nghèo đó, Mao Trạch Đông đã đưa ra một kế hoạch táo bạo để cứu vãn 30 ngàn binh sĩ còn lại khỏi nguy cơ bị xóa sổ. Ông đề xuất:
+## Tuân Nghĩa
+
+Đầu tháng 1/1935 Hồng quân vượt Ô Giang, và đầu tháng 1 chiếm Tuân Nghĩa ở miền bắc Quý Châu. Từ 15 tới 17/1/1935, Bộ Chính trị họp mở rộng tại đây. Bác Cổ đọc báo cáo chính, Chu Ân Lai đọc báo cáo quân sự. Trương Văn Thiên, bí danh Lạc Phủ, đọc một báo cáo phản đối, rồi Mao phát biểu dài; Vương Gia Tường đứng về phía Mao. Hội nghị phê phán đường lối quân sự của Bác Cổ và Lý Đức trong lần bao vây thứ năm và trên đường rút.
 {: .text-justify}
 
-> - Từ bỏ kế hoạch tiến thẳng 250 dặm về phía bắc (vượt Hồ Nam để hội quân với tướng Hạ Long); thay vào đó chuyển hướng sang căn cứ của Trương Quốc Đào tại Bắc Tứ Xuyên – một vùng đất rộng 40 ngàn km² với 3,5 triệu dân và 80 ngàn quân được huấn luyện bài bản. Tuy lộ trình xa hơn nhưng đây là con đường sống duy nhất.  
-> - Tiêu hủy toàn bộ tài liệu văn khố nặng nề, chôn giấu máy móc cồng kềnh và các loại vũ khí thặng dư.  
-> - Cải tổ lực lượng thành một đội quân cơ động, nhẹ nhàng, ưu tiên lối đánh linh hoạt và tiến quân thần tốc.
-{: .notice .text-justify}
-
-Đề nghị này được chấp thuận, đánh dấu một bước ngoặt sinh tử quyết định sự thành bại của cuộc Trường chinh.
+Kết quả của Tuân Nghĩa hẹp hơn tiếng tăm của nó về sau. Mao được bầu vào Thường vụ Bộ Chính trị. Người quyết định cuối cùng về quân sự vẫn là Chu Ân Lai, còn Mao giúp Chu. Đầu tháng 2/1935, ở vùng giáp ba tỉnh Xuyên - Điền - Kiềm, Trương Văn Thiên thay Bác Cổ làm Tổng bí thư. Tháng 3/1935 một tổ ba người được lập để chỉ huy quân sự, gồm Chu Ân Lai, Mao Trạch Đông và Vương Gia Tường. Mao không đứng đầu Đảng, cũng không một mình cầm quân, nhưng ông đã trở lại chỗ quyết định việc quân sau hai năm rưỡi đứng ngoài.
 {: .text-justify}
 
-Ngày 07/01/1935, Hồng quân chiếm lĩnh Tuân Nghĩa – một thị trấn trọng yếu ở cực bắc Quý Châu. Tại đây, Bộ Chính trị đã triệu tập một hội nghị mở rộng lịch sử. Quyền lãnh đạo của Lý Đức và Bác Cổ bị phản đối quyết liệt. Kết quả, Trương Văn Thiên (Lạc Phủ) được bầu làm Tổng Bí thư; Bộ Chính trị mới gồm: Trương Văn Thiên, Mao Trạch Đông, Chu Ân Lai, Bác Cổ và Hạng Anh. Nhóm thân Nga mất đi ưu thế, và quyền lực thực tế chính thức rơi vào tay nhóm của Mao Trạch Đông.
+## Bốn lần qua Xích Thủy
+
+Cuối tháng 1/1935 Hồng quân đánh không thành ở Thổ Thành và vượt sông Xích Thủy lần đầu. Từ tháng 1 tới tháng 3, đạo quân vượt Xích Thủy bốn lần, đi qua đi lại giữa Quý Châu, Tứ Xuyên và Vân Nam, có lúc quay về chiếm Tuân Nghĩa lần nữa vào tháng 2. Lối mười sáu chữ trở lại: không giữ chỗ nào, không đi thẳng tới đâu, để đối phương tiến vào khoảng trống.
 {: .text-justify}
 
-Dưới sự cầm quân của Mao, Hồng quân một lần nữa ngoạn mục phá vỡ vòng vây của Quốc dân đảng tại sông Xích Thủy, Tuân Nghĩa. Qua bốn lần vượt sông ác liệt, dù hy sinh thêm 3 vạn chiến sĩ và 3 ngàn người bị bắt, họ vẫn khiến kế hoạch tiêu diệt Hồng quân của Tưởng Giới Thạch, lúc đó đang trực tiếp chỉ đạo tại Quý Dương, bị phá sản.
+Tưởng tới Quý Dương, tỉnh lỵ Quý Châu, để tự chỉ huy. Đầu tháng 4/1935 Hồng quân giả đánh Tức Phong ở phía bắc Quý Dương, kéo quân Vân Nam của Tôn Độ về giữ thành, rồi quay sang Vân Nam. Cuộc truy kích có một hệ quả mà Tưởng không cần đánh mới có. Quân trung ương của ông theo chân Hồng quân vào Quý Châu, Tứ Xuyên, Vân Nam, những tỉnh trước đó chỉ có quân địa phương giữ.
 {: .text-justify}
 
-Ngày 29/05/1935, trận đánh chiếm cầu Lô Định, tỉnh Tứ Xuyên, đã mở toang cánh cửa giúp toàn quân vượt sông Đại Độ an toàn, tránh được những thảm kịch tương tự như ở Tương Giang hay Xích Thủy. Đây cũng là nơi tên tuổi của Lâm Bưu bắt đầu tỏa sáng.
+Từ 3 tới 9/5/1935, Hồng quân vượt sông Kim Sa ở bến Giao Bình. Kim Sa là thượng nguồn Dương Tử, chảy trên ranh giới Vân Nam - Tứ Xuyên, giữa những vách núi dựng đứng.
 {: .text-justify}
 
 ![alt]({{ 'assets/images/hem-nui-ho-khieu-tren-duong-van-ly-truong-chinh.jpg' | absolute_url }})
 > <cite>
-<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Hẻm núi Hổ Khiêu hiểm trở trên lộ trình Vạn lý Trường chinh</a>
+<a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Hẻm núi Hổ Khiêu trên sông Kim Sa, Vân Nam</a>
 </cite>
 
-Đầu tháng 6 năm 1935, sau khi thoát khỏi sự truy kích ráo riết, Hồng quân hội quân với cánh quân của Trương Quốc Đào tại Tứ Xuyên. Tuy nhiên, sự bất đồng sâu sắc giữa hai bên khiến họ không thể đi chung một con đường. Hồng quân tiếp tục hành trình đơn độc, vượt sông Kim Sa và chinh phục Núi tuyết Ngọc Long cao hơn 5.000m. Giữa cái lạnh thấu xương và sự thiếu thốn cùng cực, vô số binh sĩ đã gục ngã vì đói khát và kiệt sức. Ngay cả Chu Ân Lai cũng bị cảm lạnh trầm trọng và suýt mất mạng. Đến tháng 7, khi xuống được chân núi, đoàn quân chỉ còn lại 25 ngàn người, bao gồm cả phụ nữ và trẻ em.
+Ngày 12/5/1935, ở hội nghị Hội Lý, Lâm Bưu đề nghị đổi người chỉ huy. Đề nghị ấy bị phê bình, và Mao giữ quyền. Bốn tháng sau Tuân Nghĩa, chỗ của ông trong tổ ba người đã đứng vững trước một quân đoàn trưởng.
 {: .text-justify}
 
-Giữa tháng 8 năm 1935, thử thách tiếp theo là Cánh đồng cỏ hoang gần Tây Tạng – một vùng đầm lầy chết chóc với thời tiết khắc nghiệt, thiếu dưỡng khí và muối. Biết bao người đã mãi mãi nằm lại dưới những lớp bùn lầy sâu hoắm. Đầu tháng 9, họ thoát ra khỏi đầm lầy, vượt qua đèo Lạp Tử Khẩu trên dãy Mân Sơn để tiến vào Cam Túc. Cuối tháng 10 năm 1935, đoàn quân xơ xác cuối cùng cũng chạm chân đến căn cứ Diên An. Số người sống sót tham gia từ đầu cuộc Trường chinh lúc này *không tới một phần mười*.
+Tháng 5/1935 Hồng quân đi qua vùng người Di. Lưu Bá Thừa kết nghĩa với thủ lĩnh Di là Tiểu Diệp Đan, và đạo quân qua vùng ấy mà không phải đánh. Ngày 24 - 25/5 quân tiên phong vượt sông Đại Độ ở An Thuận trường bằng vài chiếc đò, quá ít để đưa cả đạo quân sang. Ngày 29/5 họ chiếm cầu Lô Định, một chiếc cầu xích sắt bắc qua sông Đại Độ. Ván cầu đã bị dỡ, và toán xung kích 22 người của trung đoàn 4, sư đoàn 2, quân đoàn 1 – quân đoàn của Lâm Bưu – bò qua trên những sợi xích.
 {: .text-justify}
 
----
+## Núi tuyết và đồng cỏ
 
-Xuyên suốt cuộc Vạn lý Trường chinh, Hồng quân đã đi qua 14 tỉnh, vượt 18 dãy núi, 24 con sông lớn, trải qua 380 trận đánh và làm chủ hơn 700 huyện lỵ, thị xã. Họ không chỉ tiêu hao hàng trăm trung đoàn địch mà còn băng qua 6 khu vực định cư của các bộ tộc thiểu số thù địch, tạo nên một huyền thoại vô tiền khoáng hậu trong lịch sử quân sự hiện đại.
+Tháng 6/1935 Hồng quân vượt núi tuyết ở miền tây Tứ Xuyên. Khoảng ngày 12/6, ở vùng Mậu Công, họ gặp Hồng tứ phương diện quân của Trương Quốc Đào. Hai đạo quân gặp nhau nhưng không chung một hướng. Ngày 26/6, hội nghị Lưỡng Hà Khẩu quyết đi lên phía bắc, còn Trương Quốc Đào muốn đi xuống nam hoặc sang tây, và đòi quyền. Tháng 8, hội nghị Mao Nhi Cái họp lại về hướng đi. Quyền chỉ huy mà tổ ba người vừa nắm nay có thêm một người tranh.
 {: .text-justify}
 
-Quan trọng hơn, cuộc Trường chinh đã củng cố vững chắc quyền lực của Mao Trạch Đông. Những cái tên bước ra từ hành trình này sau đó đều trở thành những cột trụ của Trung Hoa mới như Chu Đức, Lâm Bưu, Lưu Thiếu Kỳ, Đổng Tất Vũ, Diệp Kiếm Anh, Lý Tiên Niệm, Dương Thượng Côn, Chu Ân Lai và Đặng Tiểu Bình...
+Cũng tháng 8/1935, đạo quân đi qua đồng cỏ lầy ở tây bắc Tứ Xuyên, vùng người Tạng quanh Tùng Phan. Ở đó không có làng để mua lương, không có muối. Nhiều người chết đuối trong bùn, nhiều người chết rét. Chu Ân Lai bị áp xe gan và ốm nặng khi qua đồng cỏ.
 {: .text-justify}
 
-Chu Ân Lai sau này đã hồi tưởng về những năm tháng ấy với sự xúc động mãnh liệt:
+Ra khỏi đồng cỏ, hai đạo quân tách nhau. Tháng 9/1935, sau hội nghị Ba Tây, Mao cùng Trung ương và hai quân đoàn 1, 3 đi lên phía bắc trước, còn Trương Quốc Đào dẫn quân của mình xuống phía nam. Ngày 17/9 Hồng quân phá đèo Lạp Tử Khẩu trên dãy Mân Sơn và vào Cam Túc. Tới lúc ấy đạo quân vẫn chưa biết sẽ dừng ở đâu. Ngày 22/9, ở Cáp Đạt Phố, họ đọc mấy tờ báo cũ và biết rằng Lưu Chí Đan có một căn cứ cộng sản ở Thiểm Bắc. Trung ương quyết đi Thiểm Bắc, và quân được tổ chức lại thành "Chi đội Thiểm - Cam" gồm hơn 7.000 người, Bành Đức Hoài làm tư lệnh, Mao làm chính ủy.
 {: .text-justify}
 
-> Đối với chúng tôi, giờ phút đen tối nhất chính là cuộc Vạn lý Trường chinh, đặc biệt là lúc băng qua Cánh đồng cỏ hoang gần Tây Tạng. Hoàn cảnh lúc đó thật tuyệt vọng: không thức ăn, không nước uống. Vậy mà bằng một ý chí phi thường, chúng tôi vẫn thoát hiểm và giành chiến thắng.
-{: .notice .text-justify}
+## Từ Lục Bàn Sơn tới Ngô Khởi
+
+Tháng 10/1935 đạo quân qua núi Lục Bàn, và Mao làm một bài từ theo điệu *Thanh bình nhạc*:
+{: .text-justify}
+
+> **Thanh bình nhạc: Lục Bàn Sơn – Mao Trạch Đông**\
+>  \
+> 天高雲淡，望斷南飛雁。\
+> 不到長城非好漢，屈指行程二萬。\
+> 六盤山上高峰，紅旗漫卷西風。\
+> 今日長纓在手，何時縛住蒼龍？\
+>  \
+> Trời cao mây nhạt, nhìn theo nhạn bay về nam tới hết tầm mắt.\
+> Chưa tới Trường Thành chưa phải hảo hán, bấm đốt ngón tay, đường đã đi hai vạn.\
+> Trên ngọn cao núi Lục Bàn, cờ đỏ cuộn bay trong gió tây.\
+> Hôm nay dải dây dài đã nắm trong tay, bao giờ trói được con rồng xanh?
+{: .notice--warning .text-justify}
+
+Chữ 屈指 nghĩa là co ngón tay lại mà đếm, như người ta đếm ngày trên đốt tay. Người viết đứng trên núi, gần tới chỗ dừng, đếm lại quãng đã đi và ra con số "hai vạn" dặm. Về sau Hồng quân nêu con số "nhị vạn ngũ thiên lý", hai vạn năm nghìn dặm, và cái tên Vạn lý Trường chinh mang theo con số ấy.
+{: .text-justify}
+
+Ngày 19/10/1935, quân của Mao tới Ngô Khởi trấn ở Thiểm Bắc. Chặng đường của Hồng nhất phương diện quân dừng ở đây. Đầu tháng 11/1935, họ hội quân với quân đoàn 15 của Từ Hải Đông. Trương Quốc Đào đi xuống phía nam và thua; phải tới tháng 10/1936 các cánh Hồng nhị, Hồng tứ mới hội quân với Hồng nhất ở Cam Túc.
+{: .text-justify}
+
+Mười sáu chữ viết ở Tỉnh Cương Sơn năm 1928 có bốn vế, và từ Vu Đô tới Ngô Khởi, suốt một năm, Hồng quân chỉ đi theo vế đầu. Người cùng viết ra bốn vế ấy mất quyền cầm quân ở Ninh Đô vào lúc Hồng quân thôi lui để giữ đất, rồi lấy lại quyền ấy giữa đường, khi lui là việc duy nhất đạo quân còn làm được.
+{: .text-justify}
+
+> <cite>
+Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang Wikipedia:
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%83%E6%9C%83%E8%AD%B0">八七会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%BC%80%E6%85%A7">杨开慧</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E6%88%98">中原大战</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E8%8B%8F%E5%8C%BA%E7%AC%AC%E4%BA%94%E6%AC%A1%E5%8F%8D%E5%9B%B4%E5%89%BF%E6%88%98%E4%BA%89">中央苏区第五次反围剿战争</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B9%98%E6%B1%9F%E6%88%98%E5%BD%B9">湘江战役</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE">遵义会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B8%A1%E8%B5%A4%E6%B0%B4">四渡赤水</a>,
+<a target="_blank" href="https://en.wikipedia.org/wiki/Battle_of_Chishui_River">Battle of Chishui River (en)</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E7%BA%A2%E5%86%9B%E6%B8%A1%E8%BF%87%E9%87%91%E6%B2%99%E6%B1%9F%E6%88%98%E6%96%97">中央红军渡过金沙江战斗</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%A4%E6%B2%B3%E5%8F%A3%E4%BC%9A%E8%AE%AE">两河口会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%93%88%E8%BE%BE%E9%93%BA%E4%BC%9A%E8%AE%AE">哈达铺会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81">长征</a>
+</cite>
