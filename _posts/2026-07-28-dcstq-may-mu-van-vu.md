@@ -17,18 +17,7 @@ parent:
 Tiếng súng Lư Câu Kiều đã đẩy Quốc dân đảng và Trung Cộng vào chung một chiến hào. Nhưng "chung chiến hào" không có nghĩa là chung một ván cờ. Suốt tám năm kháng Nhật, dưới lớp khói súng chống ngoại xâm, hai kỳ thủ vẫn lặng lẽ đi những nước cờ của riêng mình – và có lúc, mây mù vần vũ đến mức tưởng chừng cuộc hợp tác đổ vỡ ngay giữa cơn quốc nạn.
 {: .text-justify}
 
-## "Sơn tước mãn thiên phi" – đàn chim sẻ bay khắp bốn phương
-
-Trong khi Tưởng Giới Thạch còn bận sắp xếp lại phòng tuyến chính quy, thì từ ngày 22 đến ngày 25 tháng 8 năm 1937, Mao Trạch Đông chủ trì hội nghị Bộ Chính trị Trung ương Trung Cộng tại Lạc Xuyên. Hội nghị thông qua một chủ trương mang cái tên rất hình ảnh: *"sơn tước mãn thiên phi"* – nhân kháng chiến chống Nhật, nhân Quốc - Cộng hợp tác mà tung lực lượng đảng viên cộng sản về mọi miền đất nước, hệt như đàn chim sẻ từ núi cao bay khắp bốn phương trời.
-{: .text-justify}
-
-Mao dặn dò cấp dưới bằng một câu gọn lỏn mà ai nghe cũng hiểu:
-{: .text-justify}
-
-> Ta đổi mũ rất nhanh, nhưng ta vẫn là Cộng sản, và phải nhớ "Đảng chỉ huy họng súng".
-{: .notice .text-justify}
-
-Chiếc mũ Quốc dân đảng đội lên đầu Bát lộ quân, Tân tứ quân chỉ là chiếc mũ. Bên dưới nó, guồng máy tổ chức vẫn chạy theo nhịp Diên An.
+Cuối tháng 8/1937, ở Lạc Xuyên, Trung Cộng đã định cách mình đi trong cuộc hợp tác ấy, như [Kỳ 7](/dcstq-hop-tac-lan-hai) đã kể: đổi mũ, nhưng vẫn là Cộng sản.
 {: .text-justify}
 
 > Năm 1937 khép lại với một sự kiện nhỏ trong đời tư nhưng về sau sẽ trở thành chuyện lớn của cả nước: Lam Bình – tức Giang Thanh – hướng về "đất thánh" Diên An, để rồi trở thành đệ nhất phu nhân, nắm quyền bính một thời.
@@ -36,7 +25,7 @@ Chiếc mũ Quốc dân đảng đội lên đầu Bát lộ quân, Tân tứ qu
 
 ## Sự kiện Hoản Nam – vết dao giữa lúc chung chiến hào
 
-Quốc - Cộng hợp tác chưa được bao lâu thì tai hoạ ập tới. Lấy cớ quân du kích An Huy (gọi tắt là Hoản) chống lệnh, chính phủ trung ương của Tưởng Giới Thạch cho quân tàn sát Tân tứ quân, bắt giam quân trưởng Diệp Đình, rồi tuyên bố giải thể luôn cánh quân này của Trung Cộng. Đó là tháng 1 năm 1941.
+Quốc - Cộng hợp tác chưa được bao lâu thì tai hoạ ập tới. Lấy cớ quân du kích An Huy (gọi tắt là Hoản) chống lệnh, chính phủ trung ương của Tưởng Giới Thạch cho quân tàn sát Tân tứ quân, bắt giam quân trưởng Diệp Đĩnh, rồi tuyên bố giải thể luôn cánh quân này của Trung Cộng. Đó là tháng 1 năm 1941.
 {: .text-justify}
 
 Báo chí trong nước đưa tin Hoản Nam gần như một chiều theo phía chính phủ, chân tướng sự việc mờ mịt. Tờ "Tân Hoa nhật báo" của Trung Cộng xuất bản tại Trùng Khánh bị kiểm duyệt nên cũng chẳng khá gì hơn – chỉ đăng được bài thơ *"Ai điếu người anh em Giang Nam vì nước lâm nạn"* của Chu Ân Lai. Ở Diên An, Mao Trạch Đông đọc xong bình một câu ngậm ngùi: vần điệu thì đau xót, mà thi từ thì mung lung.

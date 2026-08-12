@@ -11,7 +11,7 @@ parent:
 
 > [Kỳ 5](/dcstq-nuoc-co-mat-su) kể những cuộc mật đàm suốt năm 1936 giữa Trung Cộng với Trương Học Lương và Dương Hổ Thành, hai người cầm quân của Tưởng Giới Thạch ở Tây Bắc. Từ ngày 1/9/1936, khẩu hiệu của Trung Cộng đổi từ "kháng Nhật phản Tưởng" thành "bức Tưởng kháng Nhật": không chống Tưởng nữa, mà ép Tưởng chống Nhật.\
 >  \
-> Kỳ này kể hai tháng cuối năm 1936, từ lúc Tưởng tới Tây An cho tới khi ông về Nam Kinh. Ở giữa là một đêm hai viên tướng dưới quyền bắt chính người chỉ huy mình, và mười bốn ngày bốn nơi – Tây An, Bảo An, Nam Kinh, Mạc Tư Khoa – mặc cả xem nên làm gì với người bị bắt.
+> Kỳ này kể hai tháng cuối năm 1936, từ lúc Tưởng tới Tây An cho tới khi ông về Nam Kinh, và phiên tòa xử Trương Học Lương ngày cuối năm. Ở giữa là một đêm hai viên tướng dưới quyền bắt chính người chỉ huy mình, và mười bốn ngày bốn nơi – Tây An, Bảo An, Nam Kinh, Mạc Tư Khoa – mặc cả xem nên làm gì với người bị bắt.
 {: .notice--info .text-justify}
 
 ![alt]({{ 'assets/images/zhang-xueliang-yang-hucheng-chiang-kai-shek-1936.jpg' | absolute_url }})
@@ -224,7 +224,7 @@ Năm 1980, *"Chu Ân Lai tuyển tập"* công bố ba bức điện Chu gửi v
 Ngày 25/12/1936, ngày lễ Noel, Tưởng được thả, và Trương đi cùng ông về Nam Kinh. Năm 1990, được hỏi vì sao đi theo, Trương đáp rằng ông là quân nhân, phải chịu trách nhiệm về việc mình làm, và đi Nam Kinh là để thỉnh tội, kể cả nếu bị xử tử. Trước khi đi, ông nhờ một học trò, là sĩ quan, trông nom gia đình. Năm 1991, hai học giả họ Đường và họ Trần đếm được sáu lý do cho chuyến đi ấy, trong đó có việc Quốc tế Cộng sản và Liên Xô trách Trương, Dương, có việc Trương tự cho là còn có thể trở về Tây An, và có ý vì nước thì sống chết vinh nhục không kể.
 {: .text-justify}
 
-Ngày 26/12, Tưởng và Trương về tới Nam Kinh. Tưởng về như người thắng trận, còn Trương thành phạm nhân chờ ra tòa. Chuyện ông bị xử thế nào thuộc về [Kỳ 7](/dcstq-hop-tac-lan-hai). Về những gì đã làm ở Tây An, Trương nói:
+Ngày 26/12, Tưởng và Trương về tới Nam Kinh. Tưởng về như người thắng trận, còn Trương thành phạm nhân chờ ra tòa. Về những gì đã làm ở Tây An, Trương nói:
 {: .text-justify}
 
 > Tôi không cảm thấy sai lầm về chủ trương của mình.
@@ -233,9 +233,30 @@ Ngày 26/12, Tưởng và Trương về tới Nam Kinh. Tưởng về như ngư�
 Đêm 11/12 ở ngõ Kim Gia, Trương sai người đi bắt Tưởng và dặn cấm không được bắn chết ông. Mười bốn ngày sau, Bảo An đã bỏ ý chém, Mạc Tư Khoa đòi thả, phái chủ hòa ở Nam Kinh sang tận Tây An để bàn, và cả bốn nơi về đứng đúng chỗ lệnh ấy đứng từ đầu, là Tưởng phải được sống. Lệnh ấy giữ được người bị bắt, còn người ra lệnh thì đi theo người ấy về Nam Kinh để thỉnh tội.
 {: .text-justify}
 
+## Ngày cuối năm
+
+Hôm 26/12, Trương Học Lương và bảy người tùy tùng về Nam Kinh trên một chiếc máy bay khác, hạ cánh sau Tưởng một lúc, rồi lên xe cùng Tống Tử Văn về dinh họ Tống. Những ngày đầu, Trương đi thăm bạn bè như một người tự do, nhưng đi đâu cũng có hai chiếc xe theo sau để "bảo vệ".
+{: .text-justify}
+
+Sáng 31/12/1936, Trương được mời đi dự hội nghị của Hội đồng quân sự. Căn phòng ông bước vào là một tòa án binh. Tội danh đọc lên là "bạo hành uy bức thượng quan", dùng bạo lực uy hiếp cấp trên. Trước quan tòa, Trương lấy ra một bức mật điện mà ông luôn mang theo trong túi áo, cùng những giấy tờ khác. Bức điện do Tưởng gửi ông ngày 16/9/1931, hai ngày trước khi quân Nhật đánh Thẩm Dương:
+{: .text-justify}
+
+> Dù quân Nhật ở Đông Bắc có khiêu khích như thế nào, quân ta cũng không được đề kháng chống trả, tránh mọi xung đột.
+{: .notice--warning .text-justify}
+
+Trương là người nhận và thi hành lệnh ấy. Ba tỉnh Đông Bắc, đất của cha con họ Trương, rơi vào tay Nhật, và người ta gọi ông là "tướng quân không đề kháng". Năm năm sau, đứng trước tòa, ông đọc lại bức điện, rồi giải thích vì sao ông dấy binh ở Tây An. Tòa tuyên án mười năm tù.
+{: .text-justify}
+
+> Chiều cùng ngày 31/12/1936, Tưởng trình chính phủ xin ân xá cho Trương. Chính phủ chuẩn y, và giao Trương cho quân đội, tức Hội đồng quân sự, quản thúc. Tin ân xá được đăng trên mọi tờ báo ở Nam Kinh.
+{: .notice--danger .text-justify}
+
+Trương bị giữ hơn năm mươi năm, chuyển từ nơi này sang nơi khác: Khê Khẩu - Phụng Hóa, Hoàng Sơn - An Huy, Bình Hương - Giang Tây, Sâm Châu, Vĩnh Hưng, Nguyên Lăng - Hồ Nam, Tu Văn, Đồng Tử, Quý Dương - Quý Châu. Nếu chỉ phải chịu án mười năm tù, ông đã được về với gia đình sau năm 1946. Năm 1946, ông bị bí mật đưa ra Đài Loan, và bị quản thúc tiếp ở đó. Tới năm 1990 ông mới được trả tự do.
+{: .text-justify}
+
 > <cite>
 Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98">西安事变 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Xi%27an_Incident">Xi'an Incident – Wikipedia tiếng Anh</a><br>
-<a target="_blank" href="https://en.wikipedia.org/wiki/William_Henry_Donald">William Henry Donald – Wikipedia tiếng Anh</a>
+<a target="_blank" href="https://en.wikipedia.org/wiki/William_Henry_Donald">William Henry Donald – Wikipedia tiếng Anh</a><br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a>
 </cite>
