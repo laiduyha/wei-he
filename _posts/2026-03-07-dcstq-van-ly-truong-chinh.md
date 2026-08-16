@@ -30,7 +30,7 @@ Người cộng sản đáp lại bằng súng. Ngày 1/8/1927 Chu Ân Lai, Hạ
 Tháng 9/1927 Mao cầm đầu cuộc khởi nghĩa Thu Thu ở vùng giáp ranh Hồ Nam - Giang Tây. Khởi nghĩa thua, và tháng 10 ông dẫn số quân còn lại lên Tỉnh Cương Sơn, một vùng núi trên ranh giới hai tỉnh. Tháng 4/1928, Chu Đức đưa phần quân Nam Xương còn giữ được lên núi hội quân. Hai cánh hợp thành Hồng quân công nông quân đoàn 4: Chu Đức làm quân trưởng, Mao làm đảng đại biểu. Người ta gọi đạo quân ấy bằng tên hai người cầm đầu, quân Chu - Mao.
 {: .text-justify}
 
-Ở Tỉnh Cương Sơn năm 1928, quân Chu - Mao gom cách đánh của mình vào mười sáu chữ:
+Cách đánh của quân Chu - Mao thời đầu được gói trong mười sáu chữ:
 {: .text-justify}
 
 > 敵進我退，敵駐我擾，敵疲我打，敵退我追。\
@@ -72,7 +72,7 @@ Tháng 10/1932 các lãnh đạo ở căn cứ họp ở Ninh Đô. Hội nghị
 
 ## Lô cốt
 
-Lần bao vây thứ năm, từ tháng 9/1933 tới tháng 10/1934, Tưởng đánh theo cách khác. Ông có cố vấn quân sự Đức, trong đó Hans von Seeckt sang Trung Quốc trong những năm 1933 - 1935. Từ tháng 5/1933 ông đặt hành dinh ở Nam Xương để chỉ huy việc bao vây, và tháng 2/1934 mở phong trào Tân sinh hoạt ngay tại đó. Quân Tưởng không ào vào căn cứ như ba lần đầu. Họ xây lô cốt, tiến từng đoạn ngắn, xây xong tuyến mới mới tiến tiếp, và phong tỏa muối cùng hàng hóa vào vùng đỏ.
+Lần bao vây thứ năm, từ tháng 9/1933 tới tháng 10/1934, Tưởng đánh theo cách khác. Ông có cố vấn quân sự Đức, trong đó Hans von Seeckt sang Trung Quốc trong những năm 1933 - 1935. Từ tháng 5/1933 ông đặt hành dinh ở Nam Xương để chỉ huy việc bao vây, và tháng 2/1934 mở phong trào Tân sinh hoạt ngay tại đó. Quân Tưởng không ào vào căn cứ như ba lần đầu. Họ xây lô cốt, tiến từng đoạn ngắn, xây xong tuyến mới mới tiến tiếp, và siết vòng vây quanh vùng đỏ.
 {: .text-justify}
 
 ![alt]({{ 'assets/images/tuong-gioi-thach-1934-thoi-ky-bao-vay-giang-tay.jpg' | absolute_url }})
@@ -102,7 +102,7 @@ Sau sông Tương, kế hoạch cũ của bộ ba là lên miền tây Hồ Nam 
 
 ## Tuân Nghĩa
 
-Đầu tháng 1/1935 Hồng quân vượt Ô Giang, và đầu tháng 1 chiếm Tuân Nghĩa ở miền bắc Quý Châu. Từ 15 tới 17/1/1935, Bộ Chính trị họp mở rộng tại đây. Bác Cổ đọc báo cáo chính, Chu Ân Lai đọc báo cáo quân sự. Trương Văn Thiên, bí danh Lạc Phủ, đọc một báo cáo phản đối, rồi Mao phát biểu dài; Vương Gia Tường đứng về phía Mao. Hội nghị phê phán đường lối quân sự của Bác Cổ và Lý Đức trong lần bao vây thứ năm và trên đường rút.
+Tháng 1/1935 Hồng quân chiếm Tuân Nghĩa ở miền bắc Quý Châu. Từ 15 tới 17/1/1935, Bộ Chính trị họp mở rộng tại đây. Bác Cổ đọc báo cáo chính, Chu Ân Lai đọc báo cáo phụ về quân sự. Trương Văn Thiên, bí danh Lạc Phủ, đọc một báo cáo phản đối, rồi Mao phát biểu dài; Vương Gia Tường đứng về phía Mao. Hội nghị phê phán đường lối quân sự của Bác Cổ và Lý Đức trong lần bao vây thứ năm và trên đường rút.
 {: .text-justify}
 
 Kết quả của Tuân Nghĩa hẹp hơn tiếng tăm của nó về sau. Mao được bầu vào Thường vụ Bộ Chính trị. Người quyết định cuối cùng về quân sự vẫn là Chu Ân Lai, còn Mao giúp Chu. Đầu tháng 2/1935, ở vùng giáp ba tỉnh Xuyên - Điền - Kiềm, Trương Văn Thiên thay Bác Cổ làm Tổng bí thư. Tháng 3/1935 một tổ ba người được lập để chỉ huy quân sự, gồm Chu Ân Lai, Mao Trạch Đông và Vương Gia Tường. Mao không đứng đầu Đảng, cũng không một mình cầm quân, nhưng ông đã trở lại chỗ quyết định việc quân sau hai năm rưỡi đứng ngoài.
@@ -127,7 +127,7 @@ Từ 3 tới 9/5/1935, Hồng quân vượt sông Kim Sa ở bến Giao Bình. K
 Ngày 12/5/1935, ở hội nghị Hội Lý, Lâm Bưu đề nghị đổi người chỉ huy. Đề nghị ấy bị phê bình, và Mao giữ quyền. Bốn tháng sau Tuân Nghĩa, chỗ của ông trong tổ ba người đã đứng vững trước một quân đoàn trưởng.
 {: .text-justify}
 
-Tháng 5/1935 Hồng quân đi qua vùng người Di. Lưu Bá Thừa kết nghĩa với thủ lĩnh Di là Tiểu Diệp Đan, và đạo quân qua vùng ấy mà không phải đánh. Ngày 24 - 25/5 quân tiên phong vượt sông Đại Độ ở An Thuận trường bằng vài chiếc đò, quá ít để đưa cả đạo quân sang. Ngày 29/5 họ chiếm cầu Lô Định, một chiếc cầu xích sắt bắc qua sông Đại Độ. Ván cầu đã bị dỡ, và toán xung kích 22 người của trung đoàn 4, sư đoàn 2, quân đoàn 1 – quân đoàn của Lâm Bưu – bò qua trên những sợi xích.
+Tháng 5/1935 Hồng quân đi qua vùng người Di. Lưu Bá Thừa kết nghĩa với thủ lĩnh Di là Tiểu Diệp Đan ngày 22/5, và hôm sau đạo quân qua vùng người Di thuận lợi. Ngày 24 - 25/5 quân tiên phong vượt sông Đại Độ ở An Thuận trường bằng vài chiếc đò, quá ít để đưa cả đạo quân sang. Ngày 29/5 họ chiếm cầu Lô Định, một chiếc cầu xích sắt bắc qua sông Đại Độ. Ván cầu đã bị dỡ, và toán xung kích 22 người của trung đoàn 4, sư đoàn 2, quân đoàn 1 – quân đoàn của Lâm Bưu – bò qua trên những sợi xích.
 {: .text-justify}
 
 ## Núi tuyết và đồng cỏ
@@ -135,7 +135,7 @@ Tháng 5/1935 Hồng quân đi qua vùng người Di. Lưu Bá Thừa kết ngh�
 Tháng 6/1935 Hồng quân vượt núi tuyết ở miền tây Tứ Xuyên. Khoảng ngày 12/6, ở vùng Mậu Công, họ gặp Hồng tứ phương diện quân của Trương Quốc Đào. Hai đạo quân gặp nhau nhưng không chung một hướng. Ngày 26/6, hội nghị Lưỡng Hà Khẩu quyết đi lên phía bắc, còn Trương Quốc Đào muốn đi xuống nam hoặc sang tây, và đòi quyền. Tháng 8, hội nghị Mao Nhi Cái họp lại về hướng đi. Quyền chỉ huy mà tổ ba người vừa nắm nay có thêm một người tranh.
 {: .text-justify}
 
-Cũng tháng 8/1935, đạo quân đi qua đồng cỏ lầy ở tây bắc Tứ Xuyên, vùng người Tạng quanh Tùng Phan. Ở đó không có làng để mua lương, không có muối. Nhiều người chết đuối trong bùn, nhiều người chết rét. Chu Ân Lai bị áp xe gan và ốm nặng khi qua đồng cỏ.
+Cũng tháng 8/1935, đạo quân đi qua đồng cỏ lầy ở tây bắc Tứ Xuyên, vùng người Tạng quanh Tùng Phan. Ở đó không có làng để mua lương, không có muối. Nhiều người chết đuối trong bùn, nhiều người chết rét.
 {: .text-justify}
 
 Ra khỏi đồng cỏ, hai đạo quân tách nhau. Tháng 9/1935, sau hội nghị Ba Tây, Mao cùng Trung ương và hai quân đoàn 1, 3 đi lên phía bắc trước, còn Trương Quốc Đào dẫn quân của mình xuống phía nam. Ngày 17/9 Hồng quân phá đèo Lạp Tử Khẩu trên dãy Mân Sơn và vào Cam Túc. Tới lúc ấy đạo quân vẫn chưa biết sẽ dừng ở đâu. Ngày 22/9, ở Cáp Đạt Phố, họ đọc mấy tờ báo cũ và biết rằng Lưu Chí Đan có một căn cứ cộng sản ở Thiểm Bắc. Trung ương quyết đi Thiểm Bắc, và quân được tổ chức lại thành "Chi đội Thiểm - Cam" gồm hơn 7.000 người, Bành Đức Hoài làm tư lệnh, Mao làm chính ủy.
@@ -165,7 +165,7 @@ Chữ 屈指 nghĩa là co ngón tay lại mà đếm, như người ta đếm n
 Ngày 19/10/1935, quân của Mao tới Ngô Khởi trấn ở Thiểm Bắc. Chặng đường của Hồng nhất phương diện quân dừng ở đây. Đầu tháng 11/1935, họ hội quân với quân đoàn 15 của Từ Hải Đông. Trương Quốc Đào đi xuống phía nam và thua; phải tới tháng 10/1936 các cánh Hồng nhị, Hồng tứ mới hội quân với Hồng nhất ở Cam Túc.
 {: .text-justify}
 
-Mười sáu chữ viết ở Tỉnh Cương Sơn năm 1928 có bốn vế, và từ Vu Đô tới Ngô Khởi, suốt một năm, Hồng quân chỉ đi theo vế đầu. Người cùng viết ra bốn vế ấy mất quyền cầm quân ở Ninh Đô vào lúc Hồng quân thôi lui để giữ đất, rồi lấy lại quyền ấy giữa đường, khi lui là việc duy nhất đạo quân còn làm được.
+Mười sáu chữ của quân Chu - Mao có bốn vế, và từ Vu Đô tới Ngô Khởi, suốt một năm, Hồng quân chỉ đi theo vế đầu. Người cùng viết ra bốn vế ấy mất quyền cầm quân ở Ninh Đô vào lúc Hồng quân thôi lui để giữ đất, rồi lấy lại quyền ấy giữa đường, khi lui là việc duy nhất đạo quân còn làm được.
 {: .text-justify}
 
 > <cite>
@@ -181,5 +181,41 @@ Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Qu�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E7%BA%A2%E5%86%9B%E6%B8%A1%E8%BF%87%E9%87%91%E6%B2%99%E6%B1%9F%E6%88%98%E6%96%97">中央红军渡过金沙江战斗</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%A4%E6%B2%B3%E5%8F%A3%E4%BC%9A%E8%AE%AE">两河口会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%93%88%E8%BE%BE%E9%93%BA%E4%BC%9A%E8%AE%AE">哈达铺会议</a>,
-<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81">长征</a>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%95%BF%E5%BE%81">长征</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%9B%9B%E4%B8%80%E4%BA%8C%E5%8F%8D%E9%9D%A9%E5%91%BD%E6%94%BF%E5%8F%98">四一二事件</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%9B%BD%E6%B0%91%E6%94%BF%E5%BA%9C">國民政府</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E4%B8%80%E4%BA%94%E4%BA%8B%E5%8F%98">七一五事变</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8C%E8%B5%B7%E4%B9%89">南昌起义</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E7%A7%8B%E6%94%B6%E8%B5%B7%E4%B9%89">秋收起义</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9C%B1%E6%AF%9B%E4%BC%9A%E5%B8%88">朱毛会师</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E4%BC%9A%E8%AE%AE">古田会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%B4%BA%E5%AD%90%E7%8F%8D">贺子珍</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B8%B8%E5%87%BB%E6%88%98">游击战</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%92%8B%E4%BB%8B%E7%9F%B3">蒋介石</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BC%90%E6%88%98%E4%BA%89">北伐战争</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%83%A1%E6%B1%89%E6%B0%91">胡汉民</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%AE%8B%E7%BE%8E%E9%BE%84">宋美龄</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%98%93%E5%B8%9C">东北易帜</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B7%9E%E5%9B%BD%E6%B0%91%E6%94%BF%E5%BA%9C">广州国民政府</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%96%B0%E7%94%9F%E6%B4%BB%E8%BF%90%E5%8A%A8">新生活运动</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%8F%A4">博古</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%B4%E6%97%B6%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80">中国共产党临时中央政治局</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E8%8B%8F%E7%BB%B4%E5%9F%83%E5%85%B1%E5%92%8C%E5%9B%BD">中华苏维埃共和国</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%AE%81%E9%83%BD%E4%BC%9A%E8%AE%AE">宁都会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%BE%B7_%281900%E5%B9%B4%29">李德 (1900年)</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B1%89%E6%96%AF%C2%B7%E5%86%AF%C2%B7%E5%A1%9E%E5%85%8B%E7%89%B9">汉斯·冯·塞克特</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%A1%B9%E8%8B%B1">项英</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%80%9A%E9%81%93%E4%BC%9A%E8%AE%AE">通道会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%BB%8E%E5%B9%B3%E4%BC%9A%E8%AE%AE">黎平会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%BC%9A%E7%90%86%E4%BC%9A%E8%AE%AE">会理会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BD%9D%E6%B5%B7%E7%BB%93%E7%9B%9F">彝海结盟</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%BA%E6%B8%A1%E5%A4%A7%E6%B8%A1%E6%B2%B3">强渡大渡河</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B3%B8%E5%AE%9A%E6%A1%A5%E6%88%98%E6%96%97">泸定桥战斗</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%AF%9B%E5%84%BF%E7%9B%96%E4%BC%9A%E8%AE%AE">毛儿盖会议</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%85%8A%E5%AD%90%E5%8F%A3%E6%88%98%E5%BD%B9">腊子口战役</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%86%9C%E7%BA%A2%E5%86%9B%E9%99%95%E7%94%98%E6%94%AF%E9%98%9F">中国工农红军陕甘支队</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B8%85%E5%B9%B3%E4%B9%90%C2%B7%E5%85%AD%E7%9B%98%E5%B1%B1">清平乐·六盘山</a>,
+<a target="_blank" href="https://en.wikipedia.org/wiki/Zunyi_Conference">Zunyi Conference (en)</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%A8%BC%E7%A5%A5">王稼祥</a>,
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AD%E7%9B%98%E5%B1%B1">六盘山</a>
 </cite>
