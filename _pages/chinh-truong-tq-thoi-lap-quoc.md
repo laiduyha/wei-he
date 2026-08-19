@@ -67,3 +67,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-nam-1946">Kỳ 16: Năm 1946</a>
 
+### <a href="/dcstq-tay-hoa-sanh">Kỳ 17: Tây Hoa sảnh</a>
+
