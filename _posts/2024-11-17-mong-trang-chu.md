@@ -11,7 +11,7 @@ parent:
 ![Tranh Trang Chu mộng hồ điệp, thế kỷ 16]({{ 'assets/images/lu-zhi-zhuangzi-butterfly-dream.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg">
-陆治《庄周梦蝶》- Lục Tri《Trang Tử Mộng Hồ Điệp》
+陆治《庄周梦蝶》- Lục Trị《Trang Chu mộng điệp》
 </a>
 </cite>
 
@@ -25,11 +25,11 @@ Hủ hủ nhiên hồ điệp dã.\
 不知周也。\
 Bất tri Chu dã.\
 俄然覺，則蘧蘧然周也。\
-Nga nhiên giác, tắc cừ cừ nhiên Chu dã. \
+Nga nhiên giác, tắc cừ cừ nhiên Chu dã.\
 不知周之夢為胡蝶與？\
 Bất tri Chu chi mộng vi hồ điệp dư?\
 胡蝶之夢為周與？\
-hồ điệp chi mộng vi Chu dư? \
+Hồ điệp chi mộng vi Chu dư?\
 [周與胡蝶則必有分矣。]\
 [Chu dữ hồ điệp tắc tất hữu phân hĩ.]\
 此之謂物化\
@@ -45,7 +45,7 @@ Chu và bướm ắt phải có tánh phận khác nhau.\
 Đó gọi là Vật hóa.
 {: .text-justify}
 
-## Bản dịch
+## Bản dịch của Thu Giang Nguyễn Duy Cần
 Có một lần kia,\
 Trang Chu mộng thấy mình là bướm.\
 Thế là phấp phới bay, bướm mà,\
