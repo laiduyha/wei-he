@@ -29,27 +29,3 @@ parent:
 《五燈會元》- Ngũ đăng hội nguyên – Wikisource
 </a>
 </cite>
-
-> **觀潮 – 相傳蘇軾**\
-> *Quan triều – tương truyền là thơ Tô Thức*\
->  \
-> 廬山煙雨浙江潮，\
-> Lư Sơn yên vũ Chiết Giang triều,\
-> 未到千般恨不消。\
-> Vị đáo thiên ban hận bất tiêu.\
-> 到得還來別無事，\
-> Đáo đắc hoàn lai biệt vô sự,\
-> 廬山煙雨浙江潮。\
-> Lư Sơn yên vũ Chiết Giang triều.\
->  \
->  \
-> **Xem triều**\
-> Mưa khói Lư Sơn, sóng Chiết Giang,\
-> Chưa đến, trăm điều tiếc ngổn ngang.\
-> Đến rồi về lại, không gì lạ:\
-> Mưa khói Lư Sơn, sóng Chiết Giang.
-{: .notice--warning .text-justify}
-
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé dịch</a>
-</cite>
