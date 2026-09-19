@@ -13,7 +13,7 @@ tags:
 ![alt]({{ 'assets/images/qian-jian-chun-yang-shuo-shi-qiao-shuang-yue.jpeg' | absolute_url }})
 > <cite>
 <a target="_blank" href="http://www.360doc.com/content/17/0323/15/596044_639466884.shtml">
-秦健春《阳朔市桥双月》- Tần Kiến Xuân《Đôi Trăng soi giữa Cầu》
+秦健春《阳朔市桥双月》- Tần Kiện Xuân《Đôi Trăng soi giữa Cầu》
 </a>
 </cite>
 
