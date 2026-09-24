@@ -73,5 +73,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-uong-thay">Kỳ 17: Uống thay</a>
 
+### <a href="/dcstq-ai-leo-lai-geneve">Ngoại truyện: Ai lèo lái Genève</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
