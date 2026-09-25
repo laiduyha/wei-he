@@ -75,5 +75,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-ai-leo-lai-geneve">Ngoại truyện: Ai lèo lái Genève</a>
 
+### <a href="/dcstq-nam-1946">Kỳ 18: Năm 1946</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
