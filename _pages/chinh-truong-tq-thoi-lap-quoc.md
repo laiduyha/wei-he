@@ -77,5 +77,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-nam-1946">Kỳ 18: Năm 1946</a>
 
+### <a href="/dcstq-tay-hoa-sanh">Kỳ 19: Tây Hoa sảnh</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
