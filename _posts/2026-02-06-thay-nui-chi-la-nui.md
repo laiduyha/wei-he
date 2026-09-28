@@ -16,6 +16,9 @@ parent:
 </a>
 </cite>
 
+> Mã Viễn, họa sĩ đời Nam Tống, vẽ bức này trên một tờ album lụa. Góc trên bên phải có hai câu thơ tương truyền của vua Ninh Tông: *"Xúc tụ dã hoa đa tự vũ, tị nhân u điểu bất thành đề"* (hoa dại chạm tay áo như tự múa, chim lánh người không cất nổi tiếng). Tranh nay ở Bảo tàng Cố cung Đài Bắc.
+{: .notice--info .text-justify}
+
 > **青原惟信禪師**\
 > *Thiền sư Thanh Nguyên Duy Tín*\
 >  \
@@ -27,5 +30,6 @@ parent:
 > <cite>
 <a target="_blank" href="https://zh.wikisource.org/wiki/%E4%BA%94%E7%87%88%E6%9C%83%E5%85%83/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%B8%83">
 《五燈會元》- Ngũ đăng hội nguyên – Wikisource
-</a>
+</a><br>
+<a target="_blank" href="https://en.wikipedia.org/wiki/Walking_on_a_Mountain_Path_in_Spring">Walking on a Mountain Path in Spring – Wikipedia tiếng Anh</a> – tờ album, hai câu thơ đề, nơi lưu tranh
 </cite>

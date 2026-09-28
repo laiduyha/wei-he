@@ -36,6 +36,6 @@ Một ngày khuấy động Cửu Trùng Thiên
 
 > <cite>
 <a target="_blank" href="https://wei-he.xyz">Wéi Hé</a><br>
-<a target="_blank" href="https://wiki.biligame.com/wukong/?curid=1110">《敢问路在何方》 – wiki Hắc Thần Thoại trên Bilibili – bài gốc 1986, bản phối trong game (khối lịch sử hình)</a><br>
-<a target="_blank" href="https://news.17173.com/content/09242024/192403351.shtml">17173 – người hát, lời, nhạc bản trong game (khối lịch sử hình)</a>
+<a target="_blank" href="https://wiki.biligame.com/wukong/?curid=1110">《敢问路在何方》 – wiki Hắc Thần Thoại trên Bilibili – bài gốc 1986, bản phối trong game</a><br>
+<a target="_blank" href="https://news.17173.com/content/09242024/192403351.shtml">17173 – người hát, lời, nhạc bản trong game</a>
 </cite>
