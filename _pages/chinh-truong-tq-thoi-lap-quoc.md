@@ -71,3 +71,6 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-lan-cuoi">Kỳ 18: Lần cuối</a>
 
+## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
+
+### <a href="/dcstq-nguoi-nam-do">Kỳ 19: Người nằm đó</a>
