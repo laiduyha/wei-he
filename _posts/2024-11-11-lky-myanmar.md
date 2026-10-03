@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-myanmar.jpg' | absolute_url }})
+![Một phụ nữ áo xanh đi cạnh hai sĩ quan quân đội Myanmar (chưa xác nhận danh tính từng người)]({{ 'assets/images/lky-myanmar.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/01/14/ly-quang-dieu-ve-dna-va-vn/">
 Lee Kuan Yew (2013). "Southeast Asia", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 159-203.
@@ -27,6 +27,11 @@ Chuyện ngó qua biên giới sang sự thịnh vượng tương đối ở Th�
 
 Cơn bão Nargis là một hồi chuông cảnh tỉnh cho cả chế độ và người dân Myanmar. Thảm họa năm 2008 này đã đẩy hàng triệu người trên cả nước vào cảnh vô gia cư vì một chính phủ mất phương hướng đã không thể tỏ ra hiệu quả khi hỗ trợ chính các công dân của mình và cũng chẳng sẵn sàng chấp nhận sự giúp đỡ từ các nước khác như Mỹ và Pháp. Đối lập hẳn là phản ứng của chính phủ Trung Quốc với động đất ở Tứ Xuyên vốn không kém phần hủy diệt. Binh lính rất nhanh nhẹn trong các nỗ lực cứu nạn, các lãnh đạo Trung Quốc, gồm cả Thủ tướng Ôn Gia Bảo, bao quát mọi việc và cả quốc gia hợp sức lại. Có những chuyên gia về Myanmar tin rằng cơn bão đã đóng vai trò như một cú hích đẩy nước này qua điểm bùng phát, nhờ đó đã gieo được những hạt giống cải cách. Có lẽ họ không đứng xa sự thật lắm.
 {: .text-justify}
+
+![Ảnh vệ tinh cơn bão Nargis xoáy trắng trên vịnh Bengal, sát bờ biển Myanmar]({{ 'assets/images/lky-myanmar-nargis-2008.jpg' | absolute_url }})
+> <cite>
+Cơn bão Nargis nhìn từ vệ tinh, 3/5/2008. Ảnh của NASA (Jeff Schmaltz, MODIS Rapid Response Team) – <a href="https://commons.wikimedia.org/wiki/File:Nargis_2008-05-03_0425Z.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Không cần nhiều phô trương, đất nước này bắt đầu cải cách một cách nghiêm túc từ năm 2011. Các tù nhân chính trị được thả, trong đó có cả Aung San Suu Kyi và hàng trăm người khác. Người giành giải Nobel Hòa Bình được phép chạy đua bầu cử vào quốc hội năm 2012 và bà đã đắc cử hợp lệ. Chế độ nhanh chóng bắt tay vào xử lý bầu cử và tù nhân vì họ muốn thuyết phục Phương Tây bỏ cấm vận, tin rằng điều đó sẽ giúp đất nước có được một cú hích quan trọng về kinh tế. Ban đầu phương Tây phản ứng thận trọng nhưng cuối cùng đã chấp nhận, và sự khôi phục hình ảnh Myanmar trên trường quốc tế được hoàn tất bằng chuyến thăm của Tổng thống Barack Obama vào tháng 11/2012. Năm 2015, quốc gia này dự định sẽ tổ chức cuộc tổng tuyển cử tự do và công bằng đầu tiên kể từ cuộc bầu cử nổi tiếng năm 1990 khi Aung San Suu Kyi thắng áp đảo nhưng chính phủ quân sự không công nhận. Chậm rãi nhưng chắc chắn, Myanmar sẽ quay trở lại thành một đất nước bình thường.
 {: .text-justify}
