@@ -121,7 +121,9 @@ Ba mươi sáu năm sau trận phục kích, vào tháng 6/1973, Chu Ân Lai đ�
 Trong tháng 6/1973, chính quyền huyện Cam Tuyền dựng một tấm bia cho các liệt sĩ ở nơi trận đánh xảy ra.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Sách: Quyền Diên Xích, <em>"Chu Ân Lai – khi Người rời khỏi Thánh đàn"</em>, trong <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em> – và 13 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://www.szhgh.com/Article/red-china/redman/2026-07-30/410599.html">Từ Trung, bài thuật lại hồi ức Đặng Dĩnh Siêu *"Một lần gặp hiểm và thoát hiểm"* (Nhân dân nhật báo 14/8/1985) – Szhgh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5">Chu Ân Lai – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://m.thepaper.cn/newsDetail_forward_2255672">Lao Sơn gặp hiểm (延安发布) – The Paper</a><br>
@@ -135,5 +137,5 @@ Trong tháng 6/1973, chính quyền huyện Cam Tuyền dựng một tấm bia c
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%92%8C%E8%B0%88">Hòa đàm Bắc Bình – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Kashmir_Princess">Kashmir Princess – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%8B%E4%BB%80%E7%B1%B3%E5%B0%94%E5%85%AC%E4%B8%BB%E5%8F%B7%E4%BA%8B%E4%BB%B6">Sự kiện Công chúa Kashmir – Wikipedia tiếng Trung</a><br>
-Sách: Quyền Diên Xích, *"Chu Ân Lai – khi Người rời khỏi Thánh đàn"*, trong *28 ngày đêm quyết định vận mệnh Trung Quốc*
 </cite>
+</details>

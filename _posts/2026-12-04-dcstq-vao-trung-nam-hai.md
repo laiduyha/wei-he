@@ -105,8 +105,9 @@ Rồi ông bổ sung ngay:
 > Đấu tranh chống hữu khuynh năm 1957 là tất yếu và đúng đắn. Nói một cách đơn giản, đấu tranh tự nó không có gì là sai, vấn đề ở chỗ mở ra quá rộng.
 {: .notice .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 10 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3">Đặng Tiểu Bình – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%83%E6%9D%A1%E5%8D%8F%E8%AE%AE">Hiệp nghị 17 điều – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%AB%98%E5%B2%97">Cao Cương – Wikipedia tiếng Trung</a><br>
@@ -118,3 +119,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BD%AA">Lâm Bưu – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119484755_42.htm">Đặng Tiểu Bình văn tuyển, tập 2: Ý kiến về việc khởi thảo Nghị quyết lịch sử (19/3/1980) – Cầu Thị</a>
 </cite>
+</details>

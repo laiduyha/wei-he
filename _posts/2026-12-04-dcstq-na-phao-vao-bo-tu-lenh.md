@@ -162,8 +162,9 @@ Con trai cả Đặng Phác Phương sinh ngày 16/4/1944, từ năm 1962 học 
 Tháng 5/1968, Phác Phương nhảy từ tầng ba một tòa nhà ở Đại học Bắc Kinh. Anh 24 tuổi. Sách kể anh gãy cột sống và từ đó tàn phế. Theo lời anh kể về sau, anh được đưa vào Bệnh viện số 3 Bắc Y, nằm ở đó một thời gian mà không được mổ, rồi bị chuyển về bệnh xá của Đại học Bắc Kinh. Người giúp anh nhiều nhất là bác thợ Vương Phụng Ngô trong đội tuyên truyền công nhân đóng ở Bắc Đại. Lúc ấy cha mẹ anh bị giam lỏng trong ngôi nhà ở Trung Nam Hải.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 28 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%AF%84%E6%96%B0%E7%BC%96%E5%8E%86%E5%8F%B2%E5%89%A7%E3%80%8A%E6%B5%B7%E7%91%9E%E7%BD%A2%E5%AE%98%E3%80%8B">Bình vở kịch lịch sử biên soạn lại Hải Thụy bãi quan – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://cpc.people.com.cn/big5/n1/2018/0222/c69113-29828908.html">Bài về chuyến thị sát tuyến ba của Đặng Tiểu Bình năm 1965 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="https://www.rmzxw.com.cn/zxxs/zzx/2014/07/24/355272.shtml">Bài về Đặng Tiểu Bình và Ngô Hàm – Nhân dân chính hiệp võng (rmzxw.com.cn)</a><br>
@@ -193,3 +194,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%82%93%E6%9C%B4%E6%96%B9">Đặng Phác Phương – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://paper.people.com.cn/rmwz/html/2011-01/01/content_791476.htm">Bài về Đặng Phác Phương – Nhân dân văn trích (paper.people.com.cn)</a>
 </cite>
+</details>

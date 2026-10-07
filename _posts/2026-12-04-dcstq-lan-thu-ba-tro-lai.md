@@ -108,8 +108,9 @@ Lễ 35 năm lập nước, ngày 1/10/1984, có duyệt binh ở Thiên An Môn
 Hội nghị Trung ương 5 khóa 13, họp từ 6 tới 9/11/1989, chấp nhận đơn của Đặng xin thôi chức Chủ tịch Quân ủy Trung ương của Đảng, và cử Giang Trạch Dân thay ông. Đặng năm đó 85 tuổi. Chức cùng tên bên nhà nước, ông giữ tới 21/3/1990.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 21 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5%E4%B9%8B%E6%AD%BB">Cái chết của Chu Ân Lai – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416105.html">Đại sự ký 1976 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%89%B9%E9%82%93%E3%80%81%E5%8F%8D%E5%87%BB%E5%8F%B3%E5%80%BE%E7%BF%BB%E6%A1%88%E9%A3%8E">Phong trào "Phê Đặng, phản kích gió lật án hữu khuynh" – Wikipedia tiếng Trung</a><br>
@@ -132,3 +133,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86">Năm 1984 ở Trung Quốc đại lục – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%8D%81%E4%B8%89%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A">Ban Chấp hành Trung ương khóa 13 Đảng Cộng sản Trung Quốc – Wikipedia tiếng Trung</a>
 </cite>
+</details>

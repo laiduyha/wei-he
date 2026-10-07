@@ -137,8 +137,9 @@ Lùi lại hai tháng trước khi có Tân tứ quân: từ ngày 22 tới 25/8
 Mũ đã đổi xong. Tới mùa thu năm 1937, lệnh Tưởng gửi tướng giữ phương bắc không còn là không được đề kháng mà là cố thủ không lùi. Hồng quân, mà đầu năm ông không chịu ký cùng Mao một văn bản nào, đã mang phiên hiệu trong quân đội của ông, còn Trương Học Lương, người mang bức điện cũ vào tòa án binh, mới ở năm đầu tiên trong hơn năm mươi năm quản thúc.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 11 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Xikou">Xikou – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%92%8B%E4%BB%8B%E5%8D%BF">蒋介卿 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%90%88%E4%BD%9C">第二次国共合作 – Wikipedia tiếng Trung</a><br>
@@ -151,3 +152,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%B7%9D%E4%BC%9A%E8%AE%AE">洛川会议 – Wikipedia tiếng Trung</a>
 </cite>
+</details>

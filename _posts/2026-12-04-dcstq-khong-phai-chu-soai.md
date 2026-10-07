@@ -86,7 +86,9 @@ Chu Ân Lai ngồi ghế thủ tướng từ ngày nước mới ra đời, 1/10
 Tro của ông được rải từ trên cao xuống hồ chứa Mật Vân ở Bắc Kinh, cửa sông Hải Hà ở Thiên Tân và cửa Hoàng Hà, nơi sông đổ ra biển Bột Hải.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Quyền Diên Xích, <em>"Chu Ân Lai – khi Người rời khỏi Thánh đàn"</em>, trong <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>; lời bạt bản tiếng Trung 《走下圣坛的周恩来》 (1992) – và 9 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%91%A8%E6%81%A9%E6%9D%A5">周恩来 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C">毛泽东 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://www.aisixiang.com/data/73062.html">Dương Khuê Tùng, bài về đàm phán Trung - Xô 1950 (dẫn Hồi ức Sư Triết) – Aisixiang</a><br>
@@ -96,5 +98,5 @@ Tro của ông được rải từ trên cao xuống hồ chứa Mật Vân ở 
 <a target="_blank" href="https://www.nixonlibrary.gov/research/almanac/february-22-1972">Nhật ký Haldeman, 22/2/1972 – Nixon Library</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423726-30931814.html">Liêu Tâm Văn, Sinh mệnh đích tối hậu lữ trình – Chu Ân Lai tại bệnh trung – Viện Nghiên cứu Lịch sử và Văn kiện Đảng Trung ương</a><br>
 <a target="_blank" href="http://zhouenlai.people.cn/n1/2019/0523/c409117-31100408-6.html">Mạnh Lan Anh, hồi ức cận vệ Cao Chấn Phổ (phần 6) – Chu Ân Lai kỷ niệm võng</a><br>
-Quyền Diên Xích, *"Chu Ân Lai – khi Người rời khỏi Thánh đàn"*, trong *28 ngày đêm quyết định vận mệnh Trung Quốc*; lời bạt bản tiếng Trung 《走下圣坛的周恩来》 (1992)
 </cite>
+</details>
