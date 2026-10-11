@@ -14,10 +14,22 @@ parent:
 <a href="https://commons.wikimedia.org/wiki/File:Zhou_Enlai_at_Geneva.jpg" target="_blank">Chu Ân Lai vào hội trường Genève, 26/4/1954 – ảnh không rõ tác giả, phạm vi công cộng theo Commons</a>
 </cite>
 
-Kỳ 17 để Chu Ân Lai ghé Mạc Tư Khoa trên đường tới Genève, còn ngoại truyện này kể phần hội nghị bàn về Đông Dương.
+Trước Genève, Chu Ân Lai sang Mạc Tư Khoa một chuyến. Năm giờ sáng 1/4/1954, ông cùng một ít nhân viên lên máy bay đi, dự cuộc họp trù bị cho hội nghị với lãnh đạo Liên Xô, Triều Tiên và Việt Nam.
 {: .text-justify}
 
-Ngoài các phiên họp chung, Chu có ba cuộc gặp riêng được nhiều phía ghi lại: với Ngoại trưởng Anh, với Thủ tướng Pháp ở Bern, và với Hồ Chí Minh ở Liễu Châu. Bản ghi về mỗi cuộc gặp nằm rải trong nhiều loại giấy tờ, từ điện của đoàn Mỹ đánh về nước năm 1954, báo Đảng của Việt Nam và Trung Quốc viết gần bảy mươi năm sau, tới Sách trắng năm 1979 của Bộ Ngoại giao Việt Nam và thư của phái đoàn Trung Quốc gửi Liên Hợp Quốc cùng năm. Hai văn kiện năm 1979 đều được viết lúc hai nước đối đầu. Các nguồn kể ba cuộc gặp không giống nhau, nên mỗi cuộc gặp dưới đây được kể theo từng phía.
+Bữa tiệc cuối chuyến đi chỉ thấy trong sách, do người phó quan theo Chu kể lại. Trước chuyến đi, Chu mấy lần chảy máu mũi, và vợ ông là Đặng Dĩnh Siêu dặn người phó quan để mắt tới chuyện rượu. Ở Trung Nam Hải, người phục vụ được tập rót nước trà thay rượu nho, nước lọc thay rượu trắng cho Chu; ở Mạc Tư Khoa, rượu do phía chủ rót, đồ ăn uống của lãnh đạo Liên Xô đều qua kiểm tra, nên cách ấy không dùng được.
+{: .text-justify}
+
+Hội đàm xong, trước khi đoàn về Bắc Kinh, Nikita Khrushchev, Bí thư thứ nhất đảng Cộng sản Liên Xô, và Chủ tịch Hội đồng Bộ trưởng Georgy Malenkov đãi tiệc Chu, có cả Bộ trưởng Ngoại giao Vyacheslav Molotov, người sẽ dẫn đoàn Liên Xô ở Genève. Chu nói với Khrushchev rằng việc ba nước Trung Quốc, Triều Tiên và Việt Nam được dự hội nghị đã là có ý nghĩa và là thắng lợi. Khrushchev cho rằng hội nghị chưa chắc giải quyết được gì. Chu giải thích thêm: Mỹ, Anh và Pháp phải ngồi đàm phán, nghe phía mình nói rõ lập trường, và riêng điều đó đã là một thắng lợi. Khrushchev gật đầu, nâng ly mời Chu, và ly này nối ly kia theo phép kính rượu rồi hồi rượu.
+{: .text-justify}
+
+Tới lượt Molotov mời rượu vì tình hữu nghị, Chu đáp rằng ông đã gặp Molotov từ năm 1928, khi sang Mạc Tư Khoa dự Đại hội 6 của đảng mình, và nghe Molotov đọc lời chào mừng. Uống cạn ly ấy, ly rơi vỡ, Chu quỵ xuống; Molotov và Trương Văn Thiên, đại sứ Trung Quốc ở Liên Xô, đỡ lấy ông. Trương Văn Thiên giải thích với phía chủ rằng Chu gan yếu, từng đau một lần hồi Vạn lý trường chinh, mấy hôm nay lại làm việc căng; Molotov nói phía Liên Xô thật đáng trách và phải nhớ bài học này. Hôm sau tỉnh rượu, Chu hỏi người phiên dịch Sư Triết xem mình có nói gì mất tư cách không. Sư Triết đáp chỉ có một chỗ: người đọc lời chào mừng năm 1928 hẳn Chu muốn nói là Stalin, nhưng nói nhầm thành Molotov. Đoàn về Bắc Kinh chậm một ngày. Chu báo cáo kết quả hội đàm, nhận khuyết điểm say rượu với Mao, và sách chép lời Mao đáp:
+{: .text-justify}
+
+> Người ghiền rượu mà uống say là chuyện bình thường, nếu gặp tôi, tôi không đấu rượu với họ mà yêu cầu họ thi ăn ớt cùng tôi, lấy sở trường bù sở đoản!
+{: .notice .text-justify}
+
+Ở Genève, ngoài các phiên họp chung, Chu có ba cuộc gặp riêng được nhiều phía ghi lại: với Ngoại trưởng Anh, với Thủ tướng Pháp ở Bern, và với Hồ Chí Minh ở Liễu Châu. Bản ghi về mỗi cuộc gặp nằm rải trong nhiều loại giấy tờ, từ điện của đoàn Mỹ đánh về nước năm 1954, báo Đảng của Việt Nam và Trung Quốc viết gần bảy mươi năm sau, tới Sách trắng năm 1979 của Bộ Ngoại giao Việt Nam và thư của phái đoàn Trung Quốc gửi Liên Hợp Quốc cùng năm. Hai văn kiện năm 1979 đều được viết lúc hai nước đối đầu. Các nguồn kể ba cuộc gặp không giống nhau, nên mỗi cuộc gặp dưới đây được kể theo từng phía.
 {: .text-justify}
 
 ## Hai đồng chủ tịch
@@ -25,7 +37,7 @@ Ngoài các phiên họp chung, Chu có ba cuộc gặp riêng được nhiều 
 Phần Đông Dương của hội nghị do Anh và Liên Xô chủ tọa, và bắt đầu khi Ngoại trưởng Mỹ đã rời Genève. Hội nghị khai mạc ngày 26/4/1954 và bàn vấn đề Triều Tiên trước. John Foster Dulles dẫn đoàn Mỹ được một tuần rồi rời Genève ngày 3/5, để lại ghế trưởng đoàn cho Thứ trưởng Ngoại giao Walter Bedell Smith.
 {: .text-justify}
 
-Khi phần Đông Dương khai mạc ngày 8/5, Ngoại trưởng Anh Anthony Eden và Bộ trưởng Ngoại giao Liên Xô Vyacheslav Molotov làm đồng chủ tịch, luân phiên chủ tọa các phiên họp. Từ đó tới khi ký kết, theo báo Nhân Dân, là *"75 ngày đêm thương lượng, với 31 phiên họp"*. Chu Ân Lai, Thủ tướng kiêm Bộ trưởng Ngoại giao, được cử làm trưởng đoàn Trung Quốc hồi giữa tháng 4. Đoàn Việt Nam Dân chủ Cộng hòa do Phó Thủ tướng Phạm Văn Đồng dẫn, đoàn Pháp do Ngoại trưởng Georges Bidault dẫn. Trung Quốc tới Genève để làm gì thì báo Thế giới & Việt Nam, tờ báo của Bộ Ngoại giao Việt Nam, viết như sau:
+Khi phần Đông Dương khai mạc ngày 8/5, Ngoại trưởng Anh Anthony Eden và Molotov làm đồng chủ tịch, luân phiên chủ tọa các phiên họp. Từ đó tới khi ký kết, theo báo Nhân Dân, là *"75 ngày đêm thương lượng, với 31 phiên họp"*. Chu Ân Lai, Thủ tướng kiêm Bộ trưởng Ngoại giao, được cử làm trưởng đoàn Trung Quốc hồi giữa tháng 4. Đoàn Việt Nam Dân chủ Cộng hòa do Phó Thủ tướng Phạm Văn Đồng dẫn, đoàn Pháp do Ngoại trưởng Georges Bidault dẫn. Trung Quốc tới Genève để làm gì thì báo Thế giới & Việt Nam, tờ báo của Bộ Ngoại giao Việt Nam, viết như sau:
 {: .text-justify}
 
 > Trung Quốc đến Hội nghị với mục tiêu hàng đầu là sớm đạt được một giải pháp hòa bình ở Đông Dương nhằm tránh mọi sự can thiệp của Mỹ, tránh quốc tế hóa cuộc chiến tranh Đông Dương và đẩy chiến tranh xa biên giới bảo đảm an ninh phía nam Trung Quốc.
@@ -36,7 +48,10 @@ Khi phần Đông Dương khai mạc ngày 8/5, Ngoại trưởng Anh Anthony Ed
 Ngoài phòng họp, từ những tuần đầu, đoàn Trung Quốc đã mời khách xem phim, và mỗi nguồn kể buổi chiếu một kiểu. Bài báo Đảng Trung Quốc năm 2021 ghi tối 20/5, đoàn chiếu phim *"Lương Sơn Bá - Chúc Anh Đài"* ở sảnh một khách sạn ven hồ Genève, với thiệp mời viết theo đề nghị của Chu, mời khách *"thưởng thức một bộ phim ca kịch màu"* và gọi phim là *"Romeo và Juliet"* của Trung Quốc. Cũng bài báo này kể ngày 8/6, Chu đãi đoàn Anh rồi mời Eden xem phim. Eden khen *"phim màu sắc tươi, trang phục đẹp, nữ diễn viên chính diễn rất giỏi"*, và theo báo, còn gợi ý Trung Quốc xuất khẩu phim này.
 {: .text-justify}
 
-Sách kể thêm những chuyện bài báo không có, và không ghi ngày. Đoàn mang theo hai phim, chiếu trước phim tài liệu *"Lễ Quốc khánh năm 1952"*, và một nhà báo Mỹ hỏi có phải Trung Quốc đang xây dựng chủ nghĩa quân sự. Chu cho chiếu tiếp *"Lương Sơn Bá - Chúc Anh Đài"*, và bảo ghi lên giấy mời chữ *"Romeo và Juliet của Trung Quốc"*.
+Sách kể thêm những chuyện bài báo không có, và không ghi ngày. Đoàn mang theo hai phim, chiếu trước phim tài liệu *"Lễ Quốc khánh năm 1952"*. Một phóng viên Thụy Sĩ viết rằng khi những người lính Trung Quốc và các cô gái cầm hoa bước vào màn ảnh Genève, người xem *"không còn nhìn Trung Quốc với con mắt trước năm 1949 nữa"*, còn một nhà báo Mỹ hỏi có phải Trung Quốc đang xây dựng chủ nghĩa quân sự. Chu cho chiếu tiếp *"Lương Sơn Bá - Chúc Anh Đài"*.
+{: .text-justify}
+
+Hùng Hướng Huy, người lo báo chí của đoàn, sợ khán giả phương Tây không hiểu phim, nên định dịch lời thoại thành một tập mười sáu trang, đặt tên *"Bi kịch Lương - Chúc"*, phát trước buổi chiếu. Chu nói nếu ông là nhà báo thì ông sẽ không đọc tập ấy, và bảo ghi lên giấy mời chữ *"Romeo và Juliet của Trung Quốc"*. Hùng hỏi lại có được không; Chu đáp được, và rủ Hùng cược một chai Mao Đài. Theo sách, buổi chiếu kín chỗ, tới đoạn cuối trong phòng có tiếng khóc, và khi đèn bật lên có người khen phim *"còn cảm động hơn cả Shakespeare"*. Chu thắng cược, nhưng vẫn góp một chai Mao Đài để cả đoàn uống mừng.
 {: .text-justify}
 
 Cuộc gặp giữa Chu và Charlie Chaplin thì hai nguồn ghi khác nhau. Theo Bộ Ngoại giao Trung Quốc, Chu gặp Chaplin ngày 18/7, sau đó mời ông xem phim, và Chaplin nói với phóng viên Trung Quốc rằng *"phim hay lắm, mong các ông làm thêm nhiều phim loại này"*. Spence, qua Wikipedia tiếng Anh, chỉ ghi Chu ăn trưa với Chaplin, không ghi ngày.
@@ -126,8 +141,10 @@ Hiệp định được ký vào rạng sáng 21/7, nhưng văn bản ghi giờ 
 {: .text-justify}
 
 <details>
-<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 21 tài liệu khác</summary>
+<summary>Nguồn: Quyền Diên Xích, "Chu Ân Lai – khi Người rời khỏi Thánh đàn", trong <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 23 tài liệu khác</summary>
 <cite>
+<a target="_blank" href="https://www.dswxyjy.org.cn/n1/2024/0613/c423726-40255741.html">国际会议上的首度露面 – Viện Nghiên cứu Lịch sử và Văn kiện Đảng Trung ương</a><br>
+<a target="_blank" href="https://www.mfa.gov.cn/web/ziliao_674904/wjrw_674925/lrfbzjbzzl_674933/200011/t20001107_7950127.shtml">历任副部长及部长助理 (mục Trương Văn Thiên) – Bộ Ngoại giao Trung Quốc</a><br>
 <a target="_blank" href="https://special.nhandan.vn/hiep-dinh-geneva-1954/index.html">Hiệp định Geneva năm 1954 – Minh chứng cho bản lĩnh vững vàng của nền ngoại giao cách mạng Việt Nam – Báo Nhân Dân</a><br>
 <a target="_blank" href="https://special.nhandan.vn/visaolavituyen17/index.html">Vì sao là vĩ tuyến 17? – Báo Nhân Dân</a><br>
 <a target="_blank" href="https://baoquocte.vn/hoi-nghi-geneva-nam-1954-ve-dong-duong-15276.html">Hội nghị Geneva năm 1954 về Đông Dương – Báo Thế giới & Việt Nam</a><br>
