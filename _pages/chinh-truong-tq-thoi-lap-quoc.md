@@ -86,3 +86,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
 ### <a href="/dcstq-nguoi-nam-do">Kỳ 23: Người nằm đó</a>
+
+### <a href="/dcstq-muoi-ngay-de-tang">Kỳ 24: Mười ngày để tang</a>
