@@ -3,10 +3,11 @@ title: "Việt Nam: Mắc kẹt trong tư duy xã hội chủ nghĩa"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Đội quân danh dự áo trắng cầm cờ đỏ sao vàng diễu hành, phía sau là Lăng Chủ tịch Hồ Chí Minh ở Hà Nội]({{ 'assets/images/lky-vietnam.jpg' | absolute_url }})

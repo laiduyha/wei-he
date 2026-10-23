@@ -3,10 +3,11 @@ title: "Thái Lan: Tầng lớp dưới gây khuấy động"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Ảnh ghép: ba chân dung (một người đàn ông, hai phụ nữ) và hình vẽ khu nhà giàu cách xóm nghèo bằng bức tường dây thép gai]({{ 'assets/images/lky-thailand.jpg' | absolute_url }})

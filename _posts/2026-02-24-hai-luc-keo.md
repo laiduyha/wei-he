@@ -1,12 +1,12 @@
 ---
-title: "Thời cuộc 2026: Hai lực kéo"
+title: "Hai lực kéo"
 layout: single
 classes: wide
 categories:
-  - duong-cua-dao
+  - thoi-cuoc
 parent:
-  label: Đường của đạo
-  url: duong-cua-dao
+  label: Thời cuộc
+  url: thoi-cuoc
 ---
 
 ![alt]({{ 'assets/images/li-si-xun-jiang-fan-lou-ge-tu.jpeg' | absolute_url}})

@@ -88,7 +88,7 @@ Lần thứ hai, Đặng nói về trật tự xã hội. Đầu năm 1992, tron
 > Trật tự xã hội của Singapore coi như là tốt, họ quản lý nghiêm, chúng ta nên tham khảo kinh nghiệm của họ, và quản lý tốt hơn họ.
 {: .notice--warning .text-justify}
 
-Đoạn tiếp theo trong bài nói về ma túy và mại dâm. Lý, người còn [viết nhiều về Trung Quốc](/ly-quang-dieu/trung-quoc/lky-kt-trung-quoc/), đọc câu này theo cách của ông. Ông viết rằng khi đọc tin Đặng bảo người Trung Quốc làm tốt hơn Singapore, ông biết Đặng đã nhận lời thách mà ông lặng lẽ đưa ra đêm quốc yến năm 1978.
+Đoạn tiếp theo trong bài nói về ma túy và mại dâm. Lý, người còn [viết nhiều về Trung Quốc](/thoi-cuoc/ly-quang-dieu/trung-quoc/lky-kt-trung-quoc/), đọc câu này theo cách của ông. Ông viết rằng khi đọc tin Đặng bảo người Trung Quốc làm tốt hơn Singapore, ông biết Đặng đã nhận lời thách mà ông lặng lẽ đưa ra đêm quốc yến năm 1978.
 {: .text-justify}
 
 Theo Lý, sau năm 1992 có hàng trăm đoàn từ Trung Quốc sang Singapore, phần lớn không chính thức. Hội đồng Di sản Quốc gia Singapore ghi rằng nhiều quan chức Trung Quốc được cử sang đó học. Lý kể có một đoàn do Phó trưởng ban Tuyên truyền Từ Duy Thành dẫn đầu, ở lại mười ngày để nghe giới thiệu. Ngày 26/2/1994, ở Bắc Kinh, Trung Quốc và Singapore ký hiệp định hợp tác xây dựng Khu công nghiệp Tô Châu.

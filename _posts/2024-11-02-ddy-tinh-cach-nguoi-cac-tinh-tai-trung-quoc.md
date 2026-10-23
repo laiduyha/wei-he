@@ -1,15 +1,17 @@
 ---
 title: Tính cách người các tỉnh tại Trung Quốc
-permalink: /ddy-tinh-cach-nguoi-cac-tinh-tai-trung-quoc
+permalink: /thoi-cuoc/ddy-tinh-cach-nguoi-cac-tinh-tai-trung-quoc
 layout: single
 # classes: wide
 toc: true
 toc_label: Danh sách
 toc_icon: map
 toc_sticky: true
+categories:
+  - thoi-cuoc
 parent:
-  label: Đường của đạo
-  url: duong-cua-dao
+  label: Thời cuộc
+  url: thoi-cuoc
 ---
 
 > Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 21 (2000 - 2020), khi Trung Quốc phát triển vượt bậc.\

@@ -3,10 +3,11 @@ title: "Myanmar: Các vị tướng thay đổi phương hướng"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Một phụ nữ áo xanh đi cạnh hai sĩ quan quân đội Myanmar (chưa xác nhận danh tính từng người)]({{ 'assets/images/lky-myanmar.jpg' | absolute_url }})

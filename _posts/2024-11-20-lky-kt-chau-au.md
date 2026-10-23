@@ -3,10 +3,11 @@ title: "Châu Âu: Suy yếu và không hòa hợp"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Biểu tượng đồng euro cỡ lớn trước tòa nhà Ngân hàng Trung ương châu Âu ở Frankfurt]({{ 'assets/images/lky-euro-central-bank.jpg' | absolute_url }})

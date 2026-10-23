@@ -3,10 +3,11 @@ title: "Indonesia: Dịch chuyển khỏi trung ương"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Lễ chào cờ trước một dinh thự lớn có mái lưới đen hình cánh chim, hàng quân nghi lễ áo đỏ hai bên (địa điểm chưa xác nhận)]({{ 'assets/images/lky-indonesia.jpg' | absolute_url }})

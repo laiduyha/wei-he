@@ -3,10 +3,11 @@ title: "Châu Âu: Triển vọng tương lai"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Hình minh họa "Future of Europe": những con chim giấy gấp màu xanh và các ngôi sao châu Âu]({{ 'assets/images/lky-europe-future.jpeg' | absolute_url }})

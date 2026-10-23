@@ -3,11 +3,12 @@ title: "Một Trung Quốc mới: Con người, Xã hội và Kinh tế"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
   - trung-quoc
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Điện Kỳ Niên ở Thiên Đàn, Bắc Kinh]({{ 'assets/images/lky-beijing-china-language-society-main.jpg' | absolute_url }})

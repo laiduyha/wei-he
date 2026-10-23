@@ -1,13 +1,13 @@
 ---
 title: Lý Quang Diệu
 layout: single
-permalink: /ly-quang-dieu
+permalink: /thoi-cuoc/ly-quang-dieu
 classes: wide
 parent:
-  label: Chuyện người xưa
-  url: chuyen-nguoi-xua
+  label: Thời cuộc
+  url: thoi-cuoc
 categories: 
-  - chuyen-nguoi-xua
+  - thoi-cuoc
 ---
 
 ![alt]({{ 'assets/images/lee-kuan-yew-one-man-view-the-world.jpg' | absolute_url }})

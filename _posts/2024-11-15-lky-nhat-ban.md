@@ -3,10 +3,11 @@ title: "Nhật Bản: Dần bước vào sự tầm thường"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Hai cụ bà Nhật Bản đi giữa dòng người trên phố, một cụ đẩy xe đẩy]({{ 'assets/images/lky-japan-population-story-top.jpg' | absolute_url }})

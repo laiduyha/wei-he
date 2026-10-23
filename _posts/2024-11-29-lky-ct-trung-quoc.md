@@ -3,11 +3,12 @@ title: "Trung Quốc: Một chính quyền Trung Ương mạnh"
 layout: single
 classes: wide
 categories:
+  - thoi-cuoc
   - ly-quang-dieu
   - trung-quoc
 parent:
   label: Lý Quang Diệu
-  url: ly-quang-dieu
+  url: thoi-cuoc/ly-quang-dieu
 ---
 
 ![Ba lính cảnh vệ đi trước Thiên An Môn, chân dung Mao Trạch Đông trên cổng thành]({{ 'assets/images/lky-china-politics-congress.jpg' | absolute_url }})
