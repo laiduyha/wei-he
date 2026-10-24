@@ -5,8 +5,8 @@ classes: wide
 categories:
   - tho
 parent:
-  label: Đường của đạo
-  url: duong-cua-dao
+  label: Thơ văn
+  url: tho-van
 tags:
   - tho-van
 excerpt: "Nghĩ thương lời chị dặn dò"

@@ -2,10 +2,10 @@
 title: 莊子《山木》- Trang Tử《Thuyền rỗng》
 layout: single
 classes: wide
-categories: duong-cua-dao
+categories: tho
 parent:
-  label: Đường của đạo
-  url: duong-cua-dao
+  label: Thơ văn
+  url: tho-van
 tags:
   - tho-van
 ---

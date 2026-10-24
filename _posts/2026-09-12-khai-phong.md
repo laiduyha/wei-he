@@ -120,7 +120,7 @@ Với người học, cái then là **cái mình đã biết**. Càng biết nhi
 </a>
 </cite>
 
-*Thúc ư giáo dã*, tức là bị trói bởi cái mình được dạy. Cái then này khó thấy, vì nó làm bằng chính thứ đã giúp người học đi được tới đây. Con ếch dưới giếng cũng vậy, nó không thấy mình ở trong giếng; mảnh trời tròn trên đầu, với nó, là cả bầu trời, nên mới yên tâm mà [ồm ộp chê cả thiên hạ](/duong-cua-dao/chui-che).
+*Thúc ư giáo dã*, tức là bị trói bởi cái mình được dạy. Cái then này khó thấy, vì nó làm bằng chính thứ đã giúp người học đi được tới đây. Con ếch dưới giếng cũng vậy, nó không thấy mình ở trong giếng; mảnh trời tròn trên đầu, với nó, là cả bầu trời, nên mới yên tâm mà [ồm ộp chê cả thiên hạ](/tho/chui-che).
 {: .text-justify}
 
 ### Mở là để bung ra
