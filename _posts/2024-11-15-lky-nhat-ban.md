@@ -6,7 +6,7 @@ categories:
   - thoi-cuoc
   - ly-quang-dieu
 parent:
-  label: Lý Quang Diệu
+  label: Góc nhìn của Lý Quang Diệu về thế giới
   url: thoi-cuoc/ly-quang-dieu
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Lý Quang Diệu
+title: Góc nhìn của Lý Quang Diệu về thế giới
 layout: single
 permalink: /thoi-cuoc/ly-quang-dieu
 classes: wide
