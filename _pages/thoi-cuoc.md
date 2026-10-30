@@ -4,11 +4,9 @@ permalink: /thoi-cuoc
 classes: wide
 ---
 
-![Minh Hoàng và Dương Quý phi chơi cờ vây, tranh cuộn, thế kỷ 17]({{ 'assets/images/minh-hoang-duong-quy-phi-choi-co.jpg' | absolute_url }})
+![Chu Văn Củ, Trùng bình hội kỳ đồ (một đoạn), Cố cung Bắc Kinh]({{ 'assets/images/chu-van-cu-trong-binh-hoi-ky-do.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://commons.wikimedia.org/wiki/File:Emperor_Minghuang_and_Consort_Yang_Playing_Weiqi_1.png">
-《明皇貴妃弈棋圖》- 《Minh Hoàng, Quý phi chơi cờ》, tranh cuộn đời Minh hoặc Thanh, trước đây gán cho Tiền Tuyển - Freer Gallery of Art
-</a>
+<a href="https://commons.wikimedia.org/wiki/File:Zhou_Wenju_%E9%87%8D%E5%B1%8F%E4%BC%9A%E6%A3%8B%E5%9B%BE_Palace_Museum,_Illustrated_Section.jpg" target="_blank">周文矩《重屏會棋圖》- Chu Văn Củ《Trùng bình hội kỳ đồ》, đời Nam Đường (Commons ghi niên đại 942 - 961, không ghi là bản chép; ảnh đã tăng tương phản) - Cố cung Bắc Kinh</a>
 </cite>
 
 ## Danh sách
