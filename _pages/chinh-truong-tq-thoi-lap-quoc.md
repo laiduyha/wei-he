@@ -69,8 +69,6 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-khong-phai-chu-soai">Kỳ 15: Không phải chủ soái</a>
 
-### <a href="/dcstq-duong-toi-ban-dam-phan">Kỳ 16: Đường tới bàn đàm phán</a>
-
 ### <a href="/dcstq-uong-thay">Kỳ 17: Uống thay</a>
 
 ### <a href="/dcstq-ai-leo-lai-geneve">Ngoại truyện: Ai lèo lái Genève</a>
