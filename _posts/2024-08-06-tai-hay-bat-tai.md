@@ -14,6 +14,13 @@ parent:
 Ngô Trấn (吳鎮), "Lão tùng đồ" (老松圖, Crooked Pine), năm 1335, Bảo tàng Nghệ thuật Metropolitan (số hiệu 1985.120.1) – <a href="https://commons.wikimedia.org/wiki/File:Wu_Zhen_-_Crooked_Pine_-_1985.120.1_-_Metropolitan_Museum_of_Art.jpg" target="_blank">Wikimedia Commons</a>, tranh hết hạn bản quyền, ảnh chụp CC0, đã thu nhỏ
 </cite>
 
+> Ngô Trấn 吳鎮 là một trong Nguyên tứ gia 元四家, bốn họa sĩ lớn đời Nguyên, cùng Hoàng Công Vọng, Vương Mông, Nghê Toản. Lão tùng 老松圖 vẽ năm 1335, mực trên lụa, khổ 166,1 × 82,6 cm, nay ở Bảo tàng Nghệ thuật Metropolitan, New York.\
+>  \
+> Ông học lối Cự Nhiên 巨然 rồi đổi khác, rời lối *"đạm mặc khinh lam"* 淡墨輕嵐, mực nhạt sương mỏng, chuyển sang nét già mực ướt, sức bút cứng cỏi, hơi mực trầm dày. Nét tạo chất đá là trường phi ma thuân 長披麻皴, kiêm lối phủ phách 斧劈. Cổ mộc quái thạch qua tay ông cứng và có lực; ông cũng coi trọng chữ đề trên tranh phải hòa một mối với lối vẽ.\
+>  \
+> Cả bức chỉ một cây thông, một tảng đá, không núi, không người. Thân thông lớn mọc từ đáy lụa, vươn lên rồi gập ngược xuống như chữ "n" méo, nhánh thứ hai uốn xuống bên phải. Vỏ cây là mực loang ướt, mắt cây sẫm lại, viền thân không kẻ sắc mà mờ dần vào lụa. Lá là những chùm kim mảnh xòe như lông nhím, đậm ở giữa chùm. Tảng đá góc dưới phải loang xám, đậm ở chân, cỏ mảnh mọc ở gốc; ba dòng chữ đề đứng mép trái, ngang khoảng giữa. Thân gập xuống mà nét không mềm: cái già của cây nằm ở sức bút.
+{: .notice--info .text-justify}
+
 Một hôm Trang Tử cùng với học trò đi chơi ở trong núi. Thấy một cây to, cành lá rườm rà, có người đốn gỗ chống búa đứng bên mà không chặt:
 {: .text-justify}
 

@@ -15,7 +15,13 @@ parent:
 </a>
 </cite>
 
-> *"Sóng lừng ngoài khơi Kanagawa"*, ra đời cuối năm 1831, thời Edo, là bức đầu trong loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* của Katsushika Hokusai. Giữa tranh, một con sóng lớn đang dựng ngọn, cuộn thành xoắn ốc phía trên ba chiếc thuyền chở cá, còn núi Phú Sĩ hiện lên nhỏ ở phía sau. Loạt tranh dùng xanh Phổ, chất màu tổng hợp Nhật nhập từ Hà Lan, đậm và bền hơn hẳn chàm và xanh thài lài, những màu xanh mau phai mà tranh khắc Nhật dùng trước đó. Xanh thài lài dưới ánh nắng chỉ vài tháng đã ngả vàng lục.
+> Hokusai vẽ mẫu bức này cuối năm 1831, thời Edo, mở đầu loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* 冨嶽三十六景. Tranh khắc gỗ in thành nhiều bản, không có một bản gốc duy nhất. Bản in trong ảnh này nay ở Bảo tàng Nghệ thuật Metropolitan, New York.\
+>  \
+> Nghề in tranh thời ấy chia việc theo tay nghề: họa sĩ vẽ mẫu, thợ khắc đục ván, thợ in quét mực ép ván lên giấy thủ công, nhà xuất bản tổ chức và phát hành. Riêng bức này cần ít nhất bảy ván khắc. Đường viền của sóng vì thế là nét khắc: đều, sắc, không đổi đậm nhạt như nét bút lông. Xanh của sóng là xanh Phổ, chất màu tổng hợp Nhật nhập từ Hà Lan, dùng cùng với chàm; xanh Phổ bền màu, còn xanh thài lài phơi nắng vài tháng đã ngả vàng lục.\
+>  \
+> Sóng lớn chiếm nửa trái bức tranh, ngọn cong gập vào trong, xòe ra như bàn tay. Edmond de Goncourt tả đỉnh sóng ấy rách ra, rắc xuống một trận giọt nước mang hình móng thú. Từ đường cong của bọt sóng tách ra những đường cong nhỏ, lặp lại dáng sóng lớn thành từng đợt sóng con. Cả bố cục xoay theo một đường xoắn ốc có tâm đi qua giữa tranh, để hở đúng chỗ núi Phú Sĩ: ngọn núi nhỏ, đỉnh trắng, nằm lọt trong lòng sóng, tô cùng một lối xanh điểm trắng như sóng tiền cảnh. Sóng nhỏ ở tiền cảnh lại mang chính dáng núi ấy. Những thuyền dài xuôi theo lòng sóng, người chèo cúi rạp chỉ còn thấy đầu.\
+>  \
+> Chiều sâu đến từ phép phối cảnh học ở châu Âu, ghép với lối tranh truyền thống Nhật: tiền cảnh là khối sóng dữ, hậu cảnh là khoảng trống lặng, hai khối tương phản đẩy nhau ra xa. Lòng sóng xanh đậm, sườn sóng xanh nhạt; trời vàng nhạt, chân trời quanh núi xám sẫm. Có người cho rằng nên xem bức này từ phải sang trái.
 {: .notice--info .text-justify}
 
 ![Đường cong chữ S]({{ 'assets/images/whitney-johnson-smart-grow-curve.jpg' | absolute_url }})

@@ -17,7 +17,13 @@ tags:
 </a>
 </cite>
 
-> Bức tranh lụa của Phạm Khoan, đời Bắc Tống, có lẽ là tác phẩm duy nhất của ông còn lại. Năm 1949 tranh theo cổ vật Cố cung sang Đài Loan. Mãi đến năm 1958, người ta mới tìm thấy hai chữ "Phạm Khoan" giấu trong lùm cây, phía trên, hơi sau người đi cuối đoàn ngựa thồ.
+> Phạm Khoan sống đầu thời Bắc Tống, học lối Lý Thành và Kinh Hạo, rồi sau nhiều năm ngắm núi thật mới thành lối riêng. Khê sơn hành lữ 谿山行旅圖, tranh lụa nay ở Cố cung Đài Bắc, có lẽ là tác phẩm duy nhất của ông còn lại. Năm 1949 tranh theo cổ vật Cố cung sang Đài Loan; đến 1958 người ta mới tìm thấy hai chữ "Phạm Khoan" giấu trong lùm cây phía trên, hơi lùi sau người đi cuối đoàn lừa thồ.\
+>  \
+> Bức tranh là ví dụ hàng đầu còn lại của lối sơn thủy hoành tráng buổi đầu Bắc Tống, dựng theo bố cục ba tầng. Tiền cảnh là gò đá phủ cây nằm giữa, đoàn lừa thồ đi bên dưới; hậu cảnh là dãy núi dựng thành khối, chiếm hai phần ba trên của lụa, đứng thẳng giữa tranh như một bức tường, đỉnh đội mũ cây đen. Đó là lối cao viễn 高遠, núi nhìn từ dưới lên. Giữa núi và tiền cảnh, họa sĩ để trống một dải ngang làm sương: chân núi biến vào khoảng lụa không nét, núi tách khỏi đất và lùi ra xa.\
+>  \
+> Mặt vách vẽ bằng vũ điểm thuân 雨點皴: viền đá vạch bằng nét mực góc cạnh, bên trong chấm đi chấm lại những nét ngắn như hạt mưa, mực đậm nhạt chồng lên nhau cho ra chất đá núi; nét chấm đổi cỡ và đổi hướng theo từng vị trí đá. Cây trên đỉnh chấm mực đậm nhạt vừa phải, thân vạch giản lược thành chữ V mực đậm. Dải thác trắng mảnh bên phải vách không vẽ gì: đó là lụa để trống, màu lụa nguyên làm nước đổ.\
+>  \
+> Dưới chân, suối nằm ngang, tảng đá lớn chắn tiền cảnh, đoàn lữ khách nhỏ xíu đi mép phải. Cả bức lụa ngả nâu tối, chỉ dải sương và dải thác sáng lên; một nghiên cứu năm 2025 cho rằng cảnh vẽ lúc hoàng hôn cuối hạ. Núi lớn choán trọn tầm mắt, người nhỏ đến mức phải tìm mới thấy: cái tương phản ấy bày lòng kính sợ trước sức lớn của tự nhiên.
 {: .notice--info .text-justify}
 
 ## 走路

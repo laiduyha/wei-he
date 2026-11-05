@@ -16,7 +16,11 @@ parent:
 </a>
 </cite>
 
-> Mã Viễn, họa sĩ đời Nam Tống, vẽ bức này trên một tờ album lụa. Góc trên bên phải có hai câu thơ tương truyền của vua Ninh Tông: *"Xúc tụ dã hoa đa tự vũ, tị nhân u điểu bất thành đề"* (hoa dại chạm tay áo như tự múa, chim lánh người không cất nổi tiếng). Tranh nay ở Bảo tàng Cố cung Đài Bắc.
+> Mã Viễn vẽ tờ album này trên lụa thời Nam Tống, khổ 27,4 × 43,1 cm, nay ở Cố cung Đài Bắc, một trong số ít tờ tranh chắc chắn của ông. Góc trên phải có hai câu thơ tương truyền của vua Ninh Tông.\
+>  \
+> Bố cục theo lối mà người đương thời gọi là "Mã một góc" 馬一角: chủ thể dồn vào một góc, phần còn lại để trống. Góc dưới trái là gốc liễu lớn, thân mực đậm, nét gãy, vỏ điểm chấm đen; một ông áo trắng mũ cao vuốt râu nhìn lên, sau gốc cây là tiểu đồng ôm đàn. Từ thân cây, những cành liễu buông nét rất mảnh, dài, rủ vào giữa tranh. Hai con chim nhỏ, một đậu trên cành, một bay phía trên.\
+>  \
+> Nửa phải bức tranh gần như lụa trần: một mép bờ nước nhạt, vài bụi cây con sát mép phải, và hai câu thơ. Khoảng lụa không vẽ ấy thành mặt nước, thành không khí mùa xuân. Ông áo trắng ở góc đặc, nhìn ra chính quãng trống đó, nơi cành liễu rủ tới và câu thơ nằm.
 {: .notice--info .text-justify}
 
 > **青原惟信禪師**\
