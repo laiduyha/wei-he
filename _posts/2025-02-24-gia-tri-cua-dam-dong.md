@@ -10,12 +10,20 @@ parent:
   url: dam-dong
 ---
 
-![Flora's Wagon of Fools]({{ 'assets/images/hendrik-pot-flora-wagon-of-fools.jpeg' | absolute_url }})
+![Hendrik Gerritsz Pot, Flora's Mallewagen]({{ 'assets/images/hendrik-pot-flora-mallewagen.jpg' | absolute_url }})
 > <cite>
-<a href="https://en.wikipedia.org/wiki/Hendrik_Gerritsz_Pot" target="_blank">Hendrik Pot《Flora's Wagon of Fools》- Hendrik Pot《Chuyến xe ngu ngốc của Flora》</a>
+<a href="https://commons.wikimedia.org/wiki/File:Flora%27s_Wagon_of_Fools_(Flora%27s_Mallewagen)_tulipomania,_Hendrik_Gerritsz_Pot_c1637.jpg" target="_blank">Hendrik Gerritsz Pot《Flora's Mallewagen》- Hendrik Gerritsz Pot《Cỗ xe kẻ ngốc của Flora》, sơn dầu trên gỗ, 61 × 83 cm, khoảng 1637 - 1640 – Bảo tàng Frans Hals, Haarlem</a><br>
+<a href="https://artsandculture.google.com/asset/flora-s-wagon-of-fools-hendrick-gerritsz-pot/MgFVjgTMo1Ftxg" target="_blank">Flora's Wagon of Fools - Cỗ xe kẻ ngốc của Flora - Google Arts &amp; Culture, Bảo tàng Frans Hals</a>
 </cite>
 
-Khoảng năm 1637, họa sĩ Hà Lan Hendrik Gerritsz Pot vẽ một bức tranh: cỗ xe của Nữ thần Hoa – Flora – đang chạy. Trên xe, những người Hà Lan đủ mọi tầng lớp chen chúc nhau: quý tộc ngồi cạnh thợ dệt, thương nhân kế bên nông dân. Tay ai cũng cầm một bông tulip. Cỗ xe không có người cầm cương. Nó đang lao về phía biển.
+> Hendrik Gerritsz Pot vẽ bức này khoảng 1637 - 1640, ngay sau khi chợ tulip vỡ. Tranh sơn dầu trên gỗ, nay ở Bảo tàng Frans Hals, Haarlem. *Mallewagen* là xe của những kẻ ngốc. Pot dựng tranh theo một bản khắc của Crispijn van der Passe II.\
+>  \
+> Đây là tranh ngụ ý (allegory), thể loại Pot đôi khi vẽ: năm người đi cùng Flora, mỗi người đứng thay cho một thói xấu, và bảo tàng gọi tên từng người. Trong ba gã đội mũ hề, Leckebardt (thói tham ăn uống) không rời chén rượu, Graegrijk (thói hám tiền) ôm túi bạc, còn Liegwagen (thói ba hoa) cầm chuông kể chuyện rỗng. Bà Vergaeral (thói mê sưu tầm) cân củ tulip trên đĩa cân, vì thời ấy củ tulip bán theo cân. Con chim ở góc trên bên phải là chim hy vọng, đang bay khỏi bà IJdel Hoop (hy vọng hão).\
+>  \
+> Pot đặt cỗ xe giữa hai đầu bức tranh. Góc xa bên trái là thành Haarlem với tháp nhà thờ St Bavo; phía bên phải, sau mũi xe, là bờ biển và những con thuyền buồm chòng chành trong sóng. Màu đỏ nằm ở hai đầu xe, trên áo Flora và áo người đàn bà ở mũi, nổi lên giữa cánh buồm nâu cam và nền trời xanh.
+{: .notice--info .text-justify}
+
+Khoảng năm 1637 - 1640, họa sĩ Hà Lan Hendrik Gerritsz Pot vẽ một bức tranh: cỗ xe của Nữ thần Hoa – Flora – đang chạy. Trên xe là Flora, ba gã đội mũ hề và hai người đàn bà; chỉ Flora cầm tulip. Thợ dệt Haarlem bỏ việc, đi bộ theo sau xe. Cỗ xe chạy bằng buồm, không có người cầm cương. Nó đang lao về phía biển.
 {: .text-justify}
 
 Pot vẽ bức tranh này ngay sau khi cơn sốt hoa tulip ở Hà Lan vỡ. Năm 1634, giá tulip bắt đầu tăng. Tháng 2 năm 1637, nó sụp đổ. Khoảng giữa là một trong những cơn sốt đầu cơ sớm nhất được sử ghi lại – và là lần đầu tiên một đám đông nhận ra rằng niềm tin tập thể có thể tạo ra giá trị thật, miễn là không ai dừng lại hỏi "vì sao".
@@ -61,7 +69,7 @@ Có một câu hỏi đáng lẽ phải có từ đầu: tại sao một củ tu
 Cuốn sách của Mackay không chỉ viết về tulip. Ông dành hẳn hai chương cho South Sea Bubble và Mississippi Scheme – hai cơn sốt tài chính ở Anh và Pháp vào năm 1720, khi người ta đổ tiền vào những công ty hứa hẹn làm giàu từ những vùng đất chưa ai biết tới. Cả hai đều kết thúc giống nhau: đám đông rút lui, giá trị tan biến, những người đến sau cùng trắng tay. Cỗ xe của Flora không chỉ chạy một lần. Nó chạy qua mọi thời, mọi thị trường, mọi thứ mà con người có thể gán cho một cái giá. Nó chỉ đổi người cầm hoa.
 {: .text-justify}
 
-Trong bức tranh của Pot, những kẻ trên cỗ xe không biết mình sắp lao xuống biển. Họ đang cười. Có người giơ cao bông tulip như một chiến lợi phẩm. Người đàn bà ngồi giữa xe – Flora – không nhìn đường. Cỗ xe không có phanh.
+Trong bức tranh của Pot, những kẻ trên cỗ xe không biết mình sắp lao xuống biển. Người đàn bà ngồi ghế cao ở đuôi xe – Flora – không nhìn đường. Cỗ xe không có phanh.
 {: .text-justify}
 
 Cơn sốt tulip đã kết thúc gần bốn trăm năm. Nhưng cỗ xe của Flora chưa từng dừng lại.

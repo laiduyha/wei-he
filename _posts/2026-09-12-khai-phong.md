@@ -8,12 +8,19 @@ parent:
   url: hoc-hanh
 ---
 
-![alt]({{ 'assets/images/wang-mian-mo-mei-tu.jpg' | absolute_url }})
+![Vương Miện, Mặc Mai Đồ]({{ 'assets/images/wang-mian-mo-mei-tu.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.dpm.org.cn/collection/paint/228508.html">
-王冕《墨梅图》- Vương Miện《Mặc Mai Đồ》
+王冕《墨梅圖》- Vương Miện《Mặc Mai Đồ》, một đoạn trong cuốn ghép tranh năm nhà đời Nguyên, mực trên giấy, 31,9 × 50,9 cm – Cố cung Bắc Kinh
 </a>
 </cite>
+
+> *Mặc mai đồ* 墨梅圖 của Vương Miện 王冕 là một đoạn trong cuốn tranh năm nhà đời Nguyên ở Cố cung Bắc Kinh. Năm bức của năm họa sĩ có khổ gần nhau, người đời sau bồi chung thành một cuốn. Bức này vẽ mực trên giấy, đóng hai ấn Nguyên Chương 元章 và Văn vương tử tôn 文王子孫. Tranh từng qua tay Lương Thanh Tiêu 梁清標 rồi vào nội phủ nhà Thanh, có chép trong *Thạch cừ bảo cấp tục biên* 石渠寶笈續編.\
+>  \
+> Vương Miện giỏi nhất mặc mai, thường vẽ một cành mai nằm ngang giữa khổ tranh, thân cành kéo dài mấy thước. Bức này theo đúng lối ấy: cành mọc từ mép phải, vươn ngang sang trái gần hết khổ, ngọn mảnh dần như sợi chỉ. Thân cành vẽ mực đậm, chấm rêu đen dọc thân; những cành nhỏ nét mảnh và cứng đâm chéo lên.\
+>  \
+> Trang Cố cung tả cảnh này là một cành mai đâm ngang 一枝梅花橫出, thân cành thanh mà thẳng, hoa thưa thoáng. Hoa dày ở đầu cành bên phải, thưa dần về phía ngọn bên trái. Nửa dưới tờ giấy để trống hẳn. Chữ đề nằm ở khoảng trống phía trên, gồm thơ tự đề của Vương Miện và thơ đề của vua Càn Long.
+{: .notice--info .text-justify}
 
 ## Cửa đóng then cài
 

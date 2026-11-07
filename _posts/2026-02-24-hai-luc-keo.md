@@ -9,12 +9,19 @@ parent:
   url: thoi-cuoc
 ---
 
-![alt]({{ 'assets/images/li-si-xun-jiang-fan-lou-ge-tu.jpeg' | absolute_url}})
+![Tương truyền Lý Tư Huấn, Giang Phàm Lâu Các]({{ 'assets/images/li-si-xun-jiang-fan-lou-ge-tu.jpeg' | absolute_url}})
 > <cite>
-<a target="_blank" href="https://www.sohu.com/a/532507153_121124763">
-李思训《江帆楼阁图》- Lý Tư Huấn《Giang Phàm Lâu Các Đồ》
+<a target="_blank" href="https://digitalarchive.npm.gov.tw/Painting/Content?pid=14&Dept=P">
+李思訓《江帆樓閣》- Lý Tư Huấn《Giang Phàm Lâu Các》, tương truyền Lý Tư Huấn, màu trên lụa, 101,9 × 54,7 cm – Cố cung Đài Bắc
 </a>
 </cite>
+
+> Bức trục lụa này tương truyền của Lý Tư Huấn 李思訓, họa sĩ đời Đường nổi tiếng với lối kim bích sơn thủy 金碧山水, là tổ của Bắc tông sơn thủy. Tranh không có chữ ký hay ấn của người vẽ; tên tác giả lấy theo một nhãn cũ. Cố cung Đài Bắc, nơi giữ tranh, thấy trong tranh có trang phục và kiến trúc cuối Đường, Bắc Tống, nên cho đây là bản phỏng của họa viện thời Tống Huy Tông (1101 - 1125). Phó Hy Niên 傅熹年 nhận ra bố cục bức này gần như trùng với nửa trái bức *Du xuân đồ* 游春圖 của Triển Tử Kiền 展子虔 đời Tùy, nên cho rằng hai tranh chung một bản gốc.\
+>  \
+> Cố cung Đài Bắc ghi bố cục và nét vẽ cây, trúc trong tranh đều không giống tranh Đường, nhưng tranh giữ được nét thanh lục sơn thủy 青綠山水 đời Đường. Núi đá viền bằng nét mực rồi tô xanh lục, xanh lam, không dùng nét thuân 皴. Lá cây vẽ lối giáp diệp 夾葉, viền thành khuôn đều như hoa văn, nặng tính trang trí. Đấu củng, cột kèo quét son đỏ, theo lối bạch bích đan doanh 白壁丹楹, tường trắng cột son. Sắc son ấy xen giữa núi xanh lục, xanh lam. Hồ sơ của Cố cung còn ghi kỹ thuật giới họa 界畫.\
+>  \
+> Họa sĩ dựng cảnh theo lối nhìn từ trên cao xuống, nên người xem nhìn được vào tận trong nhà, trong sân. Nửa trên tranh gần như để trống làm mặt sông, trên đó có ba cánh buồm nhỏ. Núi đổ từ góc trên bên trái xuống, tán thông xếp tầng đều đặn. Góc dưới bên trái, dãy nhà mái xám xanh, cột đỏ hồng khuất sau rặng thông. Trên bãi ven sông bên phải có hai người đứng trò chuyện; thấp hơn là một người cưỡi lừa và mấy người gánh đồ, ai cũng rất nhỏ.
+{: .notice--info .text-justify}
 
 > **西塞山怀古**\
 >  \

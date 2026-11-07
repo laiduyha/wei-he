@@ -8,12 +8,23 @@ parent:
   url: duong-cua-dao
 ---
 
-![alt]({{ 'assets/images/soga-shohaku-dragon-and-clouds.jpg' | absolute_url }})
+![Soga Shōhaku, Long đồ]({{ 'assets/images/soga-shohaku-dragon-and-clouds.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.artgallery.nsw.gov.au/collection/works/205.2007/">
-Soga Shōhaku《Dragon and Clouds》- Soga Shōhaku《Long Vân Đồ》
-</a>
+曾我蕭白《龍図》- Soga Shōhaku《Long đồ》, một trục, mực trên lụa, 96,5 × 33,5 cm – Art Gallery of New South Wales, Sydney
+</a><br>
+<a href="https://en.wikipedia.org/wiki/Soga_Sh%C5%8Dhaku" target="_blank">Soga Shōhaku - Wikipedia tiếng Anh</a><br>
+<a href="https://ja.wikipedia.org/wiki/%E6%9B%BE%E6%88%91%E8%95%AD%E7%99%BD" target="_blank">曾我蕭白 - Wikipedia tiếng Nhật</a>
 </cite>
+
+> Soga Shōhaku 曾我蕭白 tự nhận mình thuộc dòng tranh của Soga Jasoku 曾我蛇足, họa sĩ thời Muromachi. Shōhaku lấy hiệu Jasokuken 蛇足軒 và ký tranh là Jasoku đời thứ mười. *Long đồ* là một trục mực trên lụa, nay ở Art Gallery of New South Wales, Sydney.\
+>  \
+> Shōhaku có lẽ học từ dòng Jasoku lối dùng mực đậm, bút thô ráp, vẽ cây và đá biến dạng; nét mực to của ông chịu ảnh hưởng Hakuin 白隠. Ông vỡ mộng với trường phái Kanō, quay về lối bút cũ và vẽ phần lớn bằng mực, dù lối ấy đã lỗi thời. Năm 1968, loạt bài *Kỳ tưởng chi hệ phổ* 奇想の系譜 của Tsuji Nobuo 辻惟雄 đưa ông vào hàng họa sĩ kỳ tưởng, lối vẽ dữ dội làm người xem giật mình. Chỗ mạnh của ông là vẽ từng phần tỉ mỉ, chính xác, mà vẫn nắm táo bạo thế động của vật. Những điều này nói về lối vẽ chung của Shōhaku, không riêng bức này.\
+>  \
+> Trục tranh dọc, chỉ có mực trên nền lụa ngả vàng. Trên cùng là mây cuộn tròn bằng mực loang nhạt, sáng lên như một vòng xoáy. Giữa tranh, một ngọn sóng lớn uốn vòm từ trái sang, đầu sóng là những cuộn bọt xoắn vẽ bằng nét nhỏ, dày. Mảng mực đậm nhất nằm sau vòm sóng, và đầu rồng hiện ra trước mảng tối ấy, quay sang trái, mắt lồi trắng, miệng há. Râu rồng dài, cong, vắt ngang nền tối.\
+>  \
+> Thân rồng phủ vảy nét đều, uốn xuống dưới, bị sóng che từng khúc, nên con rồng chỉ lộ ra từng phần. Bên trái, một vách đá dựng nghiêng từ giữa tranh xuống gần đáy, nét vuông đậm nhạt xen nhau. Dưới đáy, sóng cuộn lớn, và từ bọt sóng góc dưới bên phải một móng rồng ba ngón vươn ra. Chỗ có màu duy nhất là ấn đỏ nhỏ ở góc dưới bên trái.
+{: .notice--info .text-justify}
 
 ## Trói người vào giá
 

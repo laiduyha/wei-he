@@ -8,12 +8,19 @@ parent:
   url: duong-cua-dao
 ---
 
-![Tranh Trang Chu mộng hồ điệp, thế kỷ 16]({{ 'assets/images/lu-zhi-zhuangzi-butterfly-dream.jpg' | absolute_url }})
+![Lục Trị, Trang Chu mộng điệp, giữa thế kỷ 16]({{ 'assets/images/lu-zhi-zhuangzi-butterfly-dream.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg">
-陆治《庄周梦蝶》- Lục Trị《Trang Chu mộng điệp》
-</a>
+<a href="https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg" target="_blank">陸治《莊周夢蝶》- Lục Trị《Trang Chu mộng điệp》, ảnh là nửa trái tờ album, mực trên lụa, nguyên tờ 29,4 × 51,4 cm, giữa thế kỷ 16</a><br>
+<a href="https://www.asianart.com/exhibitions/taoism/butterfly.html" target="_blank">Zhuangzi Dreaming of a Butterfly - Trang Chu mộng điệp - Asian Art Museum, triển lãm Taoism and the Arts of China</a><br>
+<a href="https://zh.wikipedia.org/wiki/%E9%99%B8%E6%B2%BB" target="_blank">陸治 - Lục Trị - Wikipedia tiếng Trung</a>
 </cite>
+
+> Ảnh trên chỉ là nửa trái tờ tranh. Cả tờ là tờ đầu một tập album, Lục Trị vẽ giữa thế kỷ 16 đời Minh, mực trên lụa. Lục Trị theo học Văn Trưng Minh, thi nhiều lần không đỗ, chuyển sang thư họa rồi ẩn ở Chi Hình sơn.\
+>  \
+> Tranh chỉ dùng mực, không màu. Cành liễu buông từ mép trên xuống như rèm, lá liễu chấm bằng những nét bút đậm và dài đổ xiên. Dưới rèm, hai con bướm nhỏ vẽ nhạt. Trang Chu nằm gục trên một tảng đá phẳng, mắt nhắm; người và áo chỉ có nét mảnh, đều, gần như không tô. Tảng đá dưới ông là một mảng mực ướt và đậm, lớn hơn cả người nằm. Phần lớn mặt lụa để trống, chỉ một dãy núi nhạt thấp xa bên trái và một đường dốc mảnh làm mặt đất. Góc trên trái có hai chữ lớn đề tên tranh, viết đứng, dưới đóng dấu đỏ.\
+>  \
+> Mực nặng nhất dồn vào tảng đá, mực nhẹ nhất vào người ngủ và hai con bướm; người vẽ nhạt nằm trên đá nặng, bướm nhạt bay dưới rèm liễu đậm.
+{: .notice--info .text-justify}
 
 ## 梦蝶
 昔者莊周夢為胡蝶，\
@@ -61,6 +68,6 @@ Chu và bướm ắt phải khác phận,\
 
 > <cite>
 <a target="_blank" href="https://vi.wikipedia.org/wiki/Nam_Hoa_kinh">
-庄子《南华经》- Trang Tử《Nam Hoa Kinh》
+莊子《南華經》- Trang Tử《Nam Hoa Kinh》
 </a>
 </cite>

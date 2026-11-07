@@ -10,12 +10,18 @@ parent:
   url: duong-cua-dao
 ---
 
-![alt]({{ 'assets/images/ma-yuan-san-ge-peng-you.jpg' | absolute_url }})
+![Triệu Mạnh Kiên, Tuế hàn tam hữu đồ]({{ 'assets/images/trieu-manh-kien-tue-han-tam-huu.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.puzdy.com/254992.html">
-马远《三个朋友 - 指松、竹、梅》- Mã Viễn《Ba người bạn - Thông, Trúc, Mai》
-</a>
+<a href="https://commons.wikimedia.org/wiki/File:Three_Friends_of_Winter_by_Zhao_Mengjian.jpg" target="_blank">趙孟堅《歲寒三友圖》- Triệu Mạnh Kiên《Tuế hàn tam hữu đồ》, tờ trong tập《墨林拔萃》, mực trên giấy, 32,2 × 53,4 cm – Cố cung Đài Bắc</a><br>
+<a href="https://digitalarchive.npm.gov.tw/Painting/Content?pid=14643&Dept=P" target="_blank">墨林拔萃 冊 宋趙孟堅歲寒三友圖 - Mặc lâm bạt tụy, tập tranh, Triệu Mạnh Kiên《Tuế hàn tam hữu đồ》 - Kho số Cố cung Đài Bắc</a>
 </cite>
+
+> Bức tranh của Triệu Mạnh Kiên 趙孟堅 đời Tống là một tờ trong tập *Mặc lâm bạt tụy* 墨林拔萃, mực trên giấy, nay ở Cố cung Đài Bắc.\
+>  \
+> Tên tranh gọi tùng, trúc, mai là ba người bạn của mùa giá rét. Theo trang của Cố cung Đài Bắc, họa sĩ bẻ ba cành tùng, trúc, mai xuống, tức lối chiết chi 折枝, rồi ghép lại theo kiểu cắm hoa dựng cảnh (sáp hoa cấu cảnh 插花構景), để ba loài cây gom vào một khung tranh. Toàn bức chỉ dùng mực nước, không có màu.\
+>  \
+> Cùng trang ấy tả lối bút riêng cho từng loài. Cành mai vươn thẳng, cánh hoa khoanh bằng mực nhạt rồi điểm thêm mực đậm cho nổi lên. Lá trúc dứt khoát như được gọt bằng dao. Lá kim của tùng đan chéo nhau, đều đặn mà vẫn có chỗ đổi khác.
+{: .notice--info .text-justify}
 
 Một võ sĩ vô cùng kiêu ngạo đến chào đại sư Thiền Tông. Anh ta vốn là một võ sĩ xuất sắc và nổi tiếng. Thế nhưng khi nhìn thấy vẻ trang nghiêm và cử chỉ nhã nhặn của thiền sư, tự nhiên anh ta cảm thấy tự ti.
 {: .text-justify}
