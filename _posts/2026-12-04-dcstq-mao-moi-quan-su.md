@@ -30,7 +30,7 @@ Ngày 22/10, Uông Đông Hưng, Chủ nhiệm Văn phòng Trung ương, tới n
 
 ## Vọng Thành Cương
 
-Chỗ ở của ba người là ngôi nhà hai tầng của Hứa Quang Hữu, nguyên hiệu trưởng Trường Bộ binh Nam Xương thuộc Quân khu Phúc Châu. Từ ngày 9/11/1969, mỗi sáng hai vợ chồng Đặng đi bộ chừng một cây số tới Xưởng sửa chữa máy kéo huyện Tân Kiến, làm khoảng ba tiếng rưỡi rồi về.
+Chỗ ở của ba người là ngôi nhà hai tầng của Hứa Quang Hữu, nguyên hiệu trưởng Trường Bộ binh Nam Xương thuộc Quân khu Phúc Châu. Từ ngày 9/11/1969, mỗi sáng hai vợ chồng Đặng đi bộ tới Xưởng sửa chữa máy kéo huyện Tân Kiến, làm khoảng ba tiếng rưỡi rồi về.
 {: .text-justify}
 
 Người nhận Đặng ở xưởng là trưởng phân xưởng Đào Đoan Tấn. Đặng hỏi anh một câu:
@@ -39,18 +39,48 @@ Người nhận Đặng ở xưởng là trưởng phân xưởng Đào Đoan T�
 > Xưởng có còn Hồng vệ binh nữa không?
 {: .notice .text-justify}
 
-Đào xếp Đặng vào tổ sửa máy, việc đầu tiên là rửa chi tiết máy bằng dầu diesel. Sau đó Đào cho ông xem bản vẽ để vạch dấu, nhưng thấy việc tỉ mỉ này làm khổ mắt người già, anh hỏi ý Đặng rồi chuyển ông sang làm nguội. Đó là nghề Đặng đã làm từ hồi ở Pháp, khi còn là thợ của hãng Renault, và ở Tân Kiến tay nghề ấy chưa mất. Trác Lâm ở tổ điện, cùng các nữ công nhân tháo và rửa cuộn dây.
+Đào xếp Đặng vào tổ sửa máy, việc đầu tiên là rửa chi tiết máy bằng dầu diesel. Tay ngâm dầu lâu ngày, ông bị dị ứng, da hay nổi mẩn. Sau đó Đào cho ông xem bản vẽ để vạch dấu, nhưng thấy việc tỉ mỉ này làm khổ mắt người già, anh hỏi ý Đặng rồi chuyển ông sang làm nguội. Đó là nghề Đặng đã làm từ hồi ở Pháp, khi còn là thợ của hãng Renault, và ở Tân Kiến tay nghề ấy chưa mất. Xếp theo bậc thợ, tay nghề ông ngang thợ nguội bậc bốn. Mọi người bảo ông mệt thì nghỉ một lát, ông đáp bằng giọng Tứ Xuyên rằng ra chút mồ hôi người lại dễ chịu hơn. Trác Lâm ở tổ điện, cùng các nữ công nhân tháo và rửa cuộn dây.
+{: .text-justify}
+
+Người đứng đầu xưởng khi đó là La Bằng, vốn là một tướng của đại quân Lưu - Đặng, bị chỉnh trong Cách mạng văn hóa nên mới về Tân Kiến. Để Đặng yên tâm lao động, La bố trí người canh gác, rồi lấy cớ tổng vệ sinh mà cho xóa những khẩu hiệu thời Cách mạng văn hóa trong xưởng có dính tới Đặng.
+{: .text-justify}
+
+Trưa, hai vợ chồng về nhà ăn cơm. Buổi chiều họ cùng đọc sách, tối đúng 8 giờ thì nghe bản tin của Đài Phát thanh Nhân dân Trung ương. Trác Lâm viết cho mỗi người con một lá thư, kể tình cảnh của cha mẹ. Đặng Dung, cô con gái mà cả nhà gọi là Mao Mao, nhận thư trên cao nguyên hoàng thổ Thiểm Bắc. Thấy lại nét chữ của mẹ sau bấy lâu, cô khóc mãi.
 {: .text-justify}
 
 ## Những năm ở xưởng
 
-Sách chép rằng mấy ngày đầu người cán bộ được tỉnh cử tới quản lý gia đình không biết gọi Đặng thế nào: gọi trống tên thì hỗn, gọi "đồng chí" thì không được. Đặng bảo anh cứ gọi mình là "lão Đặng". Cũng theo sách, trong mấy năm ở đây ông đọc trọn "Tam quốc diễn nghĩa", "Hồng lâu mộng", "Thủy hử" và "Tây du ký".
+Sách chép rằng mấy ngày đầu người cán bộ được tỉnh cử tới quản lý gia đình không biết gọi Đặng thế nào: gọi trống tên thì hỗn, gọi "đồng chí" thì không được. Đặng bảo anh cứ gọi mình là "lão Đặng". Trong mấy năm ở đây, ông đọc trọn "Tam quốc diễn nghĩa", "Hồng lâu mộng", "Thủy hử" và "Tây du ký".
 {: .text-justify}
 
-Năm 1970, Đặng viết thư lên Trung ương xin cho Phác Phương về sống cùng cha mẹ. Năm 1971, Phác Phương được đưa về Giang Tây. Uông Đông Hưng giúp lo chuyện đi học cho hai người con nhỏ là Mao Mao và Phi Phi, còn những người con khác thỉnh thoảng về thăm.
+Đường lớn từ xưởng về "lầu tướng quân", ngôi nhà ba người ở, dài sáu dặm, tức chừng ba cây số, lại phải đi qua một cái chợ đông người. Dân quanh đó thấy Đặng đi qua thì hay vây lại xem, nửa tiếng đường thường thành một tiếng, và đi như thế không an toàn. Công nhân trong xưởng bỏ ra hai ngày, làm riêng cho ông một lối nhỏ đi thẳng từ xưởng về nhà. Theo lối này, ông về tới nhà chỉ mất hai mươi phút.
 {: .text-justify}
 
-Người đứng đầu Giang Tây khi đó là Trình Thế Thanh, tổ trưởng tổ lãnh đạo hạt nhân Ủy ban cách mạng tỉnh. Sách còn kể, khi Đặng ở đây được sáu, bảy tháng, Trình tới hỏi tư tưởng ra sao, có khó khăn gì không. Đặng chỉ đáp:
+Mưa hay nắng, ngày nào Đặng cũng tới xưởng đúng giờ. Bước vào cửa, ông cười, chào mọi người bằng tiếng Tứ Xuyên; tan ca lại chào hẹn mai gặp. Thợ nào nghỉ một hai hôm, lúc gặp lại ông hỏi hôm qua sao không đi làm, có phải ốm không. Đồ Tông Lễ, một người thợ cũ, nhớ nhất lần anh đang giũa ốc thì mạt sắt bắn vào mắt Đặng. Anh sợ hết hồn, vì lão Đặng là thủ trưởng từ trung ương xuống, có chuyện gì thì nguy. Đặng chỉ đưa tay dụi khóe mắt, bảo không sao, không sao, rồi quay sang dặn anh đừng lo.
+{: .text-justify}
+
+Mùa đông, dưới lớp áo khoác ông chỉ có một bộ áo len, quần len, chưa mặc áo bông lần nào. Thợ mấy lần muốn kiếm ít than củi cho ông sưởi, ông đều bảo không cần. Mùa hè trong phân xưởng nóng, lãnh đạo xưởng định để riêng cho ông một cái quạt nhỏ, ông từ chối. Thợ nghĩ ông có tuổi, dựng riêng cho ông một gian nghỉ đơn sơ; ông chưa vào nằm lần nào.
+{: .text-justify}
+
+Từ tháng 1/1970, Đặng thôi được phát lương. Lương tháng cũ của ông là 402 đồng, của Trác Lâm là 165 đồng; nay chỉ còn tiền sinh hoạt, mỗi tháng Đặng được 120 đồng, Trác Lâm 60 đồng và bà Hạ Bá Căn 25 đồng. Ở được nửa năm, hai vợ chồng mang cái chậu rửa mặt bằng đồng và cái kéo tới xưởng, nhờ thợ vá chậu, mài kéo giúp. Có lần Trình Hồng Hạnh, nữ công nhân cùng tổ điện với Trác Lâm, tới nhà, thấy trên bàn còn đĩa cà ăn dở. Cô ngửi thử rồi buột miệng bảo món này hơi ôi. Đặng nghe thấy, nói không sao, hâm lại là ăn được.
+{: .text-justify}
+
+Một buổi ở xưởng, Đặng đang cưa ốc thì tái mặt rồi gục xuống bàn nguội. Trác Lâm biết đó là chứng hạ đường huyết, giục Hồng Hạnh chạy về nhà lấy bát nước đường. Xưởng cho máy kéo chở hai vợ chồng về khu Trường Bộ binh. Mấy hôm sau hai người đi làm lại, Trác Lâm mang theo một gói đường to trả Hồng Hạnh, cười bảo chúng tôi có *"ba điều kỷ luật, tám điều chú ý"*, mượn gì phải trả.
+{: .text-justify}
+
+Đặng còn lo cho người con gái lớn là Đặng Lâm, khi ấy đang "lao động rèn luyện" trong một đơn vị quân đội ở Tuyên Hóa, Hà Bắc. Tháng 2/1970, ông viết thư cho Uông Đông Hưng, kể con gái đã hai mươi tám tuổi, người nhiều bệnh, chưa có người yêu, và xin cho cô một việc kỹ thuật như nhận gửi công văn, văn thư hay thủ kho, nếu được thì ở gần cha mẹ. Thư gửi đi không có hồi âm, nên trong lá thư gửi Uông vào tháng 9 cùng năm, ông nhắc lại việc ấy.
+{: .text-justify}
+
+Ngày 21/1/1971, mấy người của Đại học Bắc Kinh không cho ai nói lại, đưa Phác Phương tới trại cứu tế xã hội ở trấn Thanh Hà, ngoại ô Bắc Kinh. Ngày 3/2, Đặng viết thư cho Uông Đông Hưng:
+{: .text-justify}
+
+> Nay đã không thể chữa tiếp, điều kiện ở Thanh Hà lại như thế, chúng tôi làm cha mẹ, về tình không thể bỏ mặc.
+{: .notice--warning .text-justify}
+
+Tháng 6/1971, Phác Phương được về Giang Tây với cha mẹ. Buổi sáng hai vợ chồng đi xưởng, chiều mới chăm được con. Chiều nào Trác Lâm cũng đun sẵn nước, rồi cả nhà khiêng Phác Phương vào buồng tắm; lau sạch người cho con xong thì người cha ướt đẫm mồ hôi. Phác Phương kể ông cụ không nói gì, nhưng việc gì làm cho anh, ông đều làm rất cẩn thận, tỉ mỉ, có lúc anh thấy trong lòng xót xa. Xưởng biết chuyện, cử một phụ nữ trung niên khỏe mạnh tới chăm anh. Những người con khác thỉnh thoảng về thăm.
+{: .text-justify}
+
+Người đứng đầu Giang Tây khi đó là Trình Thế Thanh, tổ trưởng tổ lãnh đạo hạt nhân Ủy ban cách mạng tỉnh. Sách còn kể một chuyện lùi về năm 1970: khi Đặng ở đây được sáu, bảy tháng, Trình tới hỏi tư tưởng ra sao, có khó khăn gì không. Đặng chỉ đáp:
 {: .text-justify}
 
 > Mọi việc tôi đã viết trong thư gửi về Trung ương qua Chánh văn phòng Uông Đông Hưng rồi.
@@ -58,10 +88,19 @@ Người đứng đầu Giang Tây khi đó là Trình Thế Thanh, tổ trưở
 
 ## Thư ngày 8/11/1971
 
-Ngày 13/9/1971, Lâm Bưu chết ở Mông Cổ. Ngày 5/11, Đặng nghe truyền đạt vụ việc ở hội nghị công nhân viên của xưởng. Ba ngày sau, ông viết thư cho Mao, đề ngày 8/11/1971, bày tỏ mong được làm thêm việc cho Đảng và nhân dân. Theo bản tóm tắt trong sách, Đặng nói mình đã năm năm bị cách ly, sức khỏe còn tốt, có thể làm những việc mang tính nghiên cứu. Uông Đông Hưng tự tay trao thư cho Mao.
+Ngày 13/9/1971, Lâm Bưu chết ở Mông Cổ. Ngày 5/11, Đặng nghe truyền đạt vụ việc ở hội nghị công nhân viên của xưởng. Về cái chết của Lâm, Đặng có một câu:
+{: .text-justify}
+
+> Lâm Bưu không chết thì trời không dung!
+{: .notice .text-justify}
+
+Ba ngày sau buổi truyền đạt, ông viết thư cho Mao, đề ngày 8/11/1971, bày tỏ mong được làm thêm việc cho Đảng và nhân dân. Theo bản tóm tắt trong sách, Đặng nói mình đã năm năm bị cách ly, sức khỏe còn tốt, có thể làm những việc mang tính nghiên cứu. Uông Đông Hưng tự tay trao thư cho Mao.
 {: .text-justify}
 
 Ở Bắc Kinh lúc này, Chu Ân Lai chủ trì công việc thường ngày của Trung ương. Diệp Kiếm Anh trở lại chủ trì việc thường ngày của Quân ủy với tư cách Phó Chủ tịch Quân ủy; ngày 3/10/1971, Trung ương bỏ Tổ làm việc Quân ủy, lập Hội nghị làm việc Quân ủy do Diệp chủ trì.
+{: .text-justify}
+
+Ở Vọng Thành Cương, đêm 31/12/1971, trước năm mới dương lịch 1972, nhà Đặng có khách là Thân Tái Vọng, con trai Lý Tỉnh Tuyền. Phác Phương khi đó đã về Bắc Kinh chữa bệnh. Thân kể ngôi nhà không có sưởi, không có nước nóng; muốn tắm thì phải đun nước dưới nhà rồi xách từng thùng lên buồng tắm trên gác. Trước khi các con tới, việc bổ củi, đập than đều do Đặng tự làm. Mãi sau Hoàng Tri Chân, cán bộ cũ của Tỉnh ủy Giang Tây, biết chuyện mới thu xếp cho cả nhà mỗi cuối tuần tới nhà khách Tỉnh ủy tắm nước nóng. Trác Lâm kể với khách rằng ông đã đọc hết "Nhị thập tứ sử", đang đọc "Tư trị thông giám". Đặng tự xuống bếp nhóm lửa, làm thịt hấp bột gạo và trứng nấu rượu nếp đãi họ.
 {: .text-justify}
 
 Trần Nghị mất ngày 6/1/1972. Ngày 10/1, Mao tới dự lễ truy điệu. Trước lễ, nói chuyện với thân nhân Trần Nghị, Mao nhắc tới Đặng:
@@ -71,6 +110,12 @@ Trần Nghị mất ngày 6/1/1972. Ngày 10/1, Mao tới dự lễ truy điệu
 {: .notice .text-justify}
 
 Chu Ân Lai ra hiệu cho thân nhân Trần Nghị truyền lời Mao ra ngoài.
+{: .text-justify}
+
+Lá thư ngày 8/11/1971 còn một phần Đặng viết về các con. Ông mong được ở gần con cái hơn, nhất là hai đứa nhỏ, Mao Mao và Phi Phi, tức Đặng Chất Phương. Mao Mao xuống nông thôn Thiểm Bắc đã ba năm, nhưng vì người anh cả tàn tật khi ấy còn ở nhà, hai ông bà chăm không xuể, nên tạm gọi cô về trông anh. Phi Phi cắm đội ở Sơn Tây đã hơn ba năm. Ông xin cho hai con được phân công tới gần chỗ mình làm việc, tốt nhất là vào nhà máy làm công nhân, có đồng lương cố định.
+{: .text-justify}
+
+Tháng 4/1972, nhà nhận được thông báo của Ủy ban cách mạng tỉnh Giang Tây: Phi Phi được vào Đại học Lý công Giang Tây, Mao Mao vào Đại học Y Giang Tây. Các con về nhà kể chuyện bên ngoài: người ta đánh nhau giữa các phe, phái tạo phản có cả súng lẫn xe bọc thép, học sinh cắm đội đói tới mức đi giành bột mì, giành bánh bao của dân làng. Lũ trẻ kể say sưa, còn Đặng ngồi nghe, không nói một lời.
 {: .text-justify}
 
 ## Lời phê ngày 14/8/1972
@@ -94,6 +139,24 @@ Ngày 3/8/1972, Đặng lại viết thư cho Mao. Ngày 14/8, Mao phê lên th�
 Sau lời phê, Chu Ân Lai nhân danh Trung ương thông báo cho Tỉnh ủy Giang Tây: bỏ ngay việc giám sát lao động đối với Đặng, và cho ông đi khảo sát. Sách thêm rằng Chu còn cho những nhân viên cũ từng làm việc bên Đặng xuống Giang Tây với ông.
 {: .text-justify}
 
+Sáng 12/11/1972, một chiếc Volga màu xám rời khu Trường Bộ binh Nam Xương. Đó là chuyến đi tham quan đầu tiên của Đặng sau hơn ba năm ở Giang Tây. Chiều hôm ấy đoàn tới Cát An, Đặng nghỉ ở "phòng số một", căn phòng Mao từng ở năm 1965. Ông hỏi các huyện Toại Xuyên, Vạn An, Thái Hòa mỗi nơi bao nhiêu dân, làng xã ra sao, rồi nhắc tới những liệt sĩ ngã xuống năm xưa và mấy người cấp dưới cũ. Người phụ trách địa ủy kể về Cách mạng văn hóa ở địa phương, ông vừa nghe vừa ngẫm, rồi nói đã bao năm không ra ngoài, lần này ra thấy cái gì cũng mới.
+{: .text-justify}
+
+Ở Thái Hòa, ông tới xem xưởng máy kéo của huyện, rồi đi xem biểu diễn máy cấy lúa nước. Ông bảo cán bộ địa phương rằng máy cấy là việc cả thế giới chưa giải quyết được, ngay Nhật Bản còn chưa làm tốt, mấu chốt là mạ chia không đều; cơ giới hóa nông nghiệp là một hướng đi, họ phải nghiên cứu thêm. Ông còn nói mình từng làm bí thư huyện ủy, mà làm bí thư huyện ủy thì khó.
+{: .text-justify}
+
+Lên tới Tỉnh Cương Sơn, nghe người ta kể Lâm Bưu từng cho sửa chữ "Chu Mao hội sư" thành "Mao Lâm hội sư", Đặng xen vào:
+{: .text-justify}
+
+> Giả là giả, thật là thật.
+{: .notice .text-justify}
+
+Sáng 5/12, ông lại lên xe rời Vọng Thành Cương, hôm sau tới Hưng Quốc. Chiều 8/12, ông tới Thụy Kim. Người của Huyện ủy ra đón, câu đầu tiên họ nói là mừng vị bí thư huyện ủy cũ của Thụy Kim trở về. Ông theo trí nhớ tìm lại trụ sở Tổng cục Chính trị năm xưa, chỗ mình từng ở và chỗ làm chủ biên tờ "Sao đỏ". Có người định dìu, ông bảo không cần đỡ, mình còn làm được hai mươi năm nữa. Rời Thụy Kim, đoàn tới Ninh Đô, nơi ông từng bị đấu và bị đưa đi "lao động cải tạo", rồi qua Quảng Xương.
+{: .text-justify}
+
+Tháng 2/1973, trước hôm đi, Trác Lâm cùng người nhà xách kẹo và hoa quả tới nhà Trình Hồng Hạnh, bảo mai cả nhà đi rồi, tới chào cô. Rồi họ ghé thêm mấy nhà công nhân khác, chào từng người. Hôm đi, thấy thợ tới tiễn, Đặng khiêng cái bàn đã chất lên xe trở vào nhà, bày kẹo ra mời. Hai vợ chồng đứng ở cửa, bắt tay từng người, cảm ơn họ đã chăm sóc cả nhà mình.
+{: .text-justify}
+
 Ngày 20/2/1973, Đặng rời Giang Tây, về Bắc Kinh. Ngày 10/3/1973, theo ý kiến Mao, Trung ương ra *"Quyết định về việc phục hồi sinh hoạt Đảng và chức vụ Phó Thủ tướng Quốc vụ viện của đồng chí Đặng Tiểu Bình"*.
 {: .text-justify}
 
@@ -102,7 +165,7 @@ Ngày 12/4/1973, Chu Ân Lai đãi tiệc mừng Hoàng thân Norodom Sihanouk t
 
 ## Mời quân sư
 
-Ngày 12/2/1972, Mao từng đột ngột ngất đi. Theo lời sách, gần hai năm sau, tới tháng 12/1973, ông đã hồi phục nhưng nói chậm và nhỏ. Từ ngày 12 đến 22/12/1973, Mao chủ trì một đợt họp Bộ Chính trị. Ngày 12/12, ông mở đầu bằng một câu chê:
+Ngày 12/2/1972, Mao từng đột ngột ngất đi. Gần hai năm sau, tới tháng 12/1973, ông đã hồi phục nhưng nói chậm và nhỏ. Từ ngày 12 đến 22/12/1973, Mao chủ trì một đợt họp Bộ Chính trị. Ngày 12/12, ông mở đầu bằng một câu chê:
 {: .text-justify}
 
 > Quân ủy không bàn quân sự, Bộ Chính trị không bàn chính trị, từ nay sửa đi.
@@ -140,7 +203,7 @@ Ngày 18/12, Bộ Chính trị, do Chu Ân Lai chủ trì, quyết định theo 
 {: .text-justify}
 
 <details>
-<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 25 tài liệu khác</summary>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 30 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B9%9D%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A">Đại hội đại biểu toàn quốc lần thứ 9 Đảng Cộng sản Trung Quốc – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B9%9D%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A">Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc khóa 9 – Wikipedia tiếng Trung</a><br>
@@ -166,6 +229,11 @@ Ngày 18/12, Bộ Chính trị, do Chu Ân Lai chủ trì, quyết định theo 
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%8D%81%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A">Đại hội đại biểu toàn quốc lần thứ 10 Đảng Cộng sản Trung Quốc – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423725-30948689.html">Bài về cách Mao đánh giá Stalin, "ba bảy" – Viện Nghiên cứu Lịch sử và Văn hiến Đảng (dswxyjy.org.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416104.html">Đại sự ký 1975 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
-<a target="_blank" href="http://cpc.people.com.cn/BIG5/64162/64165/74856/74963/5145341.html">Mao Trạch Đông chủ trì họp Bộ Chính trị, 12–22/12/1973 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a>
+<a target="_blank" href="http://cpc.people.com.cn/BIG5/64162/64165/74856/74963/5145341.html">Mao Trạch Đông chủ trì họp Bộ Chính trị, 12–22/12/1973 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="https://www.thepaper.cn/newsDetail_forward_1262386">Đặng Tiểu Bình và gia đình: mấy phen mưa gió, mấy độ xuân thu – Bành Bái (thepaper.cn)</a><br>
+<a target="_blank" href="https://paper.people.com.cn/rmwz/html/2011-01/01/content_791476.htm">Bài về gia đình Đặng Tiểu Bình ở Giang Tây – Nhân dân văn trích (paper.people.com.cn)</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/n1/2018/0912/c69113-30287580.html">Hồi ức Thân Tái Vọng về dịp năm mới 1972 ở nhà Đặng Tiểu Bình – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/n1/2017/0123/c410539-29043906.html">Đặng Tiểu Bình đi Tỉnh Cương Sơn, 11/1972 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/n1/2017/0123/c410539-29043906-2.html">Đặng Tiểu Bình về Thụy Kim, 12/1972 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a>
 </cite>
 </details>
