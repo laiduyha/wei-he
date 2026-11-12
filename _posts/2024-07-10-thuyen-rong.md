@@ -10,12 +10,16 @@ tags:
   - tho-van
 ---
 
-![alt]({{ 'assets/images/wu-xian-gang-shan-shui-zhong-chuan.jpeg' | absolute_url }})
+![Phong vũ nghĩ chu đồ: hai thuyền neo sát bờ đá trong mưa gió]({{ 'assets/images/ming-feng-yu-yi-zhou-tu.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.sohu.com/a/521172764_121124708">
-吴显刚《山水中船》- Ngô Hiển Cương《Vẽ Thuyền》
-</a>
+<a href="https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E4%BD%9A%E5%90%8D_%E9%A2%A8%E9%9B%A8%E8%89%A4%E8%88%9F%E5%9C%96_%E5%9C%98%E6%89%87-Misty_Landscape_MET_DP153554.jpg" target="_blank">佚名《風雨艤舟圖》- Khuyết danh《Phong vũ nghĩ chu đồ》, quạt tròn dán thành tờ album, mực và màu trên lụa, 22,5 × 20,5 cm, thế kỷ 15 - 16, đời Minh – Bảo tàng Metropolitan, New York (47.18.37)</a><br>
+<a href="https://www.metmuseum.org/art/collection/search/45681" target="_blank">Trang tranh trên Bảo tàng Metropolitan</a>
 </cite>
+
+> Bức này của một họa sĩ đời Minh không rõ tên, vẽ trên một chiếc quạt tròn bằng lụa, về sau bồi thành một tờ trong album; Bảo tàng Metropolitan xếp nó vào thế kỷ 15 - 16. Chưa có nguồn nào bàn lối vẽ của bức tranh.\
+>  \
+> Hai chiếc thuyền buồm hạ cánh, neo sát một bờ đá; trên thuyền không thấy người. Xa ngoài mặt nước có một cánh buồm nhỏ. Cây bên bờ đã chuyển màu thu, đỏ và vàng, lá bị gió cuốn bay; mây mù kéo ngang che lưng núi.
+{: .notice--info .text-justify}
 
 ## 莊子《山木》
 故有人者累，見有於人者憂。\

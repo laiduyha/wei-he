@@ -10,10 +10,15 @@ tags:
   - tho-van
 ---
 
-![alt]({{ 'assets/images/yang-shu-tao-gong-bi-shi-nu-hua.jpg' | absolute_url }})
+![Dương Thục Đào, Phủ cầm đồ: thiếu nữ gảy đàn]({{ 'assets/images/yang-shu-tao-gong-bi-shi-nu-hua.jpg' | absolute_url }})
 > <cite>
-杨淑涛《工笔仕女画》- Dương Thục Đào《Bức họa thiếu nữ》
+楊淑濤《撫琴圖》- Dương Thục Đào《Phủ cầm đồ》 (Tranh gảy đàn)
 </cite>
+
+> Tên tranh lấy theo chữ đề ở góc trên trái, cạnh chữ ký Dương Thục Đào 楊淑濤 và hai ấn nhỏ. Một trang sưu tập tranh cổ động có ghi họa sĩ Dương Thục Đào sinh năm 1938 ở Bảo Định, Hà Bắc, từ năm 1987 dạy ở khoa Mỹ thuật phương Đông, Đại học Nam Khai; chưa chắc người ký bức này và người ấy là một. Theo trang ấy, bà dồn sức nghiên cứu và vẽ tranh nhân vật công bút 工筆, từng đi Thiểm Tây, Sơn Tây, Cam Túc, Sơn Đông và hang Mạc Cao ở Đôn Hoàng để nghiên cứu nghệ thuật.\
+>  \
+> Bức tranh không vẽ nền cảnh. Nửa trên để trống trên nền giấy vàng ngà; nửa dưới, một thiếu nữ ngồi nghiêng, hai tay đặt trên dây đàn. Cây đàn là cổ cầm thân dài dẹt, màu nâu đen, nằm trên án gỗ thấp phủ nệm xanh lục hoa văn tròn. Tóc nàng búi hai vấn, cài trâm hồng, mắt cụp xuống; áo ngoài vàng nghệ tay rộng, áo trong đỏ thẫm, một dải lụa trắng bay ra sau. Góc dưới trái là chậu sứ trắng hoa văn lam nhạt, cắm cúc trắng và vàng. Mọi hình đều viền bằng nét mảnh và đều, màu tô phẳng rồi nhạt dần. Vì không có nền, người, đàn và chậu cúc đứng riêng trên mặt giấy, và đôi mắt cụp cùng hai bàn tay kéo mắt người xem xuống dây đàn.
+{: .notice--info .text-justify}
 
 ## Lời tựa của Nguyễn Du
 *龙城琴者。不知姓氏。闻其幼年从学拨阮琴于黎宫花嫔部中。西山兵起。旧乐死散。其人流落市廛。挟技以遨。属散部。所弹皆御前供奉曲。非外人所闻。遂称一时绝技。余少时。探兄抵京。旅宿鉴湖店。其傍西山诸臣大集女乐。名姬不下数十。其人独以阮琴声擅场。颇能歌。作俳谐语。一坐尽顚倒。数赏以大白。辄尽。缠头无算。金帛委积满地。余时匿身暗中。不甚明白。后见之兄处。短身阔脸。额凸面凹。不甚丽。肌白而体丰。善修饰。淡眉浓粉。衣以红翠绡裳。绰绰然有余韵。性善饮。喜浪谑。眼矐矐。眶中无一人。在兄家每饮辄尽醉。呕吐狼藉。卧地上。同辈非之。不恤也。后数载。余从家南归。不到龙城若十年矣。今春将奉命北使。道经龙城。诸公辱饯于宣抚衙。毕召在城女乐。少姬数十。并不识名面。迭起歌舞。继闻琴声清越。迥异时曲。心异之。视其人。颜瘦神枯。面黑。色如鬼。衣服并粗布。败灰色。多白补。默坐席末。不言亦不笑。其状殆不堪者。不复知为谁何。惟于琴声中似曾相识。侧然于心。席散。质之乐人。即其人也。嗟乎。是人何至此耶。俯仰徘徊。不胜今昔之感。人生百年。荣辱哀乐其可量耶。别后。一路上。深有感焉。因歌以托兴。*

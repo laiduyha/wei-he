@@ -16,12 +16,16 @@ parent:
 Elon Musk on How To Build Knowledge
 </a></cite>
 
-![alt]({{ 'assets/images/dong-xi-yuan-pan-yuan-gu-shu-yuan-ying-tian.jpg' | absolute_url }})
+![Đổng Hy Nguyên, cây cổ thụ cuộn rễ trong mây]({{ 'assets/images/dong-xi-yuan-pan-yuan-gu-shu-yuan-ying-tian.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://dongxiyuan.artron.net/works_detail_brt000790000262">
-董希源《盤垣古樹縁映天》- Đổng Tây Nguyên《Cổ thụ phản chiếu bầu trời》
-</a>
+董希源《盤垣古樹緣映天》- Đổng Hy Nguyên《Cổ thụ phản chiếu bầu trời》, ảnh lấy từ Artron, trang gốc nay không mở được<br>
+<a href="https://www.rmzxw.com.cn/c/2018-12-19/2245260.shtml" target="_blank">Bài về họa sĩ Đổng Hy Nguyên, 19/12/2018 – Nhân dân chính hiệp võng</a>
 </cite>
+
+> Đổng Hy Nguyên 董希源 sinh ở Chiếu An 詔安, Phúc Kiến, vùng quê nổi tiếng về thư họa, và học vẽ từ nhỏ theo nghề nhà. Năm 1984 ông được nhận đặc cách vào lớp chuyên tu cán bộ mỹ thuật của Học viện Ngoại ngữ Thượng Hải. Theo Nhân dân chính hiệp võng, ông kiên trì vào tận núi sông để vẽ thực địa, và giỏi những bức khổ cực lớn. Đó là lối chung của ông. Ảnh lấy từ Artron, còn hình mờ; tên tranh đọc lờ mờ từ chữ đề ở cột phải.\
+>  \
+> Một cây cổ thụ thân lớn ngả chéo từ phải sang trái, rễ phụ buông thành mành và trùm lên vách đá. Tán cây là những lớp chấm lá dày màu lục xám, mây mù trắng xen giữa các tầng tán. Vách đá xếp tầng thành mảng xám đậm; góc dưới trái có một dòng suối trắng uốn khúc, giữa bên trái là một cụm cây nhỏ tán sẫm. Thân và rễ điểm vàng nâu, nét rễ sáng lên trên nền tối. Tranh vẽ dày kín, ít chỗ trống, nên những đường rễ sáng là lối duy nhất dẫn mắt từ tán xuống tới đá.
+{: .notice--info .text-justify}
 
 ## Cây và rừng
 
