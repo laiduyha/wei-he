@@ -126,13 +126,28 @@ Bốn chức Mao đề nghị ngày 20/10 lần lượt về tay Đặng trong t
 Từ ngày 13 đến 17/1/1975, Đại hội đại biểu nhân dân toàn quốc khóa 4 họp ở Bắc Kinh. Chu Ân Lai là thủ tướng. Mười hai phó thủ tướng, theo thứ tự, là Đặng Tiểu Bình, Trương Xuân Kiều, Lý Tiên Niệm, Trần Tích Liên, Kỷ Đăng Khuê, Hoa Quốc Phong, Trần Vĩnh Quý, Ngô Quế Hiền, Vương Chấn, Dư Thu Lý, Cốc Mục và Tôn Kiện.
 {: .text-justify}
 
+Ở ghế Tổng tham mưu trưởng, Đặng bắt đầu việc chỉnh đốn từ quân đội. Ngày 25/1, trước cán bộ từ cấp trung đoàn trở lên ở cơ quan Bộ Tổng tham mưu, ông nói quân đội phải chỉnh đốn. Theo ông, nhiều truyền thống tốt đã bị bỏ mất, quân số tăng lên nhiều, chi tiêu quân sự chiếm phần ngày càng lớn trong ngân sách nhà nước, và nhiều tiền phải tiêu vào cái ăn cái mặc của người. Điều quan trọng hơn là quân đội phình ra, không tinh gọn, nên đánh nhau thì không được. Muốn chỉnh đốn thì một là nâng tính đảng, xóa tính phái, hai là tăng kỷ luật, mà kỷ luật phải bắt đầu từ các cơ quan, đơn vị ở Bắc Kinh.
+{: .text-justify}
+
 Cuộc họp thường vụ Quốc vụ viện ngày 1/2, do Chu chủ trì, định rằng Phó thủ tướng thứ nhất Đặng Tiểu Bình *"lo việc đối ngoại; trong thời gian Thủ tướng Chu chữa bệnh, thay Thủ tướng chủ trì họp và duyệt các văn bản chính"*.
 {: .text-justify}
 
 ## Đường sắt đi trước
 
-Đặng chủ trì công việc thường ngày của Trung ương Đảng, Quốc vụ viện và Quân ủy Trung ương, rồi bắt tay chỉnh đốn toàn diện nền kinh tế, chọn đường sắt làm chỗ đột phá. Hội nghị bí thư công nghiệp toàn quốc họp bàn về đường sắt từ ngày 25/2 đến 8/3/1975, và Trung ương ra văn kiện số 9, *"Quyết định về tăng cường công tác đường sắt"*.
+Đặng chủ trì công việc thường ngày của Trung ương Đảng, Quốc vụ viện và Quân ủy Trung ương, rồi bắt tay chỉnh đốn toàn diện nền kinh tế, chọn đường sắt làm chỗ đột phá. Giữa tháng 2/1975, ông gọi Cốc Mục, Vạn Lý và Viên Bảo Hoa tới nhà bàn chuyện chỉnh đốn. Viên Bảo Hoa, người dưới quyền trực tiếp của Đặng trong đợt chỉnh đốn kinh tế, nhớ lại rằng Đặng coi đường sắt là mạch máu của nền kinh tế quốc dân. Đường sắt có ba đặc điểm *"cao, lớn, nửa"*: tập trung cao độ, là động mạch lớn, quản lý nửa quân sự, nên chỉnh đốn kinh tế phải bắt đầu từ trật tự đường sắt. Đặng giao ba người thảo ngay một văn kiện của Trung ương về tăng cường công tác đường sắt.
 {: .text-justify}
+
+Hội nghị bí thư công nghiệp toàn quốc họp bàn về đường sắt từ ngày 25/2 đến 8/3/1975, và Trung ương ra văn kiện số 9, *"Quyết định về tăng cường công tác đường sắt"*. Trước khi hội nghị bế mạc, ngày 5/3, lãnh đạo Trung ương ra gặp đại biểu. Vương Hồng Văn chủ trì và mời Đặng nói. Đặng bảo Vương cứ nói trước, còn ông tất nhiên sẽ nói vài câu. Theo Viên Bảo Hoa, Vương lúng túng nói lời mở đầu, rồi Đặng đọc bài *"Toàn Đảng phải nghĩ tới đại cục, đưa kinh tế quốc dân lên"*.
+{: .text-justify}
+
+Bộ trưởng Đường sắt Vạn Lý dẫn tổ công tác đi Từ Châu trước, sau đó tới Thái Nguyên, Trịnh Châu, Trường Sa. Cục đường sắt Từ Châu nằm ở chỗ các tuyến cắt nhau, là ga đầu mối. Cố Bỉnh Hoa, người cầm đầu phái tạo phản ở Cục Vật tư thành phố Từ Châu, lên nắm quyền nhờ vũ đấu và chiếm tòa nhà Cục Vật tư, một điểm cao nằm sát nhà ga. Có văn kiện số 9 trong tay, Bí thư thứ nhất Tỉnh ủy Giang Tô Bành Xung giúp Vạn Lý giải quyết chuyện Từ Châu và bắt Cố Bỉnh Hoa. Tới tháng 4, những tuyến từng tắc nghẽn nặng đều thông, và 19 trong 20 cục đường sắt cả nước làm vượt kế hoạch nhà nước.
+{: .text-justify}
+
+Nói chuyện với Vạn Lý và các cán bộ khác, Đặng dặn họ lấy chữ "dám" làm đầu, quyết một lòng. Về chính mình, ông nhiều lần nói:
+{: .text-justify}
+
+> Tôi như cô gái Duy Ngô Nhĩ, bím tóc nhiều, nhưng tôi không sợ bị nắm bím tóc, không sợ bị đánh đổ lần thứ hai.
+{: .notice .text-justify}
 
 ## Phê Giang Thanh
 
@@ -147,7 +162,13 @@ Làm theo lời Mao, ngày 27/5 và ngày 3/6/1975, Đặng hai lần chủ trì
 
 ## Ba chỉ thị làm cương
 
-Cũng trong tháng 5, Trung ương họp tọa đàm về công nghiệp gang thép, từ ngày 8 đến 29. Ở tọa đàm, Đặng nêu ba chỉ thị của Mao làm cương cho công việc. Văn bản của Trung ương về việc hoàn thành kế hoạch thép năm 1975 ra tiếp vào ngày 4/6. Quân ủy họp mở rộng từ ngày 24/6 đến 15/7, và Đặng nói quân đội phải chỉnh đốn, giải quyết năm bệnh *"phình, tán, kiêu, xa, lười"*. Ngày 4/7, trong một bài nói in ở *Đặng Tiểu Bình văn tuyển*, Đặng nói lại cái cương:
+Cũng trong tháng 5, Trung ương họp tọa đàm về công nghiệp gang thép, từ ngày 8 đến 29. Ở tọa đàm, Đặng nêu ba chỉ thị của Mao làm cương cho công việc. Văn bản của Trung ương về việc hoàn thành kế hoạch thép năm 1975 ra tiếp vào ngày 4/6.
+{: .text-justify}
+
+Trước đó, ngày 29/5, ở tọa đàm, Đặng nói muốn chỉnh đốn ngành thép thì phải làm bốn việc: lập một ban lãnh đạo vững vàng, kiên quyết đấu tranh với bè phái, thực hiện nghiêm túc các chính sách, và lập những quy chế cần thiết. Chỉ sau một tháng chỉnh đốn, sản lượng thép bình quân mỗi ngày của tháng 6 đạt 72.400 tấn, vượt mức bình quân ngày theo kế hoạch cả năm.
+{: .text-justify}
+
+Quân ủy họp mở rộng từ ngày 24/6 đến 15/7, và Đặng nói quân đội phải chỉnh đốn, giải quyết năm bệnh *"phình, tán, kiêu, xa, lười"*. Ngày 4/7, trong một bài nói in ở *Đặng Tiểu Bình văn tuyển*, Đặng nói lại cái cương:
 {: .text-justify}
 
 > Thời gian trước, đồng chí Mao Trạch Đông có ba chỉ thị quan trọng: một là học lý luận, chống xét lại, phòng xét lại; hai là ổn định đoàn kết; ba là đưa kinh tế quốc dân lên. Ba chỉ thị này gắn với nhau, là một khối, không được bỏ điều nào. Đó là cái cương cho công việc của chúng ta thời kỳ này.
@@ -161,6 +182,20 @@ Chữ "ổn định" và "đoàn kết" có trong thông báo ngày 11/10/1974. 
 
 > Chủ tịch Mao từng nói quân đội phải chỉnh đốn, địa phương phải chỉnh đốn. Công nghiệp phải chỉnh đốn, nông nghiệp phải chỉnh đốn, thương nghiệp cũng phải chỉnh đốn, văn hóa giáo dục của ta cũng phải chỉnh đốn, đội ngũ khoa học kỹ thuật cũng phải chỉnh đốn.
 {: .notice .text-justify}
+
+Tháng 7/1975, hai tháng trước hội nghị Đại Trại, Trung ương đã cử Hồ Diệu Bang, Lý Xương và Vương Quang Vĩ về chủ trì Viện Khoa học Trung Quốc. Họ đi khảo sát, mở tọa đàm, đọc rất nhiều tài liệu, nghe cả ý kiến của Phó thủ tướng Hoa Quốc Phong, rồi mất hơn hai mươi ngày để viết bản *"Đề cương báo cáo"* về mấy vấn đề của công tác khoa học kỹ thuật. Bản đề cương viết rằng khoa học kỹ thuật cũng là sức sản xuất, và nghiên cứu phải đi trước để đẩy sản xuất lên. Ngày 26/9, nghe Hồ Diệu Bang thay mặt Viện báo cáo, Đặng nhiều lần nói chen:
+{: .text-justify}
+
+> Nếu công tác nghiên cứu khoa học của ta không đi trước thì sẽ kéo chân cả công cuộc xây dựng đất nước.\
+>  \
+> Nói gì "chuyên mà trắng", chỉ cần có lợi cho nước Cộng hòa Nhân dân Trung Hoa thì còn hơn nhiều những kẻ gây bè phái, kéo chân người khác.
+{: .notice .text-justify}
+
+Ông nhắc tới một số ít người phải làm nghiên cứu lén lút, *"như phạm tội"*, trong đó có nhà toán học Trần Cảnh Nhuận. Bản đề cương được trình lên Mao, nhưng Mao không đồng ý cho phát xuống.
+{: .text-justify}
+
+Trong khi đó, từ tháng 8, theo lời dặn của Đặng, Phòng nghiên cứu chính trị Quốc vụ viện do Đặng Lực Quần chủ trì đã thảo một văn bản dựa trên tinh thần những bài nói của Đặng trong đợt chỉnh đốn. Văn bản có tên *"Bàn về cương lĩnh chung cho mọi công tác của toàn Đảng, toàn quốc"*, gọi tắt là *"Tổng cương"*, và lấy ba chỉ thị làm cương. Tháng 10, bản thảo thứ hai xong, định đăng trên tạp chí "Mặt trận tư tưởng". Bài không được đăng.
+{: .text-justify}
 
 ## Liên lạc viên
 
@@ -176,13 +211,34 @@ Từ mùa thu tới đầu tháng 11, Viễn Tân mấy lần báo cáo Mao. Có
 > Cháu rất chú ý những bài nói của đồng chí Tiểu Bình. Cháu thấy có một vấn đề: đồng chí ấy rất ít nói tới thành tích của Cách mạng Văn hóa, rất ít phê phán đường lối xét lại của Lưu Thiếu Kỳ.
 {: .notice .text-justify}
 
+Trong những tháng đó còn có hai lá thư từ Đại học Thanh Hoa. Tháng 8 và tháng 10, phó bí thư Đảng ủy trường là Lưu Băng hai lần viết thư cho Mao, tố bí thư Trì Quần và phó bí thư Tạ Tĩnh Nghi làm theo khuynh hướng tả. Cả hai lá thư đều do Đặng chuyển lên. Lá thứ nhất làm Mao không vui, và ông không trả lời. Đọc lá thứ hai, Mao nổi giận, bảo Lý Tiên Niệm và Uông Đông Hưng nhắn Đặng phải chú ý, đừng mắc lừa.
+{: .text-justify}
+
 Ngày 2/11/1975, Viễn Tân lại nói với Mao rằng Đặng không bao giờ nói tới Cách mạng Văn hóa, và việc Đặng *"lấy ba chỉ thị làm cương"* thì *"thực ra chỉ còn một chỉ thị, là đưa sản xuất lên"*. Mao bảo Viễn Tân:
 {: .text-justify}
 
 > Cháu tìm Tiểu Bình, Đông Hưng, Tích Liên nói chuyện, nói hết ý kiến của cháu, nói thẳng vào việc, đừng ấp úng. Cháu phải giúp đồng chí ấy nâng cao.
 {: .notice .text-justify}
 
-Viễn Tân họp với Đặng Tiểu Bình, Uông Đông Hưng và Trần Tích Liên ngay chiều hôm đó. Theo lời Mao ngày 3/11, cuộc họp mở rộng thêm Lý Tiên Niệm, Kỷ Đăng Khuê, Hoa Quốc Phong và Trương Xuân Kiều; ngày 4/11, Viễn Tân triệu tập tám người họp.
+Viễn Tân họp với Đặng Tiểu Bình, Uông Đông Hưng và Trần Tích Liên ngay chiều hôm đó. Ở cuộc họp, Viễn Tân nói Trung ương đang làm theo một đường lối xét lại, nhắm thẳng vào Đặng. Đặng cãi lại rằng ông chủ trì công việc Trung ương mới hơn ba tháng, thực tiễn cho thấy tình hình cả nước đã khá lên, và ông làm theo chỉ thị của Chủ tịch là đưa sản xuất lên. Uông Đông Hưng và Trần Tích Liên nói sang chuyện khác. Cuộc họp dừng lại, mọi người tan trong không vui.
+{: .text-justify}
+
+Lời phê của Mao về lá thư thứ hai được truyền đạt ngày 3/11:
+{: .text-justify}
+
+> Mũi nhọn trong thư chĩa vào tôi. Tôi ở Bắc Kinh, viết thư sao không gửi thẳng cho tôi, còn phải qua Tiểu Bình chuyển. Tiểu Bình thiên vị Lưu Băng.
+{: .notice--warning .text-justify}
+
+Theo lời Mao cùng ngày, cuộc họp mở rộng thêm Lý Tiên Niệm, Kỷ Đăng Khuê, Hoa Quốc Phong và Trương Xuân Kiều. Ngày 4/11, Viễn Tân triệu tập tám người họp, và cuộc họp lại dừng giữa chừng. Chỉ có Trương Xuân Kiều nói về Cách mạng Văn hóa, những người khác không nói tới, còn Đặng nói chuyện sản xuất, xây dựng và ổn định đoàn kết. Nghe Viễn Tân báo cáo, Mao nói đối với Đặng thì không phải là đánh đổ, mà là để ông sửa sai, đoàn kết lại và làm tốt công việc.
+{: .text-justify}
+
+Viễn Tân họp thêm một lần nữa và buộc Đặng viết kiểm điểm. Bản kiểm điểm chỉ nhận khuyết điểm, sai sót trong công việc cụ thể, không nói tới Cách mạng Văn hóa. Khi Viễn Tân báo lại, Mao nói:
+{: .text-justify}
+
+> Đặng Tiểu Bình là người không nắm đấu tranh giai cấp, xưa nay không nhắc tới cái cương này. Vẫn là "mèo trắng, mèo đen", chẳng kể chủ nghĩa đế quốc hay chủ nghĩa Mác.
+{: .notice .text-justify}
+
+Đặng bị buộc viết kiểm điểm lần thứ hai. Bản này không nói Cách mạng Văn hóa đúng hay sai.
 {: .text-justify}
 
 ## Người trong Đào Hoa Nguyên
@@ -199,11 +255,28 @@ Khoảng thời gian này, Mao nói Cách mạng Văn hóa là *"ba bảy"*, t�
 > Ba chỉ thị làm cương cái gì, ổn định đoàn kết đâu phải là không cần đấu tranh giai cấp, đấu tranh giai cấp mới là cương, còn lại đều là mục.
 {: .notice .text-justify}
 
-> Sau đó, Đặng bị dừng phần lớn công việc. Mao để ông chỉ lo đối ngoại.
+## Hội nghị đánh tiếng
+
+Đặng từ chối viết quyết nghị, và Mao lập tức quyết định thôi để ông lo toàn bộ công việc. Từ đó Đặng chỉ chuyên lo đối ngoại. Mao còn giao Đặng tự chủ trì hội nghị "đánh tiếng", một hội nghị phê bình chính ông.
+{: .text-justify}
+
+Ngày 21/11, Đặng viết báo cáo, gửi lên Mao qua Mao Viễn Tân. Báo cáo viết rằng theo chỉ thị của Chủ tịch, cần đánh tiếng với một số đồng chí để họ khỏi mắc sai lầm. Kèm theo là một danh sách 136 người và bản *"Những điểm chính của bài nói đánh tiếng"*, cả hai đều đã qua cuộc họp Bộ Chính trị thảo luận và sửa chữa. Mao xem xong, nói *"rất tốt"*.
+{: .text-justify}
+
+Hội nghị đánh tiếng họp ngày 24/11. Người đứng ra đọc bản "Những điểm chính", bản đã qua Mao duyệt, là Đặng:
+{: .text-justify}
+
+> Vấn đề xuất hiện ở Đại học Thanh Hoa tuyệt nhiên không phải là cá biệt, mà là phản ánh của cuộc đấu tranh giữa hai giai cấp, hai con đường, hai đường lối hiện nay. Đây là một luồng gió lật án hữu khuynh.
+{: .notice--warning .text-justify}
+
+Phần lớn người dự hội nghị không tỏ thái độ. Mao không hài lòng, và quyết định phát động trên phạm vi cả nước cuộc vận động phản kích gió lật án hữu khuynh.
+{: .text-justify}
+
+> Ngày 26/11/1975, Trung ương phát bản "Những điểm chính" xuống cả nước. Các nơi bắt đầu học, và cuộc vận động phản kích gió lật án hữu khuynh chính thức mở màn.
 {: .notice--danger .text-justify}
 
 <details>
-<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 17 tài liệu khác</summary>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 22 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30915167.html">Bài về thư Mao Trạch Đông gửi Giang Thanh, 27/3/1974 – Viện Nghiên cứu Lịch sử và Văn hiến Đảng (dswxyjy.org.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/n1/2018/0606/c69113-30038306.html">Bài về Giang Thanh nhận thư của Mao Trạch Đông – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
@@ -221,6 +294,11 @@ Khoảng thời gian này, Mao nói Cách mạng Văn hóa là *"ba bảy"*, t�
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119484755_4.htm">Đặng Tiểu Bình văn tuyển, tập 2 – Cầu Thị (qstheory.cn)</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%AF%9B%E8%BF%9C%E6%96%B0">Mao Viễn Tân – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%89%B9%E9%82%93%E3%80%81%E5%8F%8D%E5%87%BB%E5%8F%B3%E5%80%BE%E7%BF%BB%E6%A1%88%E9%A3%8E">Phong trào "Phê Đặng, phản kích gió lật án hữu khuynh" – Wikipedia tiếng Trung</a><br>
-<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B">Hoa Quốc Phong – Wikipedia tiếng Trung</a>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B">Hoa Quốc Phong – Wikipedia tiếng Trung</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/n1/2018/0510/c69113-29977738.html">Chỉnh đốn năm 1975 vì sao bắt đầu từ đường sắt, hồi ức Viên Bảo Hoa – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/n1/2016/0727/c69113-28588448.html">Chương 43: Ba văn kiện chỉnh đốn toàn diện (2) – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="https://news.ifeng.com/history/1/200708/0804_335_176437_1.shtml">Đặt nền cho việc kết thúc Cách mạng Văn hóa: Đặng Tiểu Bình năm 1975 sau khi trở lại Trung ương, trang 1 – Phượng Hoàng (news.ifeng.com), đăng lại từ Mạng Đảng Cộng sản Trung Quốc</a><br>
+<a target="_blank" href="https://news.ifeng.com/history/1/200708/0804_335_176437_3.shtml">Đặt nền cho việc kết thúc Cách mạng Văn hóa: Đặng Tiểu Bình năm 1975 sau khi trở lại Trung ương, trang 3 – Phượng Hoàng (news.ifeng.com), đăng lại từ Mạng Đảng Cộng sản Trung Quốc</a><br>
+<a target="_blank" href="https://news.ifeng.com/history/1/200708/0804_335_176437_5.shtml">Đặt nền cho việc kết thúc Cách mạng Văn hóa: Đặng Tiểu Bình năm 1975 sau khi trở lại Trung ương, trang 5 – Phượng Hoàng (news.ifeng.com), đăng lại từ Mạng Đảng Cộng sản Trung Quốc</a>
 </cite>
 </details>
