@@ -76,3 +76,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 ### <a href="/dcstq-nguoi-nam-do">Kỳ 19: Người nằm đó</a>
 
 ### <a href="/dcstq-muoi-ngay-de-tang">Kỳ 20: Mười ngày để tang</a>
+
+### <a href="/dcstq-phuong-cham-da-dinh">Kỳ 21: Phương châm đã định</a>
