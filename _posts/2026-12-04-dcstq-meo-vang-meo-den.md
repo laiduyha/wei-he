@@ -50,7 +50,7 @@ Không còn ai cản, chỉ tiêu lên nhanh: kỳ họp thứ hai Đại hội 
 Tháng 7 và tháng 8, tạp chí "Hồng Kỳ" và tờ "Nhân Dân nhật báo" công khai tuyên truyền ý của Mao: tổ chức sĩ, nông, công, thương, binh vào một công xã, làm đơn vị cơ sở của xã hội Trung Quốc. Đọc báo xong, Hà Nam và Sơn Đông đua nhau lập công xã. Tháng 8/1958, hội nghị Bộ Chính trị mở rộng họp ở Bắc Đới Hà. Hội nghị chẳng những không uốn nắn những báo cáo sai sự thật mà còn mừng những con số báo lên, rồi đẩy chỉ tiêu lên cao nữa. Hội nghị quyết định lập công xã nhân dân ở nông thôn, và quyết định sản lượng thép năm 1958 phải đạt 10,7 triệu tấn, gấp đôi năm 1957.
 {: .text-justify}
 
-Họp xong, năm 1958 chỉ còn bốn tháng, mà theo sách *28 ngày đêm quyết định vận mệnh Trung Quốc*, sản lượng thép mới được 4 triệu tấn. Một phong trào toàn dân luyện gang thép lập tức được phát động. Chín mươi triệu người, dưới sự chỉ huy của các bí thư đảng, lên rừng chặt cây đốt than, đi tìm quặng, luyện gang thép; các nhà máy thép thực thụ cũng bỏ quy trình kỹ thuật để làm thủ công cùng quần chúng. Cuối năm 1958, sản lượng thép đạt 11,08 triệu tấn, vượt chỉ tiêu, trong đó 3,08 triệu tấn là phế phẩm.
+Tính tới hết tháng 7, trước khi hội nghị họp, cả nước mới làm được hơn 3,8 triệu tấn thép, riêng tháng 7 là 0,7 triệu tấn, nên năm tháng còn lại trong năm phải làm thêm gần 7 triệu tấn nữa. Họp xong, một phong trào toàn dân luyện gang thép lập tức được phát động. Chín mươi triệu người, dưới sự chỉ huy của các bí thư đảng, lên rừng chặt cây đốt than, đi tìm quặng, luyện gang thép; các nhà máy thép thực thụ cũng bỏ quy trình kỹ thuật để làm thủ công cùng quần chúng. Cuối năm 1958, sản lượng thép đạt 11,08 triệu tấn, vượt chỉ tiêu, trong đó 3,08 triệu tấn là phế phẩm.
 {: .text-justify}
 
 Ở nông thôn, chỉ trong 4 tháng, 90% nông dân Trung Quốc vào 26 ngàn công xã. Người ta gọi công xã là *"nhất đại, nhì công"*: to lớn vì hợp tác xã một hai trăm hộ nay gộp thành công xã hơn năm ngàn hộ, có nơi một hai vạn hộ; công bằng vì giàu nghèo nộp chung, tài sản nộp vào đều thành của công xã. Công xã hạch toán và phân phối thống nhất, xã viên ăn cơm ở nhà ăn công cộng mà không phải trả tiền. Ruộng phần trăm, gia súc, gia cầm, cây ăn quả đều về công xã, có lúc cả nhà cửa, đồ đạc. Nông dân bất mãn, ngấm ngầm giết súc vật, chặt cây, và sản lượng lương thực tụt dần.
@@ -86,6 +86,24 @@ Năm 1961, các lãnh đạo tự đi điều tra: Lưu Thiếu Kỳ về quê �
 Sách kể những gì ông thấy ở đó. Thuận Nghĩa chưa phải huyện nghèo nhất ngoại ô, vậy mà mấy tháng trước dân đã mổ nốt con lợn cuối cùng, lương thực và nhu yếu phẩm thiếu tới mức đáng sợ. Cán bộ công xã lấy thóc của tập thể về nhà ăn riêng, không ra đồng mà công điểm nhiều hơn ai hết, và không xã viên nào dám kêu.
 {: .text-justify}
 
+Những ngày ở đây, Đặng ngủ trên một toa tàu khách để khỏi làm phiền địa phương. Ông ăn uống như cán bộ thường; có bữa, rong vớt dưới sông lên luộc qua là thành một món trên mâm. Lần duy nhất bữa ăn khá hơn là có thêm đậu phụ, mà muốn có, đoàn phải xin Thành ủy Bắc Kinh đồng ý.
+{: .text-justify}
+
+Lúc Đặng mới tới, phần đông cán bộ còn e ngại sau các đợt chống hữu khuynh, không dám nói thật. Bàn tới chuyện lương thực giảm, họ kể nguyên nhân đầu tiên là điều nhiều người đi làm nơi khác. Đặng hỏi vặn: năm 1959 và 1960, số người bị điều đi ít hơn năm 1958, sao lương thực lại giảm liền hai năm? Theo ông, sản lượng giảm chủ yếu không phải vì thiếu người mà vì chính sách: chỉ huy bừa, cào bằng giàu nghèo, điều của cải của dân đi mà không trả, làm người ta hết hăng hái. Dân có hăng hái thì ruộng sẽ được cấy tốt.
+{: .text-justify}
+
+Riêng chuyện nhà ăn tập thể, lúc đầu chính Đặng cũng chưa dám chắc. Rồi ông biết nhà ăn chiếm nhiều nhân công, tốn chất đốt, xay giã thóc lại hao hụt, còn làm đời sống xã viên thêm nhiều bất tiện. Ở buổi họp cán bộ công xã và đội tại thôn Tang Viên, công xã Ngưu Lan Sơn, ông nói rõ:
+{: .text-justify}
+
+> Ăn nhà ăn tập thể là chủ nghĩa xã hội, không ăn nhà ăn tập thể cũng là chủ nghĩa xã hội. Trước đây văn kiện nào của Trung ương nói, lãnh đạo nào nói cũng vậy, đều lấy lời tôi nói bây giờ làm chuẩn, theo ý quần chúng mà quyết nhà ăn giữ hay bỏ.
+{: .notice .text-justify}
+
+Đặng còn điều tra cả ở huyện Mật Vân. Xong cả đợt, ngày 10/5, ông cùng Bành Chân viết thư báo cáo Mao bảy việc, trong đó có quy mô công xã và đội sản xuất, nhà ăn tập thể, kinh tế phụ của gia đình, kèm ý kiến sửa đổi. Ngày 13/5, Mao phê cho gửi bức thư tới các trung ương cục và tỉnh ủy để tham khảo.
+{: .text-justify}
+
+Ở Bắc Kinh, Thành ủy làm theo chỉ thị của Đặng và Bành Chân. Ngày 18/5, Thành ủy gửi thư cho đảng viên ở nông thôn, nói rõ ăn hay không ăn nhà ăn tập thể là hoàn toàn tự nguyện, và đội sản xuất phải đọc thư cho mọi xã viên nghe từng chữ, để xã viên tự quyết chuyện nhà ăn. Sau lá thư, nhà ăn tập thể ở nông thôn Bắc Kinh giải tán hết. Hội nghị công tác Trung ương họp từ 21/5 sửa lại bản "60 điều về nông nghiệp" đã thông qua ở Quảng Châu, thành "Điều lệ công tác công xã nhân dân nông thôn (dự thảo sửa đổi)".
+{: .text-justify}
+
 ## Hội nghị 7000 người
 
 Tháng 1/1962, Mao chủ trì một hội nghị có 7000 người dự, từ ủy viên Bộ Chính trị tới người phụ trách các huyện, để nhìn lại ba năm đại nhảy vọt. Báo cáo của Lưu Thiếu Kỳ phê phương pháp tả khuynh trong kinh tế; theo ông, tình hình xấu là do *"ba phần thiên tai, bảy phần nhân họa"*. Ngày 30, Mao phát biểu:
@@ -94,7 +112,10 @@ Tháng 1/1962, Mao chủ trì một hội nghị có 7000 người dự, từ �
 > Phàm sai lầm mà Trung ương mắc phải, trực tiếp thuộc về tôi, và gián tiếp tôi cũng có phần, vì tôi là chủ tịch.
 {: .notice .text-justify}
 
-Ông nhấn mạnh tập trung dân chủ: có sai thì phải tự phê bình và sửa chữa. Nhiều đại biểu còn muốn phát biểu, nên Mao đề nghị kéo dài hội nghị tới thượng tuần tháng 2. Cả 7000 người ở lại Bắc Kinh ăn Tết Nhâm Dần, và thời ấy có câu vè *"ngày hội nghị, đêm xem kịch, ba bữa ăn, thật mãn ý"*.
+Ở hội nghị này, Lâm Bưu nói thẳng rằng khó khăn lúc ấy sinh ra đúng vì nhiều việc đã không làm theo chỉ thị của Mao; nếu làm theo, nghe lời Mao, thì khó khăn đã nhỏ hơn nhiều, đường vòng đã ngắn hơn. Lâm Bưu nói tròn hai tiếng đồng hồ; ông vừa dứt lời, Mao vỗ tay khen hay, rồi bảo Lưu Thiếu Kỳ chỉnh lý lại biên bản. Đặng thì nói nhìn chung các ý kiến của Mao về đường lối và chính sách gốc là đúng, nhưng có một số chính sách, biện pháp cụ thể đã đi ngược với tư tưởng chỉ đạo.
+{: .text-justify}
+
+Trong bài nói ngày 30, Mao nhấn mạnh tập trung dân chủ: có sai thì phải tự phê bình và sửa chữa. Nhiều đại biểu còn muốn phát biểu, nên Mao đề nghị kéo dài hội nghị tới thượng tuần tháng 2. Cả 7000 người ở lại Bắc Kinh ăn Tết Nhâm Dần, và thời ấy có câu vè *"ngày hội nghị, đêm xem kịch, ba bữa ăn, thật mãn ý"*.
 {: .text-justify}
 
 ## Mèo vàng hay mèo đen
@@ -145,17 +166,20 @@ Sự bất mãn của Mao với Đặng ngày một lộ rõ, còn Đặng giữ
 
 ## Muôn ngàn lần không được quên
 
-Một tháng sau Bắc Đới Hà, ngày 24/9/1962, Hội nghị Trung ương 10 khóa 8 họp ở Hoài Nhơn Đường trong Trung Nam Hải. Mao nêu nguy cơ phục hồi chủ nghĩa tư bản. Từ hai hội nghị năm ấy, cả nước nhận một khẩu hiệu:
+Một tháng sau Bắc Đới Hà, từ ngày 24 đến 27/9/1962, Hội nghị Trung ương 10 khóa 8 họp ở Hoài Nhơn Đường trong Trung Nam Hải, do Mao chủ trì. Mao nêu nguy cơ phục hồi chủ nghĩa tư bản. Từ hai hội nghị năm ấy, cả nước nhận một khẩu hiệu:
 {: .text-justify}
 
 > Muôn ngàn lần không được quên đấu tranh giai cấp.
 {: .notice--warning .text-justify}
 
-Sau hội nghị, cả nước dấy lên phong trào giáo dục và đấu tranh giai cấp. Tháng 2/1963, Mao quyết định làm "tứ thanh" ở nông thôn, "ngũ phản" ở thành phố, hai phong trào thanh tra sổ sách và chống tham ô, lãng phí, quan liêu. Tháng 5/1963, vợ Mao là Giang Thanh dựa vào chỉ thị đấu tranh giai cấp để tổ chức cho báo chí phê vở *"Lý Tuệ Nương"* là kịch ma quỷ, vì trong vở có hồn ma hiện lên. Tháng 11/1963, tại Hội nghị công tác Trung ương, Mao gọi Bộ Văn hóa là *"bộ đế vương tướng tá, bộ tài tử giai nhân, bộ người chết của nước ngoài"*. Sách kể những năm sau đó không ai dám viết bài hay diễn thuyết, Tân Hoa xã mỗi ngày chỉ có hai bản tin, và Bắc Kinh cùng cả nước ngột ngạt như báo trước một cơn giông bão sắp ập tới.
+Trong hội nghị, Khang Sinh chuyển cho Mao một mẩu giấy nói về cuốn tiểu thuyết *"Lưu Chí Đan"*, trên đó viết rằng lợi dụng tiểu thuyết để chống Đảng là một phát minh lớn. Mao đọc mẩu giấy rồi nói:
 {: .text-justify}
 
+> Viết tiểu thuyết để chống Đảng, chống nhân dân, đó là một phát minh lớn. Phàm muốn lật đổ một chính quyền, bao giờ cũng phải tạo dư luận trước, phải làm công tác về mặt ý thức hệ trước. Cách mạng hay phản cách mạng đều như thế.
+{: .notice .text-justify}
+
 <details>
-<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 20 tài liệu khác</summary>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 23 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A">Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc khóa 8 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%89%E9%9D%A2%E7%BA%A2%E6%97%97">Ba ngọn cờ hồng – Wikipedia tiếng Trung</a><br>
@@ -176,6 +200,9 @@ Sau hội nghị, cả nước dấy lên phong trào giáo dục và đấu tra
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119483619_40.htm">Đặng Tiểu Bình văn tuyển, quyển 1: Làm thế nào khôi phục sản xuất nông nghiệp – Cầu Thị</a><br>
 <a target="_blank" href="https://cpc.people.com.cn/n1/2019/0201/c69113-30604276.html">Đặng Tiểu Bình và câu "mèo vàng mèo đen" – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8C%97%E6%88%B4%E6%B2%B3%E5%8C%BA">Khu Bắc Đới Hà – Wikipedia tiếng Trung</a><br>
-<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%94%B9%E7%BB%84%E6%96%87%E5%8C%96%E9%83%A8">Cải tổ Bộ Văn hóa – Wikipedia tiếng Trung</a>
+<a target="_blank" href="https://news.ifeng.com/c/7fjcx6nBleZ">Năm 1958 toàn dân luyện thép – Đảng sử văn uyển, Nhân dân võng đăng 31/7/2014, Phượng Hoàng đăng lại</a><br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E5%8D%83%E4%BA%BA%E5%A4%A7%E4%BC%9A">Hội nghị 7000 người – Wikipedia tiếng Trung</a><br>
+<a target="_blank" href="https://cpc.people.com.cn/GB/64162/64168/64560/65353/4442078.html">Thông cáo Hội nghị Trung ương 10 khóa 8 – Mạng tin Đảng Cộng sản Trung Quốc</a><br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B9%A0%E4%BB%B2%E5%8B%8B">Tập Trọng Huân – Wikipedia tiếng Trung</a>
 </cite>
 </details>
