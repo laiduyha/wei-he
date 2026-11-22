@@ -100,7 +100,10 @@ Ngày 2/4, Mao, Trương Văn Thiên, Bác Cổ, Bành Đức Hoài và Lâm Bá
 
 ## Lư Câu Kiều
 
-Mười giờ đêm 7/7/1937, quân Nhật gây hấn ở Lư Câu Kiều, cây cầu bắc qua sông Vĩnh Định ở ngoại ô phía tây nam Bắc Bình. Lúc ấy Tưởng và Chu đang ngồi đàm phán ở Lư Sơn. Tưởng nhận điện khẩn của Tần Đức Thuần, thị trưởng Bắc Bình, và ra lệnh cho Tống Triết Nguyên, quân đoàn trưởng quân đoàn 29, đơn vị đang đóng ở đó:
+Ngày 4/7/1937, Chu Ân Lai thảo cho Trung ương Trung Cộng một bản tuyên ngôn để công bố việc hợp tác Quốc - Cộng. Bản thảo đưa ra ba yêu cầu cơ bản: phát động ngay cuộc kháng chiến của toàn dân tộc, thực hiện chính trị dân chủ và cải thiện đời sống nhân dân. Phần còn lại là những điều Trung Cộng tự cam kết. Đảng tuyên bố Trung Quốc ngày nay cần chủ nghĩa Tam dân của Tôn Trung Sơn, và nguyện phấn đấu để chủ nghĩa Tam dân được thực hiện trọn vẹn. Đảng bỏ mọi chính sách bạo động nhằm lật đổ chính quyền Quốc dân đảng, bỏ phong trào xích hóa, và thôi dùng bạo lực tịch thu ruộng đất của địa chủ. Chính phủ xô viết hiện có bị xóa bỏ để chính quyền cả nước được thống nhất. Hồng quân bỏ tên gọi và phiên hiệu của mình, cải biên thành quân Cách mạng Quốc dân, đặt dưới quyền Quân ủy của chính phủ Quốc dân, và chờ lệnh ra giữ mặt trận chống Nhật.
+{: .text-justify}
+
+Mười giờ đêm 7/7/1937, quân Nhật gây hấn ở Lư Câu Kiều, cây cầu bắc qua sông Vĩnh Định ở ngoại ô phía tây nam Bắc Bình. Lúc ấy Tưởng đang ở Lư Sơn, còn Chu dẫn phái đoàn Trung Cộng đang trên đường lên đó để đàm phán lần thứ hai. Tưởng nhận điện khẩn của Tần Đức Thuần, thị trưởng Bắc Bình, và ra lệnh cho Tống Triết Nguyên, quân đoàn trưởng quân đoàn 29, đơn vị đang đóng ở đó:
 {: .text-justify}
 
 > Cố thủ không lùi, động viên toàn lực, chuẩn bị phản công.
@@ -115,12 +118,27 @@ Mao ra thông điệp kêu gọi toàn dân kháng chiến, với ba tiếng hô
 > … Tướng sĩ Hồng quân nguyện dưới sự chỉ huy của uỷ viên trưởng, một phen sống mái với kẻ thù, xả thân vì nước…
 {: .notice--warning .text-justify}
 
+Ngày 15/7, Trung ương Trung Cộng trao bản tuyên ngôn Chu thảo cho Quốc dân đảng. Hai ngày sau, ở Lư Sơn, Tưởng đọc trước các đại biểu một bản tuyên bố về sự kiện Lư Câu Kiều. Ông nêu bốn điều làm giới hạn. Mọi cách giải quyết không được xâm phạm chủ quyền và sự toàn vẹn lãnh thổ của Trung Quốc. Bộ máy hành chính Ký - Sát không được thay đổi trái phép. Quan chức do trung ương phái xuống, như Tống Triết Nguyên, chủ tịch Ủy ban Chính vụ Ký - Sát, không để ai đòi thay. Vùng quân đoàn 29 đang đóng không chịu bất kỳ ràng buộc nào. Tưởng gọi bốn điều ấy là mức thấp nhất của ngoại giao một nước yếu, rồi nói tiếp:
+{: .text-justify}
+
+> Nếu chiến sự đã mở, thì đất không chia nam bắc, tuổi không chia già trẻ, bất kể là ai, đều có trách nhiệm giữ đất kháng chiến, đều phải ôm quyết tâm hy sinh tất cả.
+{: .notice--warning .text-justify}
+
+Chiều 17/7, Chu Ân Lai, Bác Cổ và Lâm Bá Cừ ngồi vào bàn với Tưởng, Thiệu Lực Tử và Trương Xung. Tưởng nhận Biên khu Thiểm - Cam - Ninh, và đồng ý cho Hồng quân biên chế thành ba sư đoàn, đúng con số Cố Chúc Đồng đã chịu ở Tây An hồi đầu năm. Nhưng ông không cho lập cơ quan chỉ huy chung. Việc quản lý và huấn luyện ba sư đoàn đặt thẳng dưới hành dinh Tây An, tham mưu trưởng mỗi sư đoàn do Nam Kinh phái tới, còn phòng chính huấn chỉ lo liên lạc, không có quyền chỉ huy. Chu không nhận các điều kiện này. Ngày 20/7, "Trung ương nhật báo" đăng toàn văn bài Tưởng nói ở Lư Sơn.
+{: .text-justify}
+
 ## Bát lộ quân
 
 Sáng 1/8/1937, Trương Xung tới Diên An, mang theo lời mời của Tưởng: Mao, Chu Đức và Chu Ân Lai bay đi Nam Kinh dự hội nghị quốc phòng. Mao phân vân, vì đàm phán ở Lư Sơn chưa có kết quả. Ông chia người đi theo việc. Nếu hội nghị bàn quân sự thì Chu Ân Lai, Chu Đức và Diệp Kiếm Anh đi. Nếu bàn việc khác thì Chu Ân Lai, Diệp Kiếm Anh, Lâm Bá Cừ và Bác Cổ đi. Khi chưa cần thiết, Mao không tự mình đi Nam Kinh.
 {: .text-justify}
 
-Tháng 8/1937, Phương diện quân 1, 2, 3, 4 và Hồng quân Thiểm Bắc được cải tổ thành Lộ quân thứ 8 của quân Cách mạng Quốc dân, gọi tắt là Bát lộ quân. Chu Đức làm tổng tư lệnh, Bành Đức Hoài làm phó tổng tư lệnh, Diệp Kiếm Anh làm tham mưu trưởng. Hai ghế đầu là đúng hai cái tên Chu, Bành mà điện Lạc - Mao đã nêu. Lâm Bá Cừ làm thủ trưởng hành chính của khu đỏ.
+Ngày 9/8, Chu Ân Lai, Chu Đức và Diệp Kiếm Anh bay tới Nam Kinh dự hội nghị quốc phòng, tức là tổ ba người Mao đã định cho trường hợp hội nghị bàn việc quân. Ngày 13/8, quân Nhật đánh lớn vào Thượng Hải. Tưởng cần Hồng quân sớm ra mặt trận, nên nới tay trong chuyện cải biên và thôi đòi phái người của Quốc dân đảng vào Hồng quân. Hai bên thỏa thuận cho Hồng quân có bộ tổng chỉ huy riêng, Trung Cộng được đặt văn phòng ở một số thành phố và được ra tờ "Tân Hoa nhật báo".
+{: .text-justify}
+
+Ngày 22/8/1937, Quân ủy chính phủ Quốc dân ra lệnh cải tổ Phương diện quân 1, 2, 3, 4 và Hồng quân Thiểm Bắc thành Lộ quân thứ 8 của quân Cách mạng Quốc dân, gọi tắt là Bát lộ quân. Chu Đức làm tổng chỉ huy, Bành Đức Hoài làm phó tổng chỉ huy, Diệp Kiếm Anh làm tham mưu trưởng. Hai ghế đầu là đúng hai cái tên Chu, Bành mà điện Lạc - Mao đã nêu. Lâm Bá Cừ làm thủ trưởng hành chính của khu đỏ.
+{: .text-justify}
+
+Bát lộ quân có hơn bốn mươi nghìn người, chia làm ba sư đoàn. Sư đoàn 115 do Lâm Bưu làm sư trưởng, Sư đoàn 120 do Hạ Long, Sư đoàn 129 do Lưu Bá Thừa, với Từ Hướng Tiền làm phó. Bốn người mà điện Lạc - Mao từng định cho bốn quân đoàn nay đứng đầu ba sư đoàn. Ngày 11/9, Bát lộ quân đổi phiên hiệu thành Tập đoàn quân 18, và từ đó chức của Chu Đức gọi là tổng tư lệnh.
 {: .text-justify}
 
 Tháng 10/1937, theo lệnh Mao, quân du kích của Trung Cộng ở tám tỉnh phía nam – Giang Tây, Phúc Kiến, Quảng Đông, Hồ Nam, Hồ Bắc, Hà Nam, Chiết Giang và An Huy – tập hợp lại thành Quân thứ tư của quân Cách mạng Quốc dân, gọi tắt là Tân tứ quân, do Diệp Đĩnh làm quân trưởng.
@@ -134,11 +152,14 @@ Lùi lại hai tháng trước khi có Tân tứ quân: từ ngày 22 tới 25/8
 > Ta đổi mũ rất nhanh, nhưng ta vẫn là Cộng sản và phải nhớ "Đảng chỉ huy họng súng".
 {: .notice .text-justify}
 
+Ngày 22/9, Trung ương thông tấn xã của Quốc dân đảng công bố bản tuyên ngôn Chu thảo hồi tháng 7, với vài chữ đã bị sửa so với bản gốc. Hôm sau, Tưởng nói chuyện về bản tuyên ngôn. Ông mong Trung Cộng thật lòng đoàn kết, ra sức chống ngoại xâm, cứu nước, và tuyên bố công nhận Trung Cộng là một đảng hợp pháp. Về mặt thể thức, lần hợp tác Quốc - Cộng thứ hai đã hoàn tất.
+{: .text-justify}
+
 Mũ đã đổi xong. Tới mùa thu năm 1937, lệnh Tưởng gửi tướng giữ phương bắc không còn là không được đề kháng mà là cố thủ không lùi. Hồng quân, mà đầu năm ông không chịu ký cùng Mao một văn bản nào, đã mang phiên hiệu trong quân đội của ông, còn Trương Học Lương, người mang bức điện cũ vào tòa án binh, mới ở năm đầu tiên trong hơn năm mươi năm quản thúc.
 {: .text-justify}
 
 <details>
-<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 11 tài liệu khác</summary>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 15 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Xikou">Xikou – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E8%92%8B%E4%BB%8B%E5%8D%BF">蒋介卿 – Wikipedia tiếng Trung</a><br>
@@ -147,6 +168,10 @@ Mũ đã đổi xong. Tới mùa thu năm 1937, lệnh Tưởng gửi tướng g
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E4%B8%83%E4%BA%8B%E5%8F%98">七七事变 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Marco_Polo_Bridge">Marco Polo Bridge – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Song_Zheyuan">Song Zheyuan – Wikipedia tiếng Anh</a><br>
+<a target="_blank" href="https://zh.wikisource.org/wiki/%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E7%88%B2%E5%85%AC%E4%BD%88%E5%9C%8B%E5%85%B1%E5%90%88%E4%BD%9C%E5%AE%A3%E8%A8%80">中共中央爲公佈國共合作宣言 – Wikisource tiếng Trung</a><br>
+<a target="_blank" href="https://cn.chinadaily.com.cn/a/202507/31/WS688b0fbca310a07bb590b331.html">1937，国难当头，国共两党在庐山谈什么？ – China Daily</a><br>
+<a target="_blank" href="https://zh.wikisource.org/wiki/%E5%B0%8D%E7%9B%A7%E6%BA%9D%E6%A9%8B%E4%BA%8B%E4%BB%B6%E4%B9%8B%E5%9A%B4%E6%AD%A3%E8%81%B2%E6%98%8E">對盧溝橋事件之嚴正聲明 – Wikisource tiếng Trung</a><br>
+<a target="_blank" href="https://m.thepaper.cn/baijiahao_12799337">【统战史话】第二次国共合作正式形成 – The Paper</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B">八路军 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9B%9B%E5%86%9B">新四军 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a><br>
