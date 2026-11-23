@@ -9,7 +9,7 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-> [Kỳ 3](/dcstq-mao-tuong-guang-chau) kết ngày 9/7/1926 ở Quảng Châu, khi Quốc dân Cách mạng quân tuyên thệ Bắc phạt dưới quyền Tổng tư lệnh Tưởng Giới Thạch, còn Mao Trạch Đông đứng đầu một sở dạy nghề tổ chức nông dân, trong tay không có súng.\
+> [Kỳ 2](/dcstq-dai-hoi-lan-thu-nhat-quoc-dan-dang) kết ngày 9/7/1926 ở Quảng Châu, khi Quốc dân Cách mạng quân tuyên thệ Bắc phạt dưới quyền Tổng tư lệnh Tưởng Giới Thạch, còn Mao Trạch Đông đứng đầu một sở dạy nghề tổ chức nông dân, trong tay không có súng.\
 >  \
 > Kỳ này kể chín năm tiếp theo, 1926 - 1935: hợp tác Quốc - Cộng tan, người cộng sản lên núi, năm lần quân Tưởng bao vây căn cứ Giang Tây, rồi cuộc rút chạy hơn một năm tới miền bắc Thiểm Tây. Trên đường ấy, quyền cầm quân của Hồng quân đổi tay mấy lần, và có một lần nó trở về với Mao.
 {: .notice--info .text-justify}
@@ -19,7 +19,7 @@ parent:
 <a href="https://vi.wikipedia.org/wiki/V%E1%BA%A1n_l%C3%BD_Tr%C6%B0%E1%BB%9Dng_chinh" target="_blank">Bản đồ cuộc Vạn lý Trường chinh (Lộ trình từ Giang Tây sang phía tây, vòng qua vùng người Tạng ở miền tây Tứ Xuyên, rồi ngược lên phía bắc đến Thiểm Bắc)</a>
 </cite>
 
-Tháng 10/1926 quân Bắc phạt chiếm Vũ Xương, và mùa xuân năm sau họ đã xuống tới hạ lưu Dương Tử. Ngày 12/4/1927 Tưởng Giới Thạch cho thanh trừng người cộng sản ở Thượng Hải. Sáu ngày sau ông lập chính phủ ở Nam Kinh, đối lập với chính phủ Vũ Hán do Uông Tinh Vệ đứng đầu. Tới ngày 15/7, phía Vũ Hán cũng tách khỏi người cộng sản. Hợp tác Quốc - Cộng lần thứ nhất, mà [Kỳ 3](/dcstq-mao-tuong-guang-chau) đã kể từ Hoàng Phố tới ngày tuyên thệ Bắc phạt, tan trong ba tháng ấy.
+Tháng 10/1926 quân Bắc phạt chiếm Vũ Xương, và mùa xuân năm sau họ đã xuống tới hạ lưu Dương Tử. Ngày 12/4/1927 Tưởng Giới Thạch cho thanh trừng người cộng sản ở Thượng Hải. Sáu ngày sau ông lập chính phủ ở Nam Kinh, đối lập với chính phủ Vũ Hán do Uông Tinh Vệ đứng đầu. Tới ngày 15/7, phía Vũ Hán cũng tách khỏi người cộng sản. Hợp tác Quốc - Cộng lần thứ nhất, mà [Kỳ 2](/dcstq-dai-hoi-lan-thu-nhat-quoc-dan-dang) đã kể từ Hoàng Phố tới ngày tuyên thệ Bắc phạt, tan trong ba tháng ấy.
 {: .text-justify}
 
 Người cộng sản đáp lại bằng súng. Ngày 1/8/1927 Chu Ân Lai, Hạ Long, Diệp Đĩnh, Lưu Bá Thừa và Chu Đức khởi nghĩa ở Nam Xương; quân khởi nghĩa thua và tản đi phía nam. Sáu ngày sau, Trung ương Đảng Cộng sản họp khẩn cấp ở Hán Khẩu, hội nghị về sau gọi là hội nghị Bát Thất. Mao nói ở đó một ý mà về sau người ta chép thành câu *"槍桿子裡面出政權"*, chính quyền ra từ nòng súng. Lùi lại vài tháng: tháng 3/1927 *Báo cáo khảo sát phong trào nông dân Hồ Nam* của ông được đăng lần đầu trên tuần san "Chiến sĩ". Người viết về nông dân nay nói về súng.
