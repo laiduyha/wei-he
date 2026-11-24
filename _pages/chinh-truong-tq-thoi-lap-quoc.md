@@ -78,3 +78,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 ### <a href="/dcstq-muoi-ngay-de-tang">Kỳ 20: Mười ngày để tang</a>
 
 ### <a href="/dcstq-phuong-cham-da-dinh">Kỳ 21: Phương châm đã định</a>
+
+### <a href="/dcstq-ai-giu-giay-to-cua-mao">Kỳ 22: Ai giữ giấy tờ của Mao</a>
