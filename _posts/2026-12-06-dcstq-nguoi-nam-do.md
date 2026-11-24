@@ -24,7 +24,16 @@ Tân Hoa môn, cổng nam Trung Nam Hải, ảnh chụp ngày 6/2/2019 – ảnh
 Trong năm cuối đời, sức khỏe Mao Trạch Đông xấu đi nhanh, tới mức ăn, uống thuốc hay đi lại đều phải có người giúp. Ông đã 82 tuổi. Lần cuối ông tiếp khách nước ngoài công khai là buổi gặp Thủ tướng Pakistan Bhutto ngày 27/5. Từ đó ông không xuất hiện trước công chúng nữa. Đầu tháng 6, ông bị nhồi máu cơ tim và được cấp cứu qua khỏi, nhưng mùa hè năm 1976 ông còn bị thêm những cơn như thế. Có lần ông đòi về Thiều Sơn, Hồ Nam, để nghỉ dưỡng, nhưng rốt cuộc không về được.
 {: .text-justify}
 
-Trong tháng 6, cán bộ cao cấp của Đảng trong cả nước nhận một thông báo rằng Mao "bệnh nặng". Sách kể rằng khi soạn thông báo này, Trương Xuân Kiều viết thêm một câu rằng bệnh của Mao *"ngày một thuyên giảm"*. Diệp Kiếm Anh phản đối cách viết đó, và khi văn bản đưa lên Hoa Quốc Phong ký thì Hoa gạch câu này đi.
+Bệnh tật đã đeo Mao từ mấy năm trước. Kể lùi về năm 1973, mắt ông bắt đầu kém dần, tới tháng 4/1974 thì cả hai mắt gần như không còn thấy gì. Mùa hè năm đó, trong thời gian nghỉ ở Vũ Hán, ông được khám mắt, rồi các chuyên gia kết luận ông bị đục thủy tinh thể tuổi già ở cả hai mắt, mắt phải nặng hơn.
+{: .text-justify}
+
+Trước đó, tháng 6/1974, sau một cuộc hội chẩn của các chuyên gia thần kinh và nội khoa, Trung ương lập tổ thầy thuốc chuyên trách cho Mao lần thứ hai. Tổ có người của các khoa tim mạch, thần kinh, tai mũi họng, hô hấp, ngoại khoa và hộ lý tích cực, làm việc hơn hai năm, cho tới khi Mao mất. Cuốn nhật ký hộ lý ghi những ngày cuối của Mao được in trong sách *Lịch sử đích chân thực* của Lâm Khắc, Từ Đào và Ngô Húc Quân, do Nhà xuất bản Trung ương Văn hiến ấn hành tháng 12/1998. Đầu cuốn nhật ký ghi tên mười lăm bác sĩ, trong đó có Lý Chí Tuy.
+{: .text-justify}
+
+Sang cuối năm 1974, Mao phù cả hai chân lẫn hai bàn chân, nhưng trong mấy ngày cuối tháng 11 sang đầu tháng 12, ông còn bơi bốn lần ở một bể bơi trong nhà. Ngày 5/12/1974, ở Trường Sa, ông bơi lần cuối cùng trong đời. Ngày 23/7/1975, ông được mổ đục thủy tinh thể. Sau ca mổ, mắt trái ông thấy lại được phần nào.
+{: .text-justify}
+
+Trở lại năm 1976, trong tháng 6, cán bộ cao cấp của Đảng trong cả nước nhận một thông báo rằng Mao "bệnh nặng". Sách kể rằng khi soạn thông báo này, Trương Xuân Kiều viết thêm một câu rằng bệnh của Mao *"ngày một thuyên giảm"*. Diệp Kiếm Anh phản đối cách viết đó, và khi văn bản đưa lên Hoa Quốc Phong ký thì Hoa gạch câu này đi.
 {: .text-justify}
 
 Bên giường bệnh, người của Bộ Chính trị trực theo ca. Việc này chép trong hồi ký của Lý Chí Tuy, bác sĩ riêng trong tổ thầy thuốc chăm Mao; cuốn hồi ký tới nay còn bị tranh cãi. Từ sau cơn nhồi máu cơ tim ngày 26/6, bốn ủy viên Bộ Chính trị chia làm hai tổ, thay nhau trực cả ngày lẫn đêm. Hoa Quốc Phong và Trương Xuân Kiều trực ban ngày, Vương Hồng Văn và Uông Đông Hưng trực ban đêm, nên lúc nào bên Mao cũng có hai ủy viên Bộ Chính trị.
@@ -59,7 +68,7 @@ Văn kiện này còn một quyết định về quân đội. Theo *Văn kiện
 Ngay sau văn kiện có một tờ ghi mà người đời sau hiểu theo hai cách. Trương Xuân Kiều viết mấy dòng, đề là *Cảm nghĩ ngày 3/2/1976*, trong đó có câu *"lại một văn kiện số 1"*. Sách hiểu câu này là Trương không vui vì ghế Thủ tướng về tay Hoa. Lý Tốn, trong một bài viết riêng về tờ ghi mà ông gọi tắt là "Hữu cảm", tức "cảm nghĩ", cho rằng câu này không nhắm vào Hoa Quốc Phong mà nhắm vào Đặng Tiểu Bình.
 {: .text-justify}
 
-Hai tháng sau văn kiện, Hoa lên thêm một bậc. Ngày 7/4, ông thành Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng. Cùng ngày, sau những ngày đông người kéo ra quảng trường Thiên An Môn, Đặng Tiểu Bình mất mọi chức vụ, như Kỳ 14 đã kể. Đó là lần thứ ba Đặng bị hạ.
+Hai tháng sau văn kiện, Hoa lên thêm một bậc. Ngày 7/4, ông thành Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng. Cùng ngày, sau những ngày đông người kéo ra quảng trường Thiên An Môn, Đặng Tiểu Bình mất mọi chức vụ, như Kỳ 14 đã kể. Đó là lần thứ ba Đặng bị hạ. Theo Wikipedia tiếng Trung, trong tháng 4 đó, người cháu Mao Viễn Tân báo với Mao rằng Đặng là *"tổng hậu đài"*, tức chỗ dựa lớn nhất đứng phía sau.
 {: .text-justify}
 
 Nửa đầu năm còn để lại một lời được truyền là của Mao, về những gì ông giao cho đời sau. Mỗi bản ghi một ngày khác, từ tháng 1 tới tháng 6/1976. Bản đầy đủ chỉ nằm ở một chú thích trong *Mao Trạch Đông niên phổ (1949 - 1976)*, và ngay sau đó người biên soạn ghi rằng họ không tìm được căn cứ hồ sơ hay tư liệu gốc có thẩm quyền nào cho lời này. Người thuật lại duy nhất xác định được là Diệp Kiếm Anh, ngày 22/3/1977, khi Mao đã mất. Ông chỉ thuật bản rút gọn. Hoa Quốc Phong thì nói với nhà nghiên cứu Lý Hải Văn rằng mình chưa từng nghe Mao nói câu này. Bản chép trong Niên phổ, lược đi vài chỗ:
@@ -129,7 +138,10 @@ Rạng sáng 8/9 bà lại tới. Theo Lý Chí Tuy, bà nói Mao nằm một t�
 Ngày 8/9 là Tết Trung thu. Theo nhật ký hộ lý, trong ngày Mao xem văn bản và sách 11 lần, cộng lại 2 giờ 50 phút. Năm lần đầu dồn vào mấy giờ ngay sau nửa đêm; lần đầu tiên dài 14 phút. Lần thứ sáu, lúc trời gần sáng, ông xem sách chừng bảy phút, rồi tới trưa không đọc nữa. Văn bản và sách là do người khác cầm đỡ trước mặt cho ông xem, chứ không phải đỡ ông ngồi dậy.
 {: .text-justify}
 
-Cơ thể ông suy dần ngay giữa những lần đọc. Nhật ký hộ lý ghi điện tim từ sau nửa đêm đã cho thấy tim ông thiếu máu, và tình trạng này nặng dần trong ngày. Người ông lúc đó cắm ống truyền ở tay chân, có dây theo dõi tim trên ngực, có ống thông qua mũi. Khoảng 11 giờ trưa tim ông loạn nhịp; tới 11 giờ 15 thì hai tay hai chân đã lạnh.
+Sách của Sư Đông Binh tả rằng trong những ngày này, Mao hỏi kỹ tác dụng của từng thứ thuốc trước khi dùng. Tỉnh lại được chút ít là ông đòi kính lão. Cặp kính đã bị cưa mất một gọng, và ông nằm nghiêng, đeo kính mà đọc sách, xem văn kiện.
+{: .text-justify}
+
+Cơ thể ông suy dần ngay giữa những lần đọc. Lý Chí Tuy ghi trong hồi ký rằng năm đó Mao bị ba cơn nhồi máu cơ tim. Cơn đầu, theo ông, vào giữa tháng 5, trong khi một nguồn khác ghi đầu tháng 6. Cơn thứ hai là cơn khiến Bộ Chính trị lập lịch trực. Cơn thứ ba tới ngày 2/9, chưa đầy một tuần trước Trung thu. Trở lại ngày 8/9, nhật ký hộ lý ghi điện tim từ sau nửa đêm đã cho thấy tim ông thiếu máu, và tình trạng này nặng dần trong ngày. Người ông lúc đó cắm ống truyền ở tay chân, có dây theo dõi tim trên ngực, có ống thông qua mũi. Khoảng 11 giờ trưa tim ông loạn nhịp; tới 11 giờ 15 thì hai tay hai chân đã lạnh.
 {: .text-justify}
 
 Năm lần đọc còn lại đều sau giờ trưa, lần đầu trong số đó kéo dài 21 phút. Lần cuối bắt đầu lúc 4 giờ 37 chiều, kéo dài 30 phút, là lần xem văn bản cuối cùng trong đời ông. Một bài trên trang "Hoa Thanh tại tuyến" xếp lần đọc này vào mười "lần cuối cùng" của Mao. Sau lần đó bệnh nặng thêm, các thầy thuốc phải đặt ống thông mũi họng.
