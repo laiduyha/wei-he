@@ -56,12 +56,18 @@ Toán phỉ hơn một trăm tên do Lý Thanh Ngũ cầm đầu đi suốt đê
 > Ối, hỏng rồi! Gây đại họa rồi! Chạy, chạy mau!
 {: .notice .text-justify}
 
-Thoát vào rừng, Chu vượt vách núi và cuốc bộ tới Tam Thập Lý Phố. Tin về tới Diên An, kỵ binh và bộ binh từ trong thành kéo ra. Chu tới thăm những cảnh vệ bị thương đang nằm ở trạm xá Quân ủy rồi mới lên đường lần nữa. Cận vệ Lưu Cửu Châu bị thương ở hông, mở lời *"Phó chủ tịch Chu, tôi không bảo vệ được đồng chí đi Tây An nữa rồi…"*, chưa nói hết câu thì khóc.
+Thoát vào rừng, Chu và những người chạy theo ông tới một khe cụt: trước mặt họ là một vách đất cao hơn hai trượng, kẹp giữa hai vách đá. Đạn làm xước tay Trương Vân Dật, cổ áo Khổng Thạch Tuyền thủng hai lỗ. Theo lời chiến sĩ kể lại, khi đám cảnh vệ cuống lên, Chu chỉ nói *"cách thì phải nghĩ ra chứ"*. Chiến sĩ Tào Hồng Đô đu theo cành cây trèo lên đỉnh vách, tháo xà cạp thả xuống rồi kéo từng người lên. Lên được rồi, Chu cuốc bộ tới Tam Thập Lý Phố.
+{: .text-justify}
+
+Tin về tới Diên An, kỵ binh và bộ binh từ trong thành kéo ra. Trương Vân Dật theo quân tiếp viện quay lại chỗ chiếc xe, nhìn xác đồng đội mà bật khóc. Chu tới thăm những cảnh vệ bị thương đang nằm ở trạm xá Quân ủy rồi mới lên đường lần nữa. Cận vệ Lưu Cửu Châu bị thương ở hông, mở lời *"Phó chủ tịch Chu, tôi không bảo vệ được đồng chí đi Tây An nữa rồi…"*, chưa nói hết câu thì khóc.
+{: .text-justify}
+
+Ít lâu sau, Hồng quân tiễu trừ hết toán phỉ của Lý Thanh Ngũ. Sau năm 1949, Chu gặp lại Lưu Cửu Châu ở khách sạn Tiền Môn, Bắc Kinh; người cận vệ năm nào khi đó là chủ nhiệm ủy ban cách mạng của khách sạn. Chu nhắc lại chuyện cũ bằng một câu *"ba mươi năm thoáng chốc…"*, rồi nói Lưu Cửu Châu *"là một đồng chí tốt"*.
 {: .text-justify}
 
 ## Người đứng cạnh Hán vương
 
-Một cú ngã ngựa đưa Chu rời Diên An để chữa một cánh tay gãy, và khi trở về, ông được giao làm người đại diện của Trung ương ở Trùng Khánh. Mùa hè 1939, nước sông Diên dâng cao, Chu cưỡi ngựa tới Trường Đảng Trung ương để báo cáo. Con ngựa hoảng, hất ông xuống, tay phải đập vào vách đá và gãy vụn. Máy bay đưa ông tới Lan Châu, rồi sang Liên Xô chữa trị, nhưng từ đó cánh tay không duỗi thẳng được nữa.
+Một cú ngã ngựa đưa Chu rời Diên An để chữa một cánh tay gãy, và khi trở về, ông được giao làm người đại diện của Trung ương ở Trùng Khánh. Ngày 10/7/1939, nước sông Diên dâng cao, Chu cưỡi ngựa tới Trường Đảng Trung ương để báo cáo. Con ngựa hoảng, hất ông xuống, tay phải đập vào vách đá và gãy vụn. Ngày 27/8, máy bay từ Trùng Khánh sang đưa ông tới Lan Châu, rồi sang Liên Xô chữa trị, nhưng từ đó cánh tay không duỗi thẳng được nữa.
 {: .text-justify}
 
 Cuối tháng 5/1940, Chu về tới Trùng Khánh với hai chức: đại diện Trung ương và Bí thư Cục Nam phương Trung ương. Tấm ảnh đầu bài chụp ông đứng cạnh Đổng Tất Vũ ở thôn Hồng Nham, Trùng Khánh, trong năm đó. Sách kể rằng trên đường từ Diên An về, đoàn xe dừng ở Miêu Đài Tử, và Chu dẫn mọi người vào viếng miếu Trương Lương. Một người trong đoàn muốn biết Trương Lương đã đánh những trận nào. Chu đáp:
@@ -90,7 +96,7 @@ Chu cùng đoàn đàm phán tới nơi ngày 20/1/1950, khi dự thảo điều
 Lễ ký diễn ra ở điện Kremlin ngày 14/2/1950. Ngoài *Điều ước hữu nghị, đồng minh và tương trợ Trung - Xô*, hai bên ký hiệp định về đường sắt Trường Xuân, cảng Lữ Thuận và Đại Liên, theo đó Liên Xô trả lại những nơi này cho Trung Quốc. Văn kiện thứ ba là khoản vay 300 triệu USD tính từ tháng 1 năm đó, chia mỗi năm 60 triệu, lãi 1% một năm. Lễ ký xong được hai ngày thì cả đoàn về nước.
 {: .text-justify}
 
-Hội nghị Trung ương 3 khóa 7 họp cùng năm đó, khi Chu đã là Thủ tướng Chính vụ viện kiêm Bộ trưởng Ngoại giao. Bạc Nhất Ba kể lại một buổi chuyện phiếm với ông trong kỳ hội nghị ấy, trên "Nhân dân nhật báo" ngày 3/9/2004, tức hơn nửa thế kỷ sau. Chu hỏi Bạc Nhất Ba nghĩ gì về cách làm việc của Lưu Bá Thừa và Đặng Tiểu Bình, hai người Bạc Nhất Ba từng cùng làm việc nhiều năm ở vùng Tấn Ký Lỗ Dự. Không đợi Bạc Nhất Ba trả lời, Chu tự nói rằng theo ông quan sát nhiều năm, hai người làm việc mỗi người một vẻ: Đặng Tiểu Bình là *"cử trọng nhược khinh"*, còn Lưu Bá Thừa là *"cử khinh nhược trọng"*. Rồi Chu nói về mình:
+Hội nghị Trung ương 3 khóa 7 họp cùng năm đó, khi Chu đã là Thủ tướng Chính vụ viện kiêm Bộ trưởng Ngoại giao. Ông giữ chức Thủ tướng từ ngày lập nước 1/10/1949 cho tới khi mất, hơn 26 năm. Bạc Nhất Ba kể lại một buổi chuyện phiếm với ông trong kỳ hội nghị ấy, trên "Nhân dân nhật báo" ngày 3/9/2004, tức hơn nửa thế kỷ sau. Chu hỏi Bạc Nhất Ba nghĩ gì về cách làm việc của Lưu Bá Thừa và Đặng Tiểu Bình, hai người Bạc Nhất Ba từng cùng làm việc nhiều năm ở vùng Tấn Ký Lỗ Dự. Không đợi Bạc Nhất Ba trả lời, Chu tự nói rằng theo ông quan sát nhiều năm, hai người làm việc mỗi người một vẻ: Đặng Tiểu Bình là *"cử trọng nhược khinh"*, còn Lưu Bá Thừa là *"cử khinh nhược trọng"*. Rồi Chu nói về mình:
 {: .text-justify}
 
 > Nói về mong muốn thì tôi thích cái "cử trọng nhược khinh" của đồng chí Tiểu Bình hơn, nhưng con người tôi không làm được như thế. Tôi cũng như đồng chí Bá Thừa, trong công việc thường là "cử khinh nhược trọng". Có lẽ điều này liên quan tới việc tôi lâu năm phụ trách công việc thi hành cụ thể.
@@ -109,7 +115,13 @@ Hội nghị Trung ương 3 khóa 7 họp cùng năm đó, khi Chu đã là Th�
 Chuyến đi Bandung mở đầu bằng một vụ nổ máy bay mà Chu không có mặt, và khép lại bằng một lời ngỏ ý ngồi vào bàn với Mỹ. Đoàn Trung Quốc thuê chiếc "Công chúa Kashmir" (Kashmir Princess) của hãng Air India để chở người trong đoàn sang Bandung. Chiếc máy bay rời Hồng Kông ngày 11/4/1955; vài giờ sau, trên vùng biển gần quần đảo Natuna của Indonesia, bom phát nổ. Trên máy bay có 19 người. Mười sáu người chết, gồm 5 người trong tổ bay và 11 hành khách, trong đó có nhiều nhà báo; ba người sống sót đều thuộc tổ bay. Chính quyền Hồng Kông kết luận người của Quốc dân đảng đã gài bom, và trang "Wikipedia" tiếng Trung ghi thêm rằng mật vụ Quốc dân đảng thuê một công nhân lau máy bay ở sân bay. Chu không có trên chuyến bay đó; ông đi một đường khác, qua Côn Minh và Ngưỡng Quang.
 {: .text-justify}
 
-Hội nghị Bandung họp từ 18 tới 24/4/1955. Tấm ảnh đầu mục chụp Chu đứng cạnh Sanusi Hardjadinata, thống đốc Tây Java của nước chủ nhà. Trong hội nghị, đại biểu Iraq là Fadhil al-Jamali gọi chủ nghĩa cộng sản là *"chủ nghĩa thực dân kiểu mới"*. Chu đáp lại bằng hai câu:
+Trước chuyến bay, phía Trung Quốc đã nhận được một tin báo không ký tên, nói rằng đặc vụ Trung Hoa Dân quốc định phá hoại trên đường đoàn đi, nhưng không nói rõ cách nào. Ngày 9/4, Chu gửi chỉ thị tới Phân xã Tân Hoa xã ở Hồng Kông, còn Bộ Ngoại giao báo cho Văn phòng đại biện Anh, đề nghị phía Hồng Kông bảo đảm an toàn cho máy bay và người trên đó. Hãng Air India cũng được báo tin, và chuyến bay đi theo đúng kế hoạch, vì máy bay chỉ dừng ở sân bay Khải Đức hơn một giờ. Không một thành viên chính nào của đoàn đi chuyến này. Hành khách phần lớn là nhân viên, trong đó có Hoàng Tác Mai, Giám đốc Phân xã Tân Hoa xã Hồng Kông, người đã biết về tin báo, và một nhân viên của đoàn Việt Nam.
+{: .text-justify}
+
+Người công nhân lau máy bay tên là Chu Câu; lệnh bắt ghi tên Chu Tử Minh. Ngày 18/5/1955, Chu Câu bay sang Đài Loan, và Hồng Kông không dẫn độ được. Chính quyền Hồng Kông dẹp hơn mười cơ sở tình báo của Bảo mật cục, một cơ quan thuộc Bộ Quốc phòng Trung Hoa Dân quốc.
+{: .text-justify}
+
+Trở lại tháng 4, Hội nghị Bandung họp từ 18 tới 24/4/1955. Tấm ảnh đầu mục chụp Chu đứng cạnh Sanusi Hardjadinata, thống đốc Tây Java của nước chủ nhà. Trong hội nghị, đại biểu Iraq là Fadhil al-Jamali gọi chủ nghĩa cộng sản là *"chủ nghĩa thực dân kiểu mới"*. Chu đáp lại bằng hai câu:
 {: .text-justify}
 
 > Đoàn Trung Quốc đến để tìm đoàn kết, không phải để cãi nhau. Chúng tôi đến để tìm chỗ giống nhau, không phải để dựng chỗ khác nhau.
@@ -121,7 +133,7 @@ Hội nghị Bandung họp từ 18 tới 24/4/1955. Tấm ảnh đầu mục ch�
 Phía Mỹ trả lời vào ngày 13/7. Qua trung gian của Anh và Ấn Độ, Mỹ đề nghị mỗi bên cử một đại diện cấp đại sứ, họp ở Genève, thành phố đã có hội nghị năm trước, chuyện kể ở [Ngoại truyện Genève](/dcstq-ai-leo-lai-geneve). Đàm phán cấp đại sứ Trung - Mỹ mở ở Genève ngày 1/8/1955, về sau dời sang Warsaw. Ngồi bên phía Trung Quốc là Vương Bính Nam, đại sứ ở Ba Lan. Bên phía Mỹ là U. Alexis Johnson, đại sứ ở Tiệp Khắc.
 {: .text-justify}
 
-Hai đại sứ thỏa thuận được mục thứ nhất trong chương trình nghị sự vào ngày 10/9: thường dân mỗi bên đang ở nước kia có quyền trở về. Các cuộc gặp, ở Genève rồi ở Warsaw, kéo dài tới 20/2/1970, tổng cộng 136 lần trong gần mười lăm năm.
+Hai đại sứ thỏa thuận được mục thứ nhất trong chương trình nghị sự vào ngày 10/9: thường dân mỗi bên đang ở nước kia có quyền trở về, phía Trung Quốc nhờ Ấn Độ, phía Mỹ nhờ Anh đứng ra lo việc này. Mục thứ hai là các vấn đề thực tế khác giữa hai bên. Về sau, phía Trung Quốc đổi người, Vương Quốc Quyền ngồi vào ghế của Vương Bính Nam. Các cuộc gặp, ở Genève rồi ở Warsaw, kéo dài tới 20/2/1970, tổng cộng 136 lần trong gần mười lăm năm.
 {: .text-justify}
 
 ## Tấm bia ở Cam Tuyền
