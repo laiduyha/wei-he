@@ -34,10 +34,13 @@ Tới lượt Molotov mời rượu vì tình hữu nghị, Chu đáp rằng ôn
 
 ## Hai đồng chủ tịch
 
-Phần Đông Dương của hội nghị do Anh và Liên Xô chủ tọa, và bắt đầu khi Ngoại trưởng Mỹ đã rời Genève. Hội nghị khai mạc ngày 26/4/1954 và bàn vấn đề Triều Tiên trước. John Foster Dulles dẫn đoàn Mỹ được một tuần rồi rời Genève ngày 3/5, để lại ghế trưởng đoàn cho Thứ trưởng Ngoại giao Walter Bedell Smith.
+Phần Đông Dương của hội nghị do Anh và Liên Xô chủ tọa, và bắt đầu khi Ngoại trưởng Mỹ đã rời Genève. Hội nghị khai mạc ngày 26/4/1954 và bàn vấn đề Triều Tiên trước. Phần Triều Tiên kéo tới ngày 15/6, qua 15 phiên toàn thể và một phiên hạn chế, rồi khép lại mà các bên không đi tới được thỏa thuận nào.
 {: .text-justify}
 
-Khi phần Đông Dương khai mạc ngày 8/5, Ngoại trưởng Anh Anthony Eden và Molotov làm đồng chủ tịch, luân phiên chủ tọa các phiên họp. Từ đó tới khi ký kết, theo báo Nhân Dân, là *"75 ngày đêm thương lượng, với 31 phiên họp"*. Chu Ân Lai, Thủ tướng kiêm Bộ trưởng Ngoại giao, được cử làm trưởng đoàn Trung Quốc hồi giữa tháng 4. Đoàn Việt Nam Dân chủ Cộng hòa do Phó Thủ tướng Phạm Văn Đồng dẫn, đoàn Pháp do Ngoại trưởng Georges Bidault dẫn. Trung Quốc tới Genève để làm gì thì báo Thế giới & Việt Nam, tờ báo của Bộ Ngoại giao Việt Nam, viết như sau:
+Trước đó, John Foster Dulles dẫn đoàn Mỹ được một tuần rồi rời Genève ngày 3/5, để lại ghế trưởng đoàn cho Thứ trưởng Ngoại giao Walter Bedell Smith.
+{: .text-justify}
+
+Khi phần Đông Dương khai mạc ngày 8/5, Ngoại trưởng Anh Anthony Eden và Molotov làm đồng chủ tịch, luân phiên chủ tọa các phiên họp. Từ đó tới khi ký kết, theo báo Nhân Dân, là *"75 ngày đêm thương lượng, với 31 phiên họp"*. Chu Ân Lai, Thủ tướng kiêm Bộ trưởng Ngoại giao, được cử làm trưởng đoàn Trung Quốc ngày 19/4. Wikipedia tiếng Trung ghi đây là lần đầu Cộng hòa Nhân dân Trung Hoa dự một hội nghị quốc tế có mặt các nước lớn chính của thế giới. Đoàn Việt Nam Dân chủ Cộng hòa do Phó Thủ tướng Phạm Văn Đồng dẫn, đoàn Pháp do Ngoại trưởng Georges Bidault dẫn. Trung Quốc tới Genève để làm gì thì báo Thế giới & Việt Nam, tờ báo của Bộ Ngoại giao Việt Nam, viết như sau:
 {: .text-justify}
 
 > Trung Quốc đến Hội nghị với mục tiêu hàng đầu là sớm đạt được một giải pháp hòa bình ở Đông Dương nhằm tránh mọi sự can thiệp của Mỹ, tránh quốc tế hóa cuộc chiến tranh Đông Dương và đẩy chiến tranh xa biên giới bảo đảm an ninh phía nam Trung Quốc.
@@ -87,6 +90,12 @@ Sách trắng viết rằng ở Bern, Chu *"nhượng bộ thêm: chia Việt Na
 
 ## Liễu Châu
 
+Theo Wikipedia tiếng Trung, từ 20/6 tới 12/7, trưởng đoàn các nước tạm ngừng họp ở Genève. Trong đợt nghỉ kéo dài hơn ba tuần, Chu rời Thụy Sĩ sang thăm Ấn Độ, rồi từ Ấn Độ đi tiếp sang Miến Điện.
+{: .text-justify}
+
+Bài báo Đảng Trung Quốc năm 2021 gắn hai chuyến thăm với năm nguyên tắc chung sống hòa bình. Theo bài báo, năm nguyên tắc đã có mặt trong lời mở đầu của hiệp định Trung - Ấn về việc thông thương giữa Tây Tạng và Ấn Độ, ký ngày 29/4/1954, khi hội nghị Genève mới họp được ba hôm. Các tuyên bố chung mà Chu ký với Ấn Độ và với Miến Điện trong tháng 6 đều ghi lại năm nguyên tắc đó.
+{: .text-justify}
+
 Cuộc gặp riêng thứ ba diễn ra ở Liễu Châu, Quảng Tây, và cả điện của đoàn Mỹ lẫn Sách trắng đều không nhắc tới. Theo báo Nhân Dân, từ 3 đến 5/7 Hồ Chí Minh hội kiến Chu ở Liễu Châu, bàn về *"vấn đề phân vùng giới tuyến, thời hạn tổng tuyển cử và tương lai chính trị của Lào và Campuchia"*. Bài *"Vì sao là vĩ tuyến 17?"* của báo này kể lập trường hai bên:
 {: .text-justify}
 
@@ -102,6 +111,9 @@ Wikipedia tiếng Anh, dẫn sử gia Logevall, kể rằng Hồ đòi riết l�
 {: .notice .text-justify}
 
 Wikipedia tiếng Trung viết rằng Chu khuyên Hồ nhận *"hai Việt Nam"*. Khi Chu vắng mặt, cũng theo trang này, Lý Khắc Nông lo việc của đoàn ở Genève.
+{: .text-justify}
+
+Trang này kể tiếp chặng đường của Chu sau Liễu Châu. Ông về Bắc Kinh ngày 6/7, và tối hôm đó Mao họp tại nơi ở của mình trong Trung Nam Hải để nghe Chu báo cáo. Ngày 9/7, Chu bay rời Bắc Kinh, mang theo phương châm do Mao và Trung ương đã định, và ba hôm sau thì về lại Genève, kịp lúc các trưởng đoàn họp trở lại.
 {: .text-justify}
 
 ## Vĩ tuyến 17
