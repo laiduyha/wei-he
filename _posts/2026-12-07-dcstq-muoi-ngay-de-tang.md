@@ -33,7 +33,10 @@ Sách của Sư Đông Binh tả lại buổi họp kỹ hơn: nhân viên văn 
 Cả nước biết tin gần mười sáu tiếng sau cái chết, vì Trung ương hoãn việc báo tin tới buổi chiều. Đúng 4 giờ chiều, bốn cơ quan cùng đứng tên phát *Thư gửi toàn Đảng…*: Trung ương Đảng, Ủy ban Thường vụ Nhân đại, Quốc vụ viện và Quân ủy Trung ương. Thư đi qua Đài Phát thanh Nhân dân Trung ương, Đài Phát thanh Quốc tế Trung Quốc và Tân Hoa xã. Lời thư vừa báo tin vừa kêu gọi toàn Đảng đoàn kết.
 {: .text-justify}
 
-Về nguyên nhân cái chết, thư chỉ nói Mao mất vì bệnh trở nặng, chữa không khỏi. Tới nay Trung ương chưa công bố gì thêm. Theo bản tin Tân Hoa xã ra hôm sau, lúc thư được đọc trên đài, ở khắp nơi, từ thành phố tới nông thôn, từ biên giới tới bờ biển, người đi đường dừng lại đứng lặng và xe cộ ngừng chạy. Tin đến ngay sau Tết Trung thu, và ở Hồng Kông, dịp lễ năm đó kém vui.
+Về nguyên nhân cái chết, thư chỉ nói Mao mất vì bệnh trở nặng, chữa không khỏi. Tới nay Trung ương chưa công bố gì thêm. Ngoài lời thư, có hai người kể lại. Lưu Tuyết Đồng, một người dự cuộc khám nghiệm, cho rằng cái chết có liên quan tới bệnh tim mạch. Lý Chí Tuy thì viết trong hồi ký rằng Mao mắc bệnh xơ cứng teo cơ một bên chứ không phải Parkinson, kèm theo bệnh tim mạch.
+{: .text-justify}
+
+Theo bản tin Tân Hoa xã ra hôm sau, lúc thư được đọc trên đài, ở khắp nơi, từ thành phố tới nông thôn, từ biên giới tới bờ biển, người đi đường dừng lại đứng lặng và xe cộ ngừng chạy. Tin đến ngay sau Tết Trung thu, và ở Hồng Kông, dịp lễ năm đó kém vui.
 {: .text-justify}
 
 Trong ngày, Trung ương công bố danh sách Ban lễ tang. Trong ban có Hoa Quốc Phong, Vương Hồng Văn, Diệp Kiếm Anh, Trương Xuân Kiều, Giang Thanh, Diêu Văn Nguyên, Tống Khánh Linh cùng nhiều người khác. Cả bốn người mà Kỳ 14 và Kỳ 23 gọi là "nhóm bốn người" đều có tên trong ban, bên cạnh Hoa và Diệp.
@@ -52,6 +55,9 @@ Tin cũng đi ra ngoài nước. Ngày 9/9, trụ sở Liên Hợp Quốc treo c
 {: .text-justify}
 
 Riêng điện của Liên Xô thì không được nhận. Đảng Cộng sản Liên Xô và đảng của bảy nước đồng minh gửi chung một bức điện chia buồn đứng tên đảng, và Bộ Ngoại giao Trung Quốc từ chối bức điện ấy. Phó Chủ tịch thứ nhất Hội đồng Bộ trưởng Kirill Mazurov và Bộ trưởng Ngoại giao Andrei Gromyko tới sứ quán Trung Quốc ở Moskva viếng, nhân danh chính phủ Liên Xô.
+{: .text-justify}
+
+Ở Đài Loan bên kia eo biển, tin đến từ những ngày đầu. Ngày 10/9, báo "Trung ương nhật báo" đưa tin Mao mất ở trang nhất, và Tổng thống Nghiêm Gia Cam lên tiếng khi đi thị sát căn cứ Tả Doanh. Hôm sau, Viện trưởng Hành chính viện Tưởng Kinh Quốc ra *"Thư gửi đồng bào đại lục"*. Người ta gửi thư sang bờ bên kia bằng bóng bay, thả thư trôi trên biển, và đọc thư trên các đài phát thanh ở tiền tuyến.
 {: .text-justify}
 
 ## Ba điều của Giang Thanh
@@ -132,7 +138,7 @@ Sau khi được ướp sơ bộ để khỏi phân hủy, rạng sáng 11/9 thi
 Bảy ngày viếng diễn ra trong Đại lễ đường. Người tới viếng là ủy viên Trung ương, người phụ trách các cơ quan và thành phố Bắc Kinh, cùng đại biểu công nhân, nông dân và binh lính. Họ cúi đầu trước thi hài, đứng mặc niệm rồi đặt vòng hoa. Hoa Quốc Phong, Vương Hồng Văn, Diệp Kiếm Anh và các lãnh đạo khác thay phiên nhau túc trực bên linh cữu.
 {: .text-justify}
 
-Có những người bị gạt ra ngoài. Theo một nguồn, Hồ Kiều Mộc, Trương Ái Bình, Vạn Lý, Hồ Diệu Bang, Đặng Lực Quần, Vu Quang Viễn và cháu gái Mao là Vương Hải Dung đều không có tên trong Ban lễ tang. Họ là những người chịu thiệt vì cuộc phê Đặng. Có người, như Đặng Lực Quần, Vu Quang Viễn và Hồ Kiều Mộc, không được vào viếng thi hài, phải đứng cùng đám đông ở Thiên An Môn để tưởng niệm.
+Có những người bị gạt ra ngoài. Theo một nguồn, Hồ Kiều Mộc, Trương Ái Bình, Vạn Lý, Hồ Diệu Bang, Đặng Lực Quần, Vu Quang Viễn và cháu gái Mao là Vương Hải Dung đều không có tên trong Ban lễ tang. Họ là những người chịu thiệt vì cuộc phê Đặng. Có người, như Đặng Lực Quần, Vu Quang Viễn và Hồ Kiều Mộc, không được vào viếng thi hài, phải đứng cùng đám đông ở Thiên An Môn để tưởng niệm. Theo sách của Sư Đông Binh, Đặng Tiểu Bình xin tới viếng thi hài Mao và dự lễ truy điệu, nhưng Uông Đông Hưng không cho.
 {: .text-justify}
 
 Số người tới viếng được ghi khác nhau. Theo báo chí, có hơn 30 vạn đại biểu các nơi; có tài liệu ghi khoảng một triệu người, trong đó có cả sứ thần và người nước ngoài.
