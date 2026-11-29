@@ -151,7 +151,7 @@ Vào ngục bữa đầu, tôi với Mai quân ở chung một xà lim. Đêm h�
 Còn tôi thì tự an ủi mình bằng một bài thơ Nôm như sau này:
 {: .text-justify}
 
-> **Cảm tác vào nhà ngục Quảng Đông**\
+> **Cảm tác vào nhà ngục Quảng Đông – Phan Bội Châu**\
 >  \
 > Vẫn là hào kiệt vẫn phong lưu,\
 > Chạy mỏi chân thì hãy ở tù.\

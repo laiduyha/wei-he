@@ -26,7 +26,7 @@ Uất Trì Cố Tử
 人世肯相逢\
 *Tương phùng khắp nhân thế*\
 知己幸有七八\
-*Tri kỉ may mắn được mấy người?*\
+*Tri kỷ may mắn được mấy người?*\
 邀我拍坛去, 醉眼万斗烟霞\
 *Cùng ta say chén rượu, ngồi ngắm sương khói lúc chiều buông.*\
  \
@@ -52,7 +52,7 @@ Uất Trì Cố Tử
 风流不曾老, 弹铗唱作年华\
 *Phong lưu cả đời, gảy đàn hát vang khúc niên hoa.*\
 凭我纵马去, 过剑底杯中觅生涯\
-*Nhấp cạn chén rượu, ngẫm chuyện đao kiếm thưở xưa.*\
+*Nhấp cạn chén rượu, ngẫm chuyện đao kiếm thuở xưa.*\
  \
 当此世生死也算闲话\
 *Sinh tử kiếp người đều là lẽ thường.*\

@@ -145,7 +145,7 @@ Tiên sinh nguyên con một vị Lục quân Đại tướng. Học y học, đ
 > Bọn nó đối với các ngài chỉ là ngón ngoại giao của bọn âm mưu, dã tâm mà thôi.
 {: .notice .text-justify}
 
-Tôi từ biệt tiên sinh trở về Trung Quốc, 10 năm sau tôi qua lại Nhật Bản thì tiên sinh đã tạ thế. Ôi ân nhân giúp mình lúc hoạn nạn, lại là người tri kỉ hiếm gặp nay đã không còn, mà mình chưa kịp đền giả được gì. Thật lấy làm cảm thương! Bèn lập một tấm bia ở trước mộ của tiên sinh, trên có khắc bài văn:
+Tôi từ biệt tiên sinh trở về Trung Quốc, 10 năm sau tôi qua lại Nhật Bản thì tiên sinh đã tạ thế. Ôi ân nhân giúp mình lúc hoạn nạn, lại là người tri kỷ hiếm gặp nay đã không còn, mà mình chưa kịp đền giả được gì. Thật lấy làm cảm thương! Bèn lập một tấm bia ở trước mộ của tiên sinh, trên có khắc bài văn:
 {: .text-justify}
 
 > Chúng tôi vì nạn nước, chạy sang Nhật Bản. Tiên sinh thương đến khổ tâm, giúp chúng tôi trong lúc cùng khốn, rõ là một người nghĩa hiệp. Nay chúng tôi sang thì tiên sinh đã tạ thế, tứ bề hiu quạnh trông không thấy ai, trời biển mênh mông, lòng này ai tỏ!\

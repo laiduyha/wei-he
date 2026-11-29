@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
 </a>
+</cite>
 
 ## Số phận đồng Euro
 Vấn đề cơ bản của đồng Euro đó là không thể có được sự hội nhập tiền tệ khi không có hội nhập về tài khóa – đặc biệt trong một khu vực mà thói quen chi tiêu và tiết kiệm hết sức đa dạng như tại Đức và Hy Lạp. Sự không hòa hợp này rồi cũng sẽ phá vỡ hệ thống. Vì lý do này, đồng Euro chắc chắn sẽ gặp khó khăn nghiêm trọng, với cái chết đã được báo trước ngay từ trong trứng nước. Chúng ta không nên xem những khó khăn trong những năm vừa qua của đồng tiền này bắt nguồn từ việc một hay hai chính phủ chi tiêu vượt giới hạn cho phép hay việc những quốc gia khác không cảnh báo họ về những mối nguy hiểm của việc này.

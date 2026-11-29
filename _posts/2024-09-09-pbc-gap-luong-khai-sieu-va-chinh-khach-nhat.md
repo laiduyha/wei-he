@@ -33,6 +33,7 @@ Lúc đó nhà văn học Trung Hoa là Lương công Khải Siêu đang ở Yok
 {: .text-justify}
 
 Tuy là tôi với Lương công chưa hề gặp mặt quen nhau lần nào, nhưng tôi nghĩ ông là người cấp tiến, chắc có con mắt và tư tưởng không như bọn tầm thường. Tôi liền viết một bức thư xin ra mắt. Trong thư có câu như vầy: 
+{: .text-justify}
 
 > Lạc địa nhất thinh khóc, tức dĩ tương tri, đọc thơ thập niên nhởn, toại thành thông gia.\
 >  \
@@ -115,11 +116,13 @@ Tôi liền đồng ý. Lúc bấy giờ ba người: Bá tước Okuma, Inukai,
 {: .notice .text-justify}
 
 Tôi đáp ngay:
+{: .text-justify}
 
 > Nếu chúng tôi ẩn nhẫn được, cũng chẳng khổ gì đi sang khóc ở sân quý quốc!
 {: .notice .text-justify}
 
 Bá tước Okuma Shigenobu nói:
+{: .text-justify}
 
 > Các ngài tới đây, chúng tôi mới lần đầu biết người Việt Nam. Ấn Độ, Ba Lan, Ai Cập, Philippines cũng đều là mất nước, nhưng không có ai che bịt đến như thế.\
 >  \
@@ -127,6 +130,7 @@ Bá tước Okuma Shigenobu nói:
 {: .notice .text-justify}
 
 Inukai lại hỏi tôi:
+{: .text-justify}
 
 > Các ngài đã từng tổ chức một đảng cách mạng chưa?
 {: .notice .text-justify}
@@ -138,11 +142,13 @@ Nghe câu ấy, tôi nghĩ bụng thẹn muốn chết. Tự nghĩ trong nước
 {: .notice .text-justify}
 
 Bá tước Okuma Shigenobu lại nói:
+{: .text-justify}
 
 > Nếu các ông đem được đảng nhân sang đây, nước Nhật Bản thu dụng được hết. Hay là các ông bây giờ ưng ở Nhật Bản đi? Chúng tôi sẽ vì các ông sắp đặt chỗ ở, ưu đãi theo cách ngoại giao. Sinh kế cũng không phải lo gì. Vì chuộng nghĩa hiệp, trọng ái quốc là tính đặc biệt của người Nhật Bản.
 {: .notice .text-justify}
 
 Tôi trả lời:
+{: .text-justify}
 
 > Chúng tôi lặn lội sóng gió muôn dặm để lại đây. Gốc muốn được một kế hoạch thoát chết cầu sống cho dân tộc tôi và nước tôi. Nếu chỉ thân chúng tôi được khoái hoạt mà nước tôi vẫn còn ở trong tay thù giặc. Thì các ông còn kính trọng loại người ấy làm gì?
 {: .notice .text-justify}

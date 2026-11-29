@@ -9,7 +9,7 @@ toc_icon: map
 toc_sticky: true
 ---
 
-> Đây là nhận định của Dương Danh Hy vào những năm đầu thế kỷ 20 (2000-2020) khi Trung Quốc bắt đầu mở cửa và phát triển vượt bậc .\
+> Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 20 (2000-2020) khi Trung Quốc bắt đầu mở cửa và phát triển vượt bậc .\
 >  \
 > Lưu ý là câu chữ sẽ có đôi chỗ phân biệt vùng miền giới tính, nhưng là người cầu học thì cậu hãy cứ coi đây là nhận định chung, bỏ qua cái tiểu tiết để có cái nhìn tổng quát vậy.
 {: .notice--warning .text-justify}
@@ -32,16 +32,16 @@ Khí hậu rét mướt, đất đai rộng lớn đã hình thành nên nền v
 Chiến dịch Bình, Tân và Liêu, Thẩm chủ yếu là nhờ người Đông Bắc đánh. Sau chiến dịch vượt sông, dã chiến quân số 4 do Lâm Bưu lãnh đạo đã đánh một mạch đến đảo Hải Nam. Người Đông Bắc có tâm trạng lập công, lập nghiệp, nổi tiếng rất mạnh.
 {: .text-justify}
 
-Đông Bắc đã từng là vùng công nghiệp phát triển nhất Trung Quốc, được gọi là *“con trai cả cửa nước Cộng Hoà”*. Cho đến bây giờ vẫn là vùng có trình độ giáo dục cao nhất và giao thông phát triển nhất Trung Quốc. Hiện nay Đông Bắc là nơi có nhiều cán bộ công nhân viên phải rời bỏ công việc nhiều nhất.
+Đông Bắc đã từng là vùng công nghiệp phát triển nhất Trung Quốc, được gọi là *"con trai cả cửa nước Cộng Hoà"*. Cho đến bây giờ vẫn là vùng có trình độ giáo dục cao nhất và giao thông phát triển nhất Trung Quốc. Hiện nay Đông Bắc là nơi có nhiều cán bộ công nhân viên phải rời bỏ công việc nhiều nhất.
 {: .text-justify}
 
-Thương nhân phần lớn là buôn bán nhỏ, không có lý tưởng cũng như gánh nặng cao xa, có thể nói là *“to gan khi đánh trận, bé gan khi kinh doanh”*.
+Thương nhân phần lớn là buôn bán nhỏ, không có lý tưởng cũng như gánh nặng cao xa, có thể nói là *"to gan khi đánh trận, bé gan khi kinh doanh"*.
 {: .text-justify}
 
 Mấy năm gần đây đã xuất hiện một loạt nhân tài, số người giàu nổi tiếng không ít, và có nhiều người làm quan trong chính quyền.
 {: .text-justify}
 
-Người Đông Bắc là người có ưu khuyết điểm về tính cách rõ ràng nhất trong các người Trung Quốc (nam, nữ khác biệt không lớn). Nội tâm cương nghị, bề ngoài mạnh mẽ, tính cách hào sảng, to gan, trọng nghĩa khí, coi thường luật pháp, dễ kết bạn, thường nói: *“đừng nói đến tiền, nói đến tiền là tình cảm xa rời mất”*.
+Người Đông Bắc là người có ưu khuyết điểm về tính cách rõ ràng nhất trong các người Trung Quốc (nam, nữ khác biệt không lớn). Nội tâm cương nghị, bề ngoài mạnh mẽ, tính cách hào sảng, to gan, trọng nghĩa khí, coi thường luật pháp, dễ kết bạn, thường nói: *"đừng nói đến tiền, nói đến tiền là tình cảm xa rời mất"*.
 {: .text-justify}
 
 Rất dũng cảm, đấu tranh mạnh (kẻ trộm cắp Tân Cương tinh ác nổi tiếng cả nước nhưng không dám tới Đông Bắc làm ăn). Người Đông Bắc thấy việc nghĩa là làm, thích can dự vào những việc không đâu.
@@ -65,7 +65,7 @@ Xã hội đen tại Quảng Châu, Thâm Quyến, Hải Nam phần đông là n
 Có nhiều mỹ nữ, thân cao, chân dài, nhưng da không mịn lắm, tính cách quá bộc trực, thậm chí ngay trên xe công cộng cũng ăn to nói lớn. Gốc nền văn hoá quá mờ nhạt, thích trang điểm nhưng lại không biết trang điểm.
 {: .text-justify}
 
-Thế nhưng con gái Đông Bắc lại ngu dại đến đáng yêu, thích ai dù chết cũng không rời, hận ai có thể giết người không run tay, muốn lấy con gái Đông Bắc phải có sự chuẩn bị về tư tưởng. Tuy vậy có số ít gái Đông Bắc không thua kém *“em gái Xuyên”*, *“em gái Tương”* trong nghề.
+Thế nhưng con gái Đông Bắc lại ngu dại đến đáng yêu, thích ai dù chết cũng không rời, hận ai có thể giết người không run tay, muốn lấy con gái Đông Bắc phải có sự chuẩn bị về tư tưởng. Tuy vậy có số ít gái Đông Bắc không thua kém *"em gái Xuyên"*, *"em gái Tương"* trong nghề.
 {: .text-justify}
 
 Người Đông Bắc tương đối thông minh nhưng chịu khổ kém nên số nông dân vào thành phố làm thuê rất ít, và cũng ít người chuyên tâm làm kỹ thuật. Tuy vậy có khả năng mở quán ăn, công ty.
@@ -78,10 +78,11 @@ Tỷ lệ người Đông Bắc phạm tội tại Bắc Kinh, khẳng định c
 {: .text-justify}
 
 So sánh thêm thì thấy:
+{: .text-justify}
 
 - Người Liêu Ninh tròn trịa, kinh tế cũng phát triển nhất. Cơ sở thể dục thể thao như điền kinh, các loại bóng lớn là tỉnh tốt nhất trong các tỉnh.
 - Người Hắc Long Giang tương đối thô lỗ, giỏi hạ thủ. Mang danh Bắc Đại Hoang (xã hội đen bức xạ cả nước).
-- Người Cát Lâm tương đối quê có chút rụt rè *“trước có sói, sau có hổ”*. Sói là Liêu Ninh, hổ là Hắc Long Giang.
+- Người Cát Lâm tương đối quê có chút rụt rè *"trước có sói, sau có hổ"*. Sói là Liêu Ninh, hổ là Hắc Long Giang.
 -  Người Đại Liên có cảm giác ưu việt, nhưng tương đối hư vinh, cho là Đông Bắc chỉ có Đại Liên là được, các thành phố khác đều chẳng ra sao.
 {: .text-justify}
 
@@ -121,10 +122,10 @@ Có người là quan thường dựa vào chính sách mà sống cuộc sống
 Phụ nữ rất cởi mở và rất có cá tính. Người Bắc Kinh muốn học đại học là học được, ngay cả với những truờng nổi tiếng như Thanh Hoa, Bắc Đại. Sau khi tốt nghiệp nói chung được các cơ quan nhà nước và doanh nghiệp ưu tiên tuyển dụng.
 {: .text-justify}
 
-Chỗ nào ở Bắc Kinh cũng có quan, ngay ông lão đạp xe ba gác cũng ra vẻ ta đây vì nhà nào chả có dây mơ rễ má với mấy vị quan. Chính vì thế mới có câu nói *“không đến Bắc Kinh không biết mình chỉ là quan nhỏ”*.
+Chỗ nào ở Bắc Kinh cũng có quan, ngay ông lão đạp xe ba gác cũng ra vẻ ta đây vì nhà nào chả có dây mơ rễ má với mấy vị quan. Chính vì thế mới có câu nói *"không đến Bắc Kinh không biết mình chỉ là quan nhỏ"*.
 {: .text-justify}
 
-Hộ khẩu ở Bắc Kinh quí báu lắm, người Bắc Kinh cũng bài ngoại, nói chung cảm thấy mình là *“ngưòi của Trung Ương”*. Rất nhiều người ngoại tỉnh ở Bắc Kinh sau khi trở thành người Bắc Kinh thì thế hệ sau của họ cũng bài ngoại. Cảnh sát nói chung đặc biệt *“chiếu cố”* mấy người ngoại tỉnh. Tuy vậy tính bao dung rất khá (tất nhiên không thể so sánh với Thâm Quyến).
+Hộ khẩu ở Bắc Kinh quí báu lắm, người Bắc Kinh cũng bài ngoại, nói chung cảm thấy mình là *"ngưòi của Trung Ương"*. Rất nhiều người ngoại tỉnh ở Bắc Kinh sau khi trở thành người Bắc Kinh thì thế hệ sau của họ cũng bài ngoại. Cảnh sát nói chung đặc biệt *"chiếu cố"* mấy người ngoại tỉnh. Tuy vậy tính bao dung rất khá (tất nhiên không thể so sánh với Thâm Quyến).
 {: .text-justify}
 
 Mở công ty nên hết sức tránh nhận người Bắc Kinh. Người Bắc Kinh cái gì cũng minh bạch, nhưng chỉ biết nói mà không thể làm, nghiệp vụ còn giỏi hơn ông chủ (người Bắc Kinh thích hợp làm nhân viên tài vụ, nhân phẩm đáng tin, lại trốn không nổi). Người Bắc Kinh mồm lưỡi dẻo quẹo.
@@ -184,7 +185,7 @@ Quan niệm của người Giao Đông tương đối mạnh, nhiều người T
 ## Người Sơn Tây（山西省）
 ![alt]({{ 'assets/images/tq-sontay-sondong.png' | absolute_url }})
 
-Nền tảng văn hoá sâu dày, nhưng cặn bã chiếm đa số. *“Mặt vuông, đường nét rõ ràng, mũi ngắn mà to”* là hình tượng điển hình của người Sơn Tây.
+Nền tảng văn hoá sâu dày, nhưng cặn bã chiếm đa số. *"Mặt vuông, đường nét rõ ràng, mũi ngắn mà to"* là hình tượng điển hình của người Sơn Tây.
 {: .text-justify}
 
 Người Sơn Tây thực thà, yên phận, trung thành đáng tin, thích đi bộ tới nơi làm việc. Nhưng đầu óc chưa đủ linh hoạt, đần độn cố chấp, cẩn thận nhưng sợ việc, không có phong cách kinh doanh.
@@ -202,10 +203,10 @@ Lâm Phần được gọi là thành phố than, năm nay được xếp vào l
 Những kẻ làm quan ở Sơn Tây vô cùng ngu muội, thích ra vẻ ta đây, lên thêm một chức là đã có người chết, chính quyền mà như nha môn. Đàn ông tuy đáng tin nhưng bủn xỉn.
 {: .text-justify}
 
-Người Sơn Tây nổi tiếng vì hà tiện. Người Sơn Tây dù ăn vận *“nhà quan”* vẫn không hợp thời, ăn uống giản dị, ăn gì cũng phái có dấm. Phụ nữ mặc dù coi trọng đạo lý nhưng khi làm vợ cũng có chút sĩ diện.
+Người Sơn Tây nổi tiếng vì hà tiện. Người Sơn Tây dù ăn vận *"nhà quan"* vẫn không hợp thời, ăn uống giản dị, ăn gì cũng phái có dấm. Phụ nữ mặc dù coi trọng đạo lý nhưng khi làm vợ cũng có chút sĩ diện.
 {: .text-justify}
 
-Thương nhân Sơn Tây đi khắp thiên hạ, nhưng vẫn *“lá rụng về cội”*, thường đặt tổng bộ của mình tại mấy nơi nho nhỏ thuộc tỉnh quê hương cho nên không phát triển được.
+Thương nhân Sơn Tây đi khắp thiên hạ, nhưng vẫn *"lá rụng về cội"*, thường đặt tổng bộ của mình tại mấy nơi nho nhỏ thuộc tỉnh quê hương cho nên không phát triển được.
 {: .text-justify}
 
 ## Người Hà Nam（河南省）
@@ -214,7 +215,7 @@ Thương nhân Sơn Tây đi khắp thiên hạ, nhưng vẫn *“lá rụng v�
 Tỉnh Hà Nam là cái nôi của dân tộc Trung Hoa, trong sáu cố đô của Trung Quốc có ba cái ở Hà Nam. Thế nhưng thanh danh hiện nay rất xấu, các công ty lớn tại Bắc Kinh, Thượng Hải, Quảng Châu, Thâm Quyến đều không muốn thuê dùng người Hà Nam.
 {: .text-justify}
 
-Đã có câu nói: *“phòng lửa, phòng trộm, (đề) phòng người Hà Nam”*, thậm chí tại Thâm Quyến đã từng có biểu ngữ *“nghiêm khắc đả kích bọn tội phạm Hà Nam”*.
+Đã có câu nói: *"phòng lửa, phòng trộm, (đề) phòng người Hà Nam"*, thậm chí tại Thâm Quyến đã từng có biểu ngữ *"nghiêm khắc đả kích bọn tội phạm Hà Nam"*.
 {: .text-justify}
 
 Có thể là do đất hẹp người đông (sắp đạt 100 triệu dân), nên cạnh tranh dữ dội, rất nhiều người dường như xảo quyệt là thiên tính. Độ tín nhiệm của các công ty Hà Nam rất xấu, hễ lừa được là lừa, hễ hãm hại được là hãm hại, buôn bán làm ăn với họ là rất mạo hiểm.
@@ -247,7 +248,7 @@ Người Hồ Bắc rất thông minh, số người đạt kết quả cao tron
 Thiên Môn nổi tiếng là quê hương của Hoa Kiều trong nội địa. Hồ Bắc có những nơi rất giàu, có thể so sánh với vùng ven biển. Tuy vậy ở mấy nơi tiếp giáp với Đại Biệt Sơn tỉnh An Huy, Hà Nam lại là vùng nghèo nhất nước.
 {: .text-justify}
 
-Huyện Hồng An của Hồ Bắc được gọi là *“huyện của các vị tướng”* (có tới 223 vị tướng) đó là vì thời thế tạo anh hùng. Những năm tháng đó, nơi nào càng nghèo, tinh thần tham gia cách mạng càng cao.
+Huyện Hồng An của Hồ Bắc được gọi là *"huyện của các vị tướng"* (có tới 223 vị tướng) đó là vì thời thế tạo anh hùng. Những năm tháng đó, nơi nào càng nghèo, tinh thần tham gia cách mạng càng cao.
 {: .text-justify}
 
 Người Hồ Bắc hướng nội, biết giấu mình chờ thời, nhưng dũng khí (trong khi tìm hiểu đối tượng) không bằng người Hồ Nam.
@@ -277,7 +278,7 @@ Người Nam Giang Tô rất tôn trọng pháp luật, trị an ở Nam Kinh, T
 Từ Châu là trung tâm của vùng Bắc Giang Tô, người ở đây cao lớn. Trước đây động một chút là khởi nghĩa, sau này lại nhiều ăn mày (trong lịch sử Bắc Giang Tô, Bắc An Huy nổi tiếng vì có nhiều ăn mày). Có tiền cũng đi ăn xin. Tiếng Từ Châu giống mà lại không giống tiếng Sơn Đông, tiếng Hà Nam, tự thành một giọng riêng.
 {: .text-justify}
 
-Bắc Giang Tô kinh tế tương đối lạc hậu, hình tượng với bên ngoài không hay lắm, nhất là tính thích chiếm lợi nhỏ nổi tiếng số một. Trong bản tìm bạn trai của một cô gái Thượng Hải đã ghi *“nhân sĩ Bắc Giang Tô xin miễn bàn”*.
+Bắc Giang Tô kinh tế tương đối lạc hậu, hình tượng với bên ngoài không hay lắm, nhất là tính thích chiếm lợi nhỏ nổi tiếng số một. Trong bản tìm bạn trai của một cô gái Thượng Hải đã ghi *"nhân sĩ Bắc Giang Tô xin miễn bàn"*.
 {: .text-justify}
 
 ## Người Thượng Hải（上海市）
@@ -286,13 +287,13 @@ Bắc Giang Tô kinh tế tương đối lạc hậu, hình tượng với bên 
 Thượng Hải là thành phố phát triển nhất của Trung Quốc, tính bao dung kém, thịnh hành tiếng địa phương, người ngoại tỉnh khó hoà nhập.
 {: .text-justify}
 
-May mà không phải là thủ đô, nếu không ngay người Bắc Kinh cũng không coi ra gì. Với người Thượng Hải người ngoại tỉnh nhất loạt đều là *“dân nhà quê”*. Thế nhưng Thượng Hải mới có hơn một trăm năm lịch sử, có tới 1/3 dân Thượng Hải là di dân Ninh Ba.
+May mà không phải là thủ đô, nếu không ngay người Bắc Kinh cũng không coi ra gì. Với người Thượng Hải người ngoại tỉnh nhất loạt đều là *"dân nhà quê"*. Thế nhưng Thượng Hải mới có hơn một trăm năm lịch sử, có tới 1/3 dân Thượng Hải là di dân Ninh Ba.
 {: .text-justify}
 
 Phụ nữ Thượng Hải cử chỉ dễ nhìn, ăn nói hoà nhã rất có phong cách nữ giới. Nhưng con gái Thượng Hải không thích lấy chồng trong nước. Phần lớn chỉ thích lấy chồng Nhật, chồng Hàn quốc, trong đó lấy chồng Nhật là lý tưởng của không ít cô...
 {: .text-justify}
 
-Đàn ông Thượng Hải tiểu khí, tự tư, tính toán chi li, thường cãi vã hồi lâu trên đường phố, nhát gan, sợ vợ, thậm chí giặt cả đồ lót cho vợ, thường bị gọi là *“thằng nhỏ”*.
+Đàn ông Thượng Hải tiểu khí, tự tư, tính toán chi li, thường cãi vã hồi lâu trên đường phố, nhát gan, sợ vợ, thậm chí giặt cả đồ lót cho vợ, thường bị gọi là *"thằng nhỏ"*.
 {: .text-justify}
 
 Thực ra nếu nhìn từ góc độ khác sẽ thấy nam giới Thượng Hải rất tôn trọng nữ giới, chăm sóc vợ chu đáo. Trong tư giao người Thượng Hải tương đối có lý trí, có thể là bạn tri âm về tinh thần.
@@ -340,7 +341,7 @@ Từ xưa là vùng đất hoang dại. Từ sau đời Đông Tấn khi mở ma
 Chiết Giang nhiều sông nhiều núi. Tiếng địa phương phức tạp như Phúc Kiến, tiếng Hàng Châu, tiếng Thiệu Hưng, tiếng Ninh Ba, tiếng Đài Châu, tiếng Ô Châu chẳng ai nghe hiểu ai.
 {: .text-justify}
 
-Chiết Giang là tỉnh văn hoá lớn của Trung Quốc, có nhiều nhân tài *”Giang nam nhiều sông, nhiều núi, nhiều tài tử”*, nhưng hiện nay về giáo dục, khoa học, y tế, thể dục thể thao đều kém Giang Tô nhiều.
+Chiết Giang là tỉnh văn hoá lớn của Trung Quốc, có nhiều nhân tài *"Giang nam nhiều sông, nhiều núi, nhiều tài tử"*, nhưng hiện nay về giáo dục, khoa học, y tế, thể dục thể thao đều kém Giang Tô nhiều.
 {: .text-justify}
 
 Trong lịch sử Chiết Giang đã từng có nhiều đại thương nhân giàu có nhất thiên hạ, tài phiệt. Chiết Giang là cơ sở của chính quyền Tưởng Giới Thạch. Thương nhân Chiết Giang là nhóm người biết kiếm tiền nhất nước. Đầu óc người Chiết Giang linh hoạt, giỏi suy tính, biết cách thay đổi, đoàn kết, thực tiễn. Phụ nữ dịu dàng như nước, chịu được khổ, buôn bán không thua nam giới.
@@ -349,7 +350,7 @@ Trong lịch sử Chiết Giang đã từng có nhiều đại thương nhân gi
 Giày da và quần áo của người Ôn Châu bán khắp thế giới. Người Chiết Giang đặt chân hầu như trên mọi ngành nghề của Trung Quốc như nhà đất, điện, khai thác mỏ, xây dựng, internet, kỹ thuật cao... Trước đây Chiết Giang là tỉnh xuất khẩu lao động lớn nhưng hiện nay ít thấy nông dân Chiết Giang vào thành phố làm thuê vì họ đã hoàn thành tích luỹ tư bản.
 {: .text-justify}
 
-Người Chiết Giang lấy bốn biển làm nhà, như kiến chạy khắp thiên hạ, hầu như xó xỉnh nào cũng có người Chiết Giang. Thương nhân Chiết Giang, mà Ôn Châu là đại biểu, được gọi là *“người Do Thái Trung Quốc”*.
+Người Chiết Giang lấy bốn biển làm nhà, như kiến chạy khắp thiên hạ, hầu như xó xỉnh nào cũng có người Chiết Giang. Thương nhân Chiết Giang, mà Ôn Châu là đại biểu, được gọi là *"người Do Thái Trung Quốc"*.
 {: .text-justify}
 
 Năng lực sinh tồn của người Chiết Giang khiến người phương Tây khiếp sợ. Trong đầu óc người Chiết Giang, buôn bán không có vùng miền, thị trưòng không có giới hạn. Chỉ cần kiếm được tiền thì dù là khuy áo, bật lửa, kính bút, giày dép họ đều làm tất.
@@ -370,7 +371,7 @@ Chiết Giang cũng phân hoá hai cực, miền tây và một số nơi trong 
 ## Người Giang Tây（江西省）
 ![alt]({{ 'assets/images/tq-giangtay.png' | absolute_url }})
 
-Trong ngòi bút của Vưong Bột (nhà thơ Đường nổi tiếng), đây là *“quê hương của cá và gạo”*.
+Trong ngòi bút của Vưong Bột (nhà thơ Đường nổi tiếng), đây là *"quê hương của cá và gạo"*.
 {: .text-justify}
 
 Các danh nhân văn hoá các đời nối nhau xuất hiện, Đào Uyên Minh, Vương An Thạch, Âu Dương Tu, Văn Thiên Tưòng, Thang Hiển Tổ... Lý học Trình Chu, Phật học Thiền Tông, Đạo học Lão Trang đều bắt nguồn ở Giang Tây, hoặc hình thành tại Giang Tây.
@@ -382,13 +383,13 @@ Có thể nói Giang Tây chiếm một nửa văn hoá truyền thống ưu tú
 Phần lớn người Giang Tây là người Khách Gia, cũng phần lớn là những dòng họ ở Trung Nguyên phương Bắc thời Tấn. Đường di dân đến, là những người thừa kế văn hoá chính thống, được tôi rèn lâu dài tư tưởng trung thành của nhà Nho và quan niệm vô vi của Đạo giáo, nên bằng lòng với hiện trạng, tư tưởng trung dung, trung thành, giữ chữ tín, ý thức mạo hiểm không sâu, quan niệm gia tộc rất mạnh. 
 {: .text-justify}
 
-Có tới 8994 nhà thờ họ tại Giang Tây, nhiều nhất nước, do vậy tiếp nhận tư duy mới, sự vật mới rất khó. Giang Tây thuộc vùng *“đầu Ngô đuôi Sở”*, cộng thêm là thành phố trong nội địa, nên người Giang Tây có ý thức kinh tế tiểu nông như đóng của, bảo thủ, tự mãn tự rúc ở trình độ nhất định.
+Có tới 8994 nhà thờ họ tại Giang Tây, nhiều nhất nước, do vậy tiếp nhận tư duy mới, sự vật mới rất khó. Giang Tây thuộc vùng *"đầu Ngô đuôi Sở"*, cộng thêm là thành phố trong nội địa, nên người Giang Tây có ý thức kinh tế tiểu nông như đóng của, bảo thủ, tự mãn tự rúc ở trình độ nhất định.
 {: .text-justify}
 
 Những tổ tiên của người Giang Tây phần lớn là chạy trốn chiến tranh mà đến nên tâm thái mong muốn hoà bình, an cư lạc nghiệp ảnh hưởng đến hậu duệ. Người Giang Tây thật thà, hàm súc, không khoe khoang và cũng không giỏi thể hiện.
 {: .text-justify}
 
-Người Giang Tây khá giống câu nói *“ngưòi sợ nổi tiếng, lợn sợ béo”*. Đạo xử thế này có cái hay là quan hệ giao tiếp tương đối hài hoà. Nhưng quan niệm này đồng thời cũng có khuyết điểm là không để cho người ta biết mình.
+Người Giang Tây khá giống câu nói *"ngưòi sợ nổi tiếng, lợn sợ béo"*. Đạo xử thế này có cái hay là quan hệ giao tiếp tương đối hài hoà. Nhưng quan niệm này đồng thời cũng có khuyết điểm là không để cho người ta biết mình.
 {: .text-justify}
 
 Người Giang Tây nổi tiếng vì phong cách thận trọng. Con gái Giang Tây tuy không nổi tiếng phong tình như gái Hồ Nam sát ngay cạnh, nhưng tính nết hiền thục, nấu ăn rất giỏi.
@@ -413,6 +414,7 @@ Người Phúc Kiến đặc biệt giỏi buôn bán, chăm chỉ chịu đư�
 {: .text-justify}
 
 Quần áo, giày mũ Tuyền Châu, Tân Giang, Thạch Sư nổi tiếng thiên hạ. Người huyện Sa mở quán ăn nhỏ khắp nước. Người Phu Điền ngoài việc bán quần áo còn có phương thuốc gia truyền chữa bệnh liên quan đến tính biệt, có tới 80% hiệu thuốc chữa các bệnh thuộc loại đó có ông chủ là người vùng này.
+{: .text-justify}
 
 Là tỉnh có nhiều tiếng địa phương như tiếng Phúc Châu, tiếng Ninh Đức, tiếng Tuyền Châu, tiếng Long Nhâm... chẳng ai nghe hiểu ai. Nghe nói có nơi người bên này núi nghe không hiểu người bên kia núi nói, không khuyếch đại chút nào... Dùng gái để lừa tiền tại Phúc Châu một dạo nổi tiếng.
 {: .text-justify}
@@ -429,7 +431,7 @@ Người Nhật thống trị Đài Loan 50 năm, người Đài Loan bị coi l
 Nghe nói người Đài Loan hiện nay ít có cảm giác đồng thuận với người Trung Quốc đại lục. Phần lớn chỉ cho mình là người Đài Loan, đồng thời đã bị Tây hoá nặng nề. Thế nhưng người Đài Loan đến đại lục kinh doanh không thích bàn chuyện chính trị.
 {: .text-justify}
 
-Người Đài Loan vô cùng mê tín, rất thích bao “nàng hai”. Tuy vậy họ sống có qui củ, có thứ tự trên dưới già trẻ, trọng nam khinh nữ.
+Người Đài Loan vô cùng mê tín, rất thích bao "nàng hai". Tuy vậy họ sống có qui củ, có thứ tự trên dưới già trẻ, trọng nam khinh nữ.
 {: .text-justify}
 
 Người Đài Loan trên đảo có cảm giác quần thể rất mạnh, nhưng các phe phái đấu tranh rất dữ. Tuy vậy tính cách nhu nhược. Mafia Đài Loan thích dùng vũ khí tất nhiên là vũ sĩ đao. Tuy vậy mafia không được coi là chính đạo ở đây.
@@ -438,7 +440,7 @@ Người Đài Loan trên đảo có cảm giác quần thể rất mạnh, như
 ## Người Hồ Nam（湖南省）
 ![alt]({{ 'assets/images/tq-honam.png' | absolute_url }})
 
-Người Hồ Nam được gọi là *“người phương Bắc của phương Nam”* tính cách bộc trực, khí khái dữ dội như ớt cay, cổ họng cũng tương đối lớn. Sử sách cổ có nhiều từ ca ngợi người Hồ Nam nhất. Ví dụ:
+Người Hồ Nam được gọi là *"người phương Bắc của phương Nam"* tính cách bộc trực, khí khái dữ dội như ớt cay, cổ họng cũng tương đối lớn. Sử sách cổ có nhiều từ ca ngợi người Hồ Nam nhất. Ví dụ:
 {: .text-justify}
 
 - Sở chỉ còn 3 hộ vẫn có thể diệt Tần.
@@ -448,19 +450,19 @@ Người Hồ Nam được gọi là *“người phương Bắc của phương 
 Quân Hồ Nam của Tăng Quốc Phiên, Tả Tông Đường đã kéo dài thêm hương hoả nhà Thanh gần nửa thế kỷ, nhiều nguyên lão khai quốc của đảng cộng sản là người Hồ Nam. Có thể nói bộ cận đại sử Trung Quốc và nửa bộ hiện đại sử Trung Quốc là do người Hồ Nam dùng máu tươi và sinh mệnh của mình viết nên.
 {: .text-justify}
 
-Người Hồ Nam thông minh, dũng cảm, mạnh mẽ quả quyết, dám đảm nhiệm việc lớn coi thiên hạ hưng vong là trách nhiệm của mình, *“nước Trung Hoa chỉ diệt vong khi người Hồ Nam chết hết”*. Người Hồ Nam tập trung được mỹ đức ưu tú của dân tộc Trung Hoa. Học tập, đi lính đánh nhau, lao động đều tốt.
+Người Hồ Nam thông minh, dũng cảm, mạnh mẽ quả quyết, dám đảm nhiệm việc lớn coi thiên hạ hưng vong là trách nhiệm của mình, *"nước Trung Hoa chỉ diệt vong khi người Hồ Nam chết hết"*. Người Hồ Nam tập trung được mỹ đức ưu tú của dân tộc Trung Hoa. Học tập, đi lính đánh nhau, lao động đều tốt.
 {: .text-justify}
 
 Thế nhưng gần đây phong khí xã hội đã có xu thế giảm sút. Trường Sa là thành phố tiêu dùng điển hình, các nhà tắm đầy thành phố (đều kèm theo gái) nhưng giá rất đắt, dân địa phương không có tiền vào tắm và thường do người Quảng Đông tới làm mưa làm gió.
 {: .text-justify}
 
-Song Phong là *”quê hương làm các loại giấy chứng nhận giả”* của Trung Quốc. Huyện Sâm Châu toàn là tham quan. Người Hồ Nam có 3 loại khí: linh khí, phỉ khí và bá khí, một khi trở thành nhóm bạo lực thì nguy hại cực lớn.
+Song Phong là *"quê hương làm các loại giấy chứng nhận giả"* của Trung Quốc. Huyện Sâm Châu toàn là tham quan. Người Hồ Nam có 3 loại khí: linh khí, phỉ khí và bá khí, một khi trở thành nhóm bạo lực thì nguy hại cực lớn.
 {: .text-justify}
 
-*“Đảng ô tô”* mà Quảng Đông đang đả kích mạnh chủ yếu là người Hồ Nam, “Nhóm Hồ Nam” vượt trội hơn “Nhóm Đông Bắc” và “Nhóm Quảng Tây”.
+*"Đảng ô tô"* mà Quảng Đông đang đả kích mạnh chủ yếu là người Hồ Nam, "Nhóm Hồ Nam" vượt trội hơn "Nhóm Đông Bắc" và "Nhóm Quảng Tây".
 {: .text-justify}
 
-Hồ Nam có nhiều gái đẹp, đảm đang thông tuệ, làm việc tháo vát, nhưng làm vợ thì không đáng tin lắm, đã có câu nói *”Tương nữ đa tình”* (gái Hồ Nam thường đa tình), số người làm việc trong ngành dịch vụ bằng vai phải lứa với các chị em Tứ Xuyên, Đông Bắc. Ở đây có câu *“chỉ cười nghèo chứ không cười xướng ca”*. Là tỉnh lớn xuất khẩu *“các vợ hai”*.
+Hồ Nam có nhiều gái đẹp, đảm đang thông tuệ, làm việc tháo vát, nhưng làm vợ thì không đáng tin lắm, đã có câu nói *"Tương nữ đa tình"* (gái Hồ Nam thường đa tình), số người làm việc trong ngành dịch vụ bằng vai phải lứa với các chị em Tứ Xuyên, Đông Bắc. Ở đây có câu *"chỉ cười nghèo chứ không cười xướng ca"*. Là tỉnh lớn xuất khẩu *"các vợ hai"*.
 {: .text-justify}
 
 ## Người Quảng Tây（广西省）
@@ -478,13 +480,13 @@ Người Quảng Tây phổ biến gầy ốm, nước da xấu, tỷ lệ nam t
 Ô tô công cộng, thậm chí cả xe ngựa ở Nam Ninh cũng rất lùn nhỏ. Đường phố Nam Ninh nhỏ hẹp, siêu thị thô sơ (siêu thị lớn là từ ngoại tỉnh đến), xe máy đứng đầu cả nuớc, chỗ nào cũng thấy cửa hàng bán cây thuốc. Người Nam Ninh ăn không khỏe và rất tiết kiệm.
 {: .text-justify}
 
-Quan chức hủ bại, bất học vô thuật (bỏ tiền mua quan). Kinh tế tuy lạc hậu, nhưng quan niệm về tình dục rất cởi mở, đã có câu *“đại học Quảng Tây không còn gái trinh”*. Có 1000 NDT (khoảng 3 triệu vnd) là có thể bao được nữ sinh viên Học viện Nghệ thuật Quảng Tây.
+Quan chức hủ bại, bất học vô thuật (bỏ tiền mua quan). Kinh tế tuy lạc hậu, nhưng quan niệm về tình dục rất cởi mở, đã có câu *"đại học Quảng Tây không còn gái trinh"*. Có 1000 NDT (khoảng 3 triệu vnd) là có thể bao được nữ sinh viên Học viện Nghệ thuật Quảng Tây.
 {: .text-justify}
 
-Quảng Tây có rất nhiều nơi du ngoạn đẹp, nhưng không biết kinh doanh. Ngành nhà đất, may mặc bị người Ôn Châu (tỉnh Phúc Kiến) nắm hết. Lưỡng Quảng (Quảng Đông, Quảng Tây) mặc dù cùng nguồn cội, nhưng lại *“tính tương cận, tập tương viễn”*. Tính cách chung của cả hai tỉnh này là cái gì cũng dám ăn.
+Quảng Tây có rất nhiều nơi du ngoạn đẹp, nhưng không biết kinh doanh. Ngành nhà đất, may mặc bị người Ôn Châu (tỉnh Phúc Kiến) nắm hết. Lưỡng Quảng (Quảng Đông, Quảng Tây) mặc dù cùng nguồn cội, nhưng lại *"tính tương cận, tập tương viễn"*. Tính cách chung của cả hai tỉnh này là cái gì cũng dám ăn.
 {: .text-justify}
 
-Đàn ông Quảng Tây tiểu khí, tự tư, nhát gan, nhưng một khi đến Quảng Đông thì đã có biến đổi lớn về tính cách. “Đảng ô tô” chủ yếu là người Quảng Tây. Người nông thôn Quảng Tây tương đối thiện lương (kể cả người Choang ở vùng xa xôi hẻo lánh mà về cơ bản đã bị tộc Hán đồng hoá) thành thực, trung hậu, không có tính công kích, chỉ cần người ta thương hại là được. Nghiện đánh bạc, chơi các loại sổ xố khiến nhiều người tan cửa nát nhà, rất nhiều người chưa từng ngồi xe lửa.
+Đàn ông Quảng Tây tiểu khí, tự tư, nhát gan, nhưng một khi đến Quảng Đông thì đã có biến đổi lớn về tính cách. "Đảng ô tô" chủ yếu là người Quảng Tây. Người nông thôn Quảng Tây tương đối thiện lương (kể cả người Choang ở vùng xa xôi hẻo lánh mà về cơ bản đã bị tộc Hán đồng hoá) thành thực, trung hậu, không có tính công kích, chỉ cần người ta thương hại là được. Nghiện đánh bạc, chơi các loại sổ xố khiến nhiều người tan cửa nát nhà, rất nhiều người chưa từng ngồi xe lửa.
 {: .text-justify}
 
 ## Người Quảng Đông（广东省）
@@ -496,13 +498,13 @@ Người Quảng Đông là nhóm người phức tạp nhất Trung Quốc, th�
 Trong lịch sử Quảng Đông là một vùng pha tạp của Bách Việt, vùng ven biển còn có người Đông Nam Á đến ở, gọi là người Quảng Phủ, gồm cả người Hồng Kông, Ma Cao; người vùng Triều, Sán cũng có ngôn ngữ và phong tục độc đáo. Hai loại người này thuộc người ở đất Quảng Đông. Xem xét từ mặt sinh vật thấy nguồn gốc dân tộc không giống người phương Bắc.
 {: .text-justify}
 
-Sau *“Ngũ Hồ loạn Hoa”* người Hán vùng Trung Nguyên (chủ yếu là ở Hà Nam) di cư một lượng lớn về phía Nam, tập trung sinh sống tại vùng Mai Châu, Hà Nguyên, và một phần vùng Kiết Dương, Sán Vỹ, nói tiếng Khách Gia. Bộ phận người Hán này phải được coi là người Hán “thuần chủng” về huyết thống nhất (người phương Bắc luôn luôn ở vào vị thế dân tộc hoà nhập). Có khoảng hơn 10 triệu người.
+Sau *"Ngũ Hồ loạn Hoa"* người Hán vùng Trung Nguyên (chủ yếu là ở Hà Nam) di cư một lượng lớn về phía Nam, tập trung sinh sống tại vùng Mai Châu, Hà Nguyên, và một phần vùng Kiết Dương, Sán Vỹ, nói tiếng Khách Gia. Bộ phận người Hán này phải được coi là người Hán "thuần chủng" về huyết thống nhất (người phương Bắc luôn luôn ở vào vị thế dân tộc hoà nhập). Có khoảng hơn 10 triệu người.
 {: .text-justify}
 
 Tôn Trung Sơn, Lý Gia Thành cũng đều là người Khách Gia. Quảng Đông là tỉnh có người Hoa ra nuớc ngoài sớm nhất để kiếm sống, có hơn 20 triệu Hoa Kiều, người Triều Sán và Ôn Châu nổi tiếng ở nuớc ngoài vì kinh doanh, buôn bán.
 {: .text-justify}
 
-Do người Quảng Đông bị ma quỉ hoá tuyên truyền nên tại Mỹ và Canada có có phong trào *“bài Hoa”* kéo dài nửa thế kỷ. Quảng Đông là nơi bắt nguồn cách mạng dân chủ cận đại, là giao điểm của văn minh Đông-Tây là lô cốt đầu cầu và người lính đứng đầu của cải cách mở cửa.
+Do người Quảng Đông bị ma quỉ hoá tuyên truyền nên tại Mỹ và Canada có có phong trào *"bài Hoa"* kéo dài nửa thế kỷ. Quảng Đông là nơi bắt nguồn cách mạng dân chủ cận đại, là giao điểm của văn minh Đông-Tây là lô cốt đầu cầu và người lính đứng đầu của cải cách mở cửa.
 {: .text-justify}
 
 Người Quảng Đông là nhóm người hải dương, tràn đấy khí huyết và sức sống, đầu óc linh hoạt, giàu tính mạo hiểm, tính sáng tạo, dám đi trước thiên hạ. Người Quảng Đông không thích lý luận rỗng tuếch, chẳng để ý bàn bạc triết lý và cũng không hứng thú với chính trị. Người người đều vào ra bận rộn vì tiền, suốt ngày hết chạy đông lại chạy tây.
@@ -517,7 +519,7 @@ Hiện nay Quảng Đông đã trở thành vùng kinh tế phát triển nhất
 Lạnh nhạt, bài ngoại, tự đại. Quảng Châu là thế giới phồn hoa, là thành phố lãnh đạm nhất thế giới, nếu như chỉ hỏi đường với một người Quảng Đông mà lại nói tiếng tỉnh ngoài thì rất ít khi được trả lời. Láng giềng với nhau mà cũng cửa đóng then cài, chẳng ai để ý tới ai, thêm một việc chẳng bằng bớt đi một việc. Ở Quảng Châu muốn tìm một người sẵn sàng làm việc nghĩa còn khó hơn lên trời.
 {: .text-justify}
 
-Người Quảng Đông bài ngoại từ lâu, đã từng gọi những người ngoại tỉnh là *“thằng vơ vét”*, gọi phụ nữ là *“em gái xứ Bắc”*, gọi người phương Tây là *“quỉ”*... Thậm chí ngay người Triều Sán ngay trong tỉnh cũng bị gọi là *“thằng lạnh nhạt”*. Nhiều người Quảng Đông tri thức địa lý nghèo nàn, thường tự cho mình là trung tâm, ngoài Quảng Đông ra đều là phương Bắc cả.
+Người Quảng Đông bài ngoại từ lâu, đã từng gọi những người ngoại tỉnh là *"thằng vơ vét"*, gọi phụ nữ là *"em gái xứ Bắc"*, gọi người phương Tây là *"quỉ"*... Thậm chí ngay người Triều Sán ngay trong tỉnh cũng bị gọi là *"thằng lạnh nhạt"*. Nhiều người Quảng Đông tri thức địa lý nghèo nàn, thường tự cho mình là trung tâm, ngoài Quảng Đông ra đều là phương Bắc cả.
 {: .text-justify}
 
 Người Quảng Đông không có văn hoá. Có văn hoá trà, văn hoá rượu, văn hoá ăn thịt rắn, văn hoá uống canh, nhưng không tiếp nhận quốc tuý, chỉ sung bái văn hoá Hồng Kông, Đài Loan. Người Quảng Đông về cơ bản không xem truyền hình Trung Ương, giữa kinh tế và văn hoá không bao giờ có sự cùng tiến, hầu như là sa mạc văn hoá. 500 doanh nghiệp lớn nhất nước, 500 doanh nghiệp lớn nhất thế giới chẳng có mấy đơn vị chịu đặt tổng bộ tại Quảng Đông
@@ -541,7 +543,7 @@ Ngày quốc nhục 19/8 hàng năm (ngày Nhật xâm lược 3 tỉnh Đông B
 Đàn ông Quảng Đông rất vô sỉ, đàn bà thì chẳng ra làm sao. Đi trên phố thi thoảng gặp mỹ nữ thì đều là người Tứ Xuyên, Hồ Nam. Học sinh yêu sớm nổi tiếng cả nước, tiểu học đã bắt đầu biết tay nắm tay nhau, lên trung học là dám mạnh dạn hôn nhau.
 {: .text-justify}
 
-Liệu có người đàn ông Quảng Đông nào không chơi gái không? Liệu có anh Quảng Đông sẵn tiền nào không bao “vợ hai” không? Phụ nữ Quảng Đông nếu không có đàn ông là không tự tin vào cuộc sống, không biết dựa vào luật pháp để bảo vệ mình.
+Liệu có người đàn ông Quảng Đông nào không chơi gái không? Liệu có anh Quảng Đông sẵn tiền nào không bao "vợ hai" không? Phụ nữ Quảng Đông nếu không có đàn ông là không tự tin vào cuộc sống, không biết dựa vào luật pháp để bảo vệ mình.
 {: .text-justify}
 
 Người Quảng Đông cái gì cũng dám ăn. Rắn, chuột, chó, mèo, ấu trùng, xuyên sơn giáp… cho đến cả thai nhi cũng như tất cả các loại động vật dã sinh được bảo hộ đều ăn tuốt.
@@ -556,7 +558,7 @@ Người Quảng Đông rất kiêu ngạo trong buôn bán. Làm ăn, qua lại
 Sách giả, thuốc lá giả, đĩa giả, tiền giả... do người Quảng Đông chế tạo lan tràn khắp nước. Cho thêm nước vào bình gaz, cho thêm thuốc nhuộm màu độc hại vào thực phẩm, biến cồn công nghiệp thành rượu nổi tiếng, lại còn thuốc giả, máy móc nhái thương hiệu nuớc ngoài.
 {: .text-justify}
 
-Quảng Châu, Đông Quán, Thâm Quyến là những thành phố không có cảm giác an toàn nhất, Thành phố Đông Quán vừa bẩn vừa loạn, cũng có sông đào nhưng mùi thối thấu trời. Đáng sợ nhất là ban ngày mà trộm cướp vẫn hoành hành. Quảng Đông là tỉnh lớn nhất về “vợ hai”, tại Thâm Quyến, Đông Quán có rất nhiều “thôn vợ hai” rất tráng lệ.
+Quảng Châu, Đông Quán, Thâm Quyến là những thành phố không có cảm giác an toàn nhất, Thành phố Đông Quán vừa bẩn vừa loạn, cũng có sông đào nhưng mùi thối thấu trời. Đáng sợ nhất là ban ngày mà trộm cướp vẫn hoành hành. Quảng Đông là tỉnh lớn nhất về "vợ hai", tại Thâm Quyến, Đông Quán có rất nhiều "thôn vợ hai" rất tráng lệ.
 {: .text-justify}
 
 ## Người Hồng Kông（香港）
@@ -565,7 +567,7 @@ Quảng Châu, Đông Quán, Thâm Quyến là những thành phố không có c
 Người Hồng Kông sớm nhất là di dân Quảng Đông, bị nuớc Anh thống trị lâu dài. Trên người Hồng Kông có cả đặc trưng tính cách phương Đông và phương Tây, hàm súc của phương Đông, thẳng thắn của phương Tây, nhiệt tình của phương Đông, lãnh đạm của phương Tây, tình cảm của phương Đông, khách quan của phương Tây.
 {: .text-justify}
 
-Trừ một số cá biệt ra đa số người Hồng Kông không tự đánh giá thấp nguồn gốc, dòng máu của mình và không tự phủ định. Cái phủ định là đại lục *“không dân chủ”*, *“hủ bại”* tâm trạng phổ biến là *“yêu nước, yêu Hồng Kông, nhưng chưa chắc đã yêu đảng”*.
+Trừ một số cá biệt ra đa số người Hồng Kông không tự đánh giá thấp nguồn gốc, dòng máu của mình và không tự phủ định. Cái phủ định là đại lục *"không dân chủ"*, *"hủ bại"* tâm trạng phổ biến là *"yêu nước, yêu Hồng Kông, nhưng chưa chắc đã yêu đảng"*.
 {: .text-justify}
 
 Từ năm 1997 đến nay, tính đồng thuận của người Hồng Kông với tổ quốc đã không còn vấn đề gì, thậm chí những phần tử yêu nước ở đây, còn kích tiến hơn cả đại lục (việc bảo vệ đảo Điếu Ngư-Senkaku là một ví dụ, phi công vũ trụ Dương Lợi Vỹ được hoan nghênh nhiệt liệt ở Hồng Kông) khiến đại lục toát mồ hôi. 
@@ -577,7 +579,7 @@ Hồng Kông đất hẹp người đông do đó cạnh tranh rất ác liệt,
 Người Hồng Kông mặc dù đã gần bị Tây hoá nhưng bất kể là trong việc cầu mong bình an, sự nghiệp thành đạt, chuyện hôn nhân, bệnh tật... đều đến chùa đền khấn vái cầu xin, có phần thành kính hơn người nội địa.
 {: .text-justify}
 
-Người Hồng Kông cũng như người Đài Loan phần lớn bao *“vợ hai”* tại đại lục, ngay phu vận tải cũng bao *“em gái Tứ Xuyên”* tại Thâm Quyến.
+Người Hồng Kông cũng như người Đài Loan phần lớn bao *"vợ hai"* tại đại lục, ngay phu vận tải cũng bao *"em gái Tứ Xuyên"* tại Thâm Quyến.
 {: .text-justify}
 
 ## Người Ma Cao（澳门）
@@ -589,7 +591,7 @@ Bị Bồ Đào Nha thống trị hơn 400 năm nhưng quan niệm văn hoá tru
 Chỗ nào cũng thấy tình người ấm áp rất ít khi nghe thấy tiếng tranh cãi, càng chẳng thấy những hành động thô bạo. Có thể là nơi này đất hẹp người ít, người đi đường gặp nhau đều có cảm giác như là đã biết nhau rồi.
 {: .text-justify}
 
-Đàn ông Ma Cao *“nhỏ người nhưng bụng dạ rộng lớn”* ngụ ý tuy không cao lớn như đàn ông Đông Bắc nhưng rất độ lượng, không tính việc nhỏ, tinh thẩn trách nhiệm cao; phụ nữ Ma Cao hết lòng với việc nhà, hiến dâng vô tư cuộc sống của mình cho cha mẹ, chồng, con.
+Đàn ông Ma Cao *"nhỏ người nhưng bụng dạ rộng lớn"* ngụ ý tuy không cao lớn như đàn ông Đông Bắc nhưng rất độ lượng, không tính việc nhỏ, tinh thẩn trách nhiệm cao; phụ nữ Ma Cao hết lòng với việc nhà, hiến dâng vô tư cuộc sống của mình cho cha mẹ, chồng, con.
 {: .text-justify}
 
 Kinh tế Ma Cao đơn nhất, ngoài đánh bạc và du lịch ra chẳng có vị trí gì trên quốc tế. Việc Ma Cao về với tổ quốc có ý nghĩa tượng trưng chủ quyền lớn hơn ý nghĩa kinh tế.
@@ -622,7 +624,7 @@ Có câu *"đến Bắc Kinh mới thấy quan mình nhỏ, đến Đông Bắc 
 ## Người Vân Nam（云南省）
 ![alt]({{ 'assets/images/tq-vannam.png' | absolute_url }})
 
-Trong 3 tỉnh vùng Tây Nam, Vân Nam là tỉnh có màu sắc vùng biên nhất. Thời Hán Vũ đế được gọi là *“đám mây đầy màu sắc ở Phương Nam”*. Thành phố thủ phủ Côn Minh bốn mùa là xuân, khí hậu tốt lành, cảnh vật tuyệt đẹp.
+Trong 3 tỉnh vùng Tây Nam, Vân Nam là tỉnh có màu sắc vùng biên nhất. Thời Hán Vũ đế được gọi là *"đám mây đầy màu sắc ở Phương Nam"*. Thành phố thủ phủ Côn Minh bốn mùa là xuân, khí hậu tốt lành, cảnh vật tuyệt đẹp.
 {: .text-justify}
 
 Vân Nam là tỉnh có nhiều dân tộc thiểu số nhất Trung Quốc. Các dân tộc đều có văn hoá độc đáo của mình như: ca múa của dân tộc Bạch tại Đại Lý; nhạc cổ của tộc Nạp Tây vùng Lệ Giang; dân tộc Thái ở Xi Song Bản Na phong tình, đều là những điểm du lịch đông khách.
@@ -637,7 +639,7 @@ Vân Nam phát triển tương đối muộn vì người nội địa rất ít
 Ưu đãi của thiên nhiên đã khiến người Vân Nam phải trả bằng tính khép kín. So sánh với người Tứ Xuyên, người Vân Nam tỏ ra thoả mãn với cái vòng nho nhỏ của mình, an cư lạc nghiệp, tầm nhìn ngắn hẹp, tính cách nhu nhược, ít ra ngoài. Rất ít gặp người Vân Nam có mặt tại các nơi khác ở trong nuớc.
 {: .text-justify}
 
-Kinh tế Vân Nam phát triển không hài hoà, còn nhiều vùng nghèo. Thuốc lá là ngành công nghiệp chủ đạo và cũng là tỉnh lớn nhất sản xuất ma tuý. Có vùng biên giới gần *“tam giác vàng”*. Rất nhiều người kiếm sống bằng cách buôn ma tuý, có nhiều *“thôn gái goá”* (đàn ông bị bắn chết).
+Kinh tế Vân Nam phát triển không hài hoà, còn nhiều vùng nghèo. Thuốc lá là ngành công nghiệp chủ đạo và cũng là tỉnh lớn nhất sản xuất ma tuý. Có vùng biên giới gần *"tam giác vàng"*. Rất nhiều người kiếm sống bằng cách buôn ma tuý, có nhiều *"thôn gái goá"* (đàn ông bị bắn chết).
 {: .text-justify}
 
 Vân Nam là tỉnh khá đông dân (45 triệu). Người Vân Nam nhỏ bé ít trai tài, gái sắc.
@@ -652,7 +654,7 @@ Quý Châu là tỉnh dễ bị lãng quên nhất, nghe nói khi thành lập t
 Quý Châu là tỉnh duy nhất tại Trung Quốc không có đồng bằng, vào Quý Châu như vào một đất nước toàn núi đồi, hầu như không thấy một mảnh đất bằng phẳng nào lớn một chút.
 {: .text-justify}
 
-Dân vùng núi có cuộc sống tương đối nghèo nàn. Thành phố thủ phủ Quý Dương có hơn 1 triệu dân, gần đây được Cục Khí Tượng Quốc Gia cho là *“thủ đô nghỉ mát của Trung Quốc”* khiến người Quý Dương rất tự hào đắc ý.
+Dân vùng núi có cuộc sống tương đối nghèo nàn. Thành phố thủ phủ Quý Dương có hơn 1 triệu dân, gần đây được Cục Khí Tượng Quốc Gia cho là *"thủ đô nghỉ mát của Trung Quốc"* khiến người Quý Dương rất tự hào đắc ý.
 {: .text-justify}
 
 Tuân Nghĩa là nơi Hồng quân đi qua trên đường trường chinh, với cuộc họp mang tính lịch sử mà nổi tiếng.
@@ -677,10 +679,10 @@ Gần đây số nông dân vào thành phố làm thuê tăng nhiều, phần l
 Tứ Xuyên có thể coi là tỉnh lớn văn hoá trong lịch sử, mỗi đời đều có nhiều nhân tài.
 {: .text-justify}
 
-Nổi tiếng có nhà thơ Lý Bạch đời Đường (cũng có thuyết nói là người Cam Túc), có “ba Tô” đời Tống (chỉ 3 cha con nhà văn Tô Tuần), các nhà văn hiện đại có Ba Kim, Quách Mạt Nhược. Các chính khách tướng lĩnh như Chu Đức, Lưu Bá Thừa, Trần Nghị, Đặng Tiểu Bình... đều là người Tứ Xuyên.
+Nổi tiếng có nhà thơ Lý Bạch đời Đường (cũng có thuyết nói là người Cam Túc), có "ba Tô" đời Tống (chỉ 3 cha con nhà văn Tô Tuần), các nhà văn hiện đại có Ba Kim, Quách Mạt Nhược. Các chính khách tướng lĩnh như Chu Đức, Lưu Bá Thừa, Trần Nghị, Đặng Tiểu Bình... đều là người Tứ Xuyên.
 {: .text-justify}
 
-Đất Ba Thục thời xưa được gọi là *“thiên phủ chi quốc”* (kho của nhà trời), sản vật dồi dào. Lưu Bang, Lưu Bị đều lấy đó làm căn cứ địa, dân số khá đông. Nhưng nơi đây bị trói buộc, hạn chế bởi văn hoá bồn địa (vùng trũng), bản tính bảo thủ, khép kín.
+Đất Ba Thục thời xưa được gọi là *"thiên phủ chi quốc"* (kho của nhà trời), sản vật dồi dào. Lưu Bang, Lưu Bị đều lấy đó làm căn cứ địa, dân số khá đông. Nhưng nơi đây bị trói buộc, hạn chế bởi văn hoá bồn địa (vùng trũng), bản tính bảo thủ, khép kín.
 {: .text-justify}
 
 Người Tứ Xuyên hiếu chiến, hay chửi bậy, họng to nói lớn. Đàn ông Tứ Xuyên phần lớn béo lùn, mặt to, mũi nghiêng, mắt to, thông minh lanh lợi. Thích uống rượu, kỹ thuật nấu rượu nhất Trung Quốc, có nhiều loại rượu ngon.
@@ -689,7 +691,7 @@ Người Tứ Xuyên hiếu chiến, hay chửi bậy, họng to nói lớn. Đ�
 Người Tứ Xuyên giỏi ăn uống chơi bời, thích đánh bạc. Thích ăn cay, lẩu cay nổi tiếng cả nước. Thành Đô là một thành phố nhàn tản, nhiều người chơi chim cảnh, hoặc đi dạo phố. Nhiều thành phố thị trấn ở Tứ Xuyên thiếu sức sống.
 {: .text-justify}
 
-Năng lực phụ nữ Tứ Xuyên rất mạnh, nhiều đàn ông phải dựa vào vợ nuôi sống. Mỹ nữ Tứ Xuyên rất nhiều, là tỉnh lớn nhiều mỹ nữ nhất Trung Quốc. Số lượng làm *“vợ hai”* đông nhất nước. Số phụ nữ phong trần cũng đông nhất nước.
+Năng lực phụ nữ Tứ Xuyên rất mạnh, nhiều đàn ông phải dựa vào vợ nuôi sống. Mỹ nữ Tứ Xuyên rất nhiều, là tỉnh lớn nhiều mỹ nữ nhất Trung Quốc. Số lượng làm *"vợ hai"* đông nhất nước. Số phụ nữ phong trần cũng đông nhất nước.
 {: .text-justify}
 
 Tứ Xuyên là tỉnh có nhiều nông dân vào thành phố làm thuê, họ tới hầu hết các thành phố lớn trong nước, nhất là vùng đồng bằng sông Châu Giang.
@@ -731,13 +733,13 @@ Thiểm Tây là nơi phát nguyên nền văn minh truyền thống Trung Quố
 Các triều đại Tây Chu, Tần, Tây Hán, Tuỳ, Đường đều đóng đô ở đây. Nghe nói có rất nhiều thôn trang cứ đào đất lên là thấy văn vật.
 {: .text-justify}
 
-Có rất nhiều danh nhân trong lịch sử như Bạch Cư Dị, Tư Mã Thiên, Lỹ Tự Thành... đều là người Thiểm Tây. Cơ thể người Thiểm Tây phát triển đều, rất khỏe. Quân Tần xưa được mệnh danh là *“đội quân hổ báo”*, khiến quân chư hầu nghe thấy gió là bỏ chạy.
+Có rất nhiều danh nhân trong lịch sử như Bạch Cư Dị, Tư Mã Thiên, Lỹ Tự Thành... đều là người Thiểm Tây. Cơ thể người Thiểm Tây phát triển đều, rất khỏe. Quân Tần xưa được mệnh danh là *"đội quân hổ báo"*, khiến quân chư hầu nghe thấy gió là bỏ chạy.
 {: .text-justify}
 
 Người mặt vuông dài rất phổ biến, chất phác thật thà nhưng lại sảng khoái hào phóng. Tính tình khá bảo thủ, bằng lòng với hiện trạng, thích hò hát nhưng không giỏi kiếm tiền do vậy về tổng thể Thiểm Tây vẫn là tỉnh nghèo.
 {: .text-justify}
 
-Người Thiểm Tây không những thích hát dân ca mà chửi người không thua người Đông Bắc. Người Thiểm Tây ăn uống giản dị, thích ăn thịt thái to, uống rượu bằng bát. Đàn ông Thiểm Tây quyến luyến gia đình, ít người ham gái, càng không có “vợ hai”. Con Gái Thiểm Bắc dịu dàng nhưng nội tâm cương nghị.
+Người Thiểm Tây không những thích hát dân ca mà chửi người không thua người Đông Bắc. Người Thiểm Tây ăn uống giản dị, thích ăn thịt thái to, uống rượu bằng bát. Đàn ông Thiểm Tây quyến luyến gia đình, ít người ham gái, càng không có "vợ hai". Con Gái Thiểm Bắc dịu dàng nhưng nội tâm cương nghị.
 {: .text-justify}
 
 Thiểm Tây có nhiều món ăn bình dân nổi tiếng, nhưng phần lớn là món ăn của dân tộc Hồ. Tây An là cố đô lớn nhất của Trung Quốc. Đại học Tây An là đại học nổi tiếng của vùng phía tây Trung Quốc. Người Tây An tương đối xảo quyệt, bị coi là xấu nhất trong vùng Tây Bắc.
@@ -752,7 +754,7 @@ Vùng Thiểm Bắc tuy nghèo nhưng dân tình hiền hậu do đó Đảng C�
 Ninh Hạ là nơi tập trung người Hồi đông nhất Trung Quốc. Dân đạo Hồi chiếm 1/3 dân số trong tỉnh. Dân Hồi đến từ Trung Á tạp cư với dân bản địa. Do theo đạo Hồi nên thức ăn đơn giản, thích ăn thịt bò, cừu, kiêng thịt lợn, thích đội mũ trắng không vành.
 {: .text-justify}
 
-Diện tích Ninh Hạ nhỏ, có 6 triệu dân, người mang họ Mã đông nhất. Thổ phỉ *“Mã gia quân”* là nổi tiếng ở Tây bắc. Người Hán ở Ninh Hạ rất ít, phần lớn đến từ Sơn Tây. Thời Minh di dân đến khai hoang có tới hàng chục vạn người.
+Diện tích Ninh Hạ nhỏ, có 6 triệu dân, người mang họ Mã đông nhất. Thổ phỉ *"Mã gia quân"* là nổi tiếng ở Tây bắc. Người Hán ở Ninh Hạ rất ít, phần lớn đến từ Sơn Tây. Thời Minh di dân đến khai hoang có tới hàng chục vạn người.
 {: .text-justify}
 
 Phần lớn Ninh Hạ là sa mạc.
@@ -770,10 +772,10 @@ Ngân Xuyên là thủ phủ tỉnh nhưng qui mô chỉ bằng thành phố lo�
 ## Người Cam Túc（甘肃）
 ![alt]({{ 'assets/images/tq-camtuc.png' | absolute_url }})
 
-Từ xưa Cam Túc đã là vùng biên thùy. Đất đai chủ yếu là hoàng thổ sa mạc. Rất nhiều địa phương *“xuân phong bất độ Ngọc Môn Quan”* (gió xuân không tới Ngọc môn quan) hoặc *“Tây xuất Dương quan vô cố nhân”* (ra khỏi tây Dương quan là không có bạn). Có thể nói là vô cùng thê lương.
+Từ xưa Cam Túc đã là vùng biên thùy. Đất đai chủ yếu là hoàng thổ sa mạc. Rất nhiều địa phương *"xuân phong bất độ Ngọc Môn Quan"* (gió xuân không tới Ngọc môn quan) hoặc *"Tây xuất Dương quan vô cố nhân"* (ra khỏi tây Dương quan là không có bạn). Có thể nói là vô cùng thê lương.
 {: .text-justify}
 
-Tài nguyên văn hoá rất phong phú nhất là văn hoá Đông Hoàng, thứ nữa là con đường tơ lụa. Danh nhân Cam Túc trong lịch sử có Phi tuớng quân Lý Quảng, Đường Cao Tông Lý Uyên, *“thi tiên”* Lý Bạch nghe nói quê ở Lũng Tây.
+Tài nguyên văn hoá rất phong phú nhất là văn hoá Đông Hoàng, thứ nữa là con đường tơ lụa. Danh nhân Cam Túc trong lịch sử có Phi tuớng quân Lý Quảng, Đường Cao Tông Lý Uyên, *"thi tiên"* Lý Bạch nghe nói quê ở Lũng Tây.
 {: .text-justify}
 
 Các nơi ở Cam Túc đều nghèo. Do ở một góc Tây Bắc nên trong lịch sử thường loạn lạc không yên. Đây cững là nơi chính quyền giao tiếp, hội họp với các dân tộc bên ngoài.
@@ -791,7 +793,7 @@ Có thể vì là vùng sa mạc nên người Cam Túc phần đông mặt đ�
 ## Người Thanh Hải（青海省）
 ![alt]({{ 'assets/images/tq-thanhhai.png' | absolute_url }})
 
-Câu nói *“Ông mày đứng đái ở đầu Tam Giang thì có tới hai phần ba người Trung Quốc uống được”* là để hình dung người Thanh Hải. Thanh Hải là nguồn nước lớn nhất Trung Quốc. Thanh Hải rộng tới 720.000 km2 nhưng chỉ có 5 triệu dân, nếu chỉ xét riêng về dân số sợ không tính nổi là một tỉnh.
+Câu nói *"Ông mày đứng đái ở đầu Tam Giang thì có tới hai phần ba người Trung Quốc uống được"* là để hình dung người Thanh Hải. Thanh Hải là nguồn nước lớn nhất Trung Quốc. Thanh Hải rộng tới 720.000 km2 nhưng chỉ có 5 triệu dân, nếu chỉ xét riêng về dân số sợ không tính nổi là một tỉnh.
 {: .text-justify}
 
 Dân cư chủ yếu là người Hán và người Tạng. Trong lịch sử phần lớn thuộc vùng Tạng, hiện nay người Hán đã chiếm ưu thế tuyệt đối. Do dân số ít lại là vùng tụ cư của nhiều dân tộc cho nên không hình thành văn hoá địa vực độc đáo.
@@ -842,7 +844,7 @@ Tuy vậy kiêng cấm cũng nhiều, người ngoài tới nếu không am hi�
 Đàn ông Duy Ngô Nhĩ nói chung đẹp trai, thân người cao lớn, mặt có góc cạnh, lộ rõ khí chất đàn ông. Phụ nữ có rất nhiều người đẹp mang đặc sắc Trung Á. Người Duy Ngô Nhĩ rất ít khi kết hôn với người Hán.
 {: .text-justify}
 
-Tại vùng xa phía Nam có thế lực *“Đông Đột”* (một tổ chức chống đối) khá mạnh. Cơ sở có mặt tại cả Đức, Mỹ, Australia, Thổ Nhĩ Kỳ...
+Tại vùng xa phía Nam có thế lực *"Đông Đột"* (một tổ chức chống đối) khá mạnh. Cơ sở có mặt tại cả Đức, Mỹ, Australia, Thổ Nhĩ Kỳ...
 {: .text-justify}
 
 Những người Duy Ngô Nhĩ giàu có thường kinh doanh cửa hàng ăn của dân tộc tại các thành phố lớn trong nội địa.
@@ -878,10 +880,10 @@ Người Tây Tạng coi trọng thờ cúng, chân thật mà khoan dung. Tây 
 Người Tây Tạng nói chung ít nói chuyện vệ sinh (nghe nói rất nhiều người chỉ tắm rửa khi mới chào đời và sau khi chết). Họ hiếu khách, thường mời uống trà sữa, rượu hoa quả.
 {: .text-justify}
 
-Vùng núi phía Nam là *“Giang Nam của Tây Tạng”*, có khí hậu á nhiệt đới, sản vật dồi dào, là nơi bắt nguồn của văn minh Tây Tạng nhưng phần lớn bị Ấn Độ chiếm đóng (120.000km2, lớn hơn tỉnh Chiết Giang) là một bang của Ấn Độ.
+Vùng núi phía Nam là *"Giang Nam của Tây Tạng"*, có khí hậu á nhiệt đới, sản vật dồi dào, là nơi bắt nguồn của văn minh Tây Tạng nhưng phần lớn bị Ấn Độ chiếm đóng (120.000km2, lớn hơn tỉnh Chiết Giang) là một bang của Ấn Độ.
 {: .text-justify}
 
-Ceylan vốn là thuộc quốc của Tây Tạng. *“Tạng độc”* (tổ chức người Tạng đòi độc lập) tại hải ngoại được Ấn Độ, Âu Mỹ ủng hộ. Người Tây Tạng có quầy hàng nhỏ tại nhiều nơi trong nuớc, bán một số đồ trang sức đặc sắc Tây Tạng. So với người Duy Ngô Nhĩ (Urge) thì tương đối ôn hoà, ít có tội phạm bạo lực.
+Ceylan vốn là thuộc quốc của Tây Tạng. *"Tạng độc"* (tổ chức người Tạng đòi độc lập) tại hải ngoại được Ấn Độ, Âu Mỹ ủng hộ. Người Tây Tạng có quầy hàng nhỏ tại nhiều nơi trong nuớc, bán một số đồ trang sức đặc sắc Tây Tạng. So với người Duy Ngô Nhĩ (Urge) thì tương đối ôn hoà, ít có tội phạm bạo lực.
 {: .text-justify}
 
 Người Hán ở Tây Tạng chưa hình thành văn hoá địa vực, chủ yếu là người Tứ Xuyên, Trùng Khánh đến Tây Tạng buôn bán và làm nhân viên. Diện tích Tây Tạng rộng lớn, dân số ít, khí hậu khắc nghiệt. Người Hán chủ yếu tập trung tại các thành phố, phần đông người Tạng đã qua cuộc sống du mục.

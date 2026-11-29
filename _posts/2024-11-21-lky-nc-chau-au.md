@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
 </a>
+</cite>
 
 Một nhóm riêng biệt các nước Bắc Âu đã không phải gánh chịu nhiều tổn hại từ những vấn đề mà những nước châu Âu lục địa khác phải đối mặt. Theo tôi, các nước vùng Scandinavia xứng đáng được có một bài phân tích riêng vì đây là một nhóm độc đáo, hay là một trường hợp đặc biện khác với những trường hợp khác.
 {: .text-justify}
