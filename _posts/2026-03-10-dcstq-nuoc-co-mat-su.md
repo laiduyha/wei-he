@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 5: Nước cờ mật sứ"
+title: "Kỳ 4: Nước cờ mật sứ"
 permalink: /dcstq-nuoc-co-mat-su
 layout: single
 classes: wide
@@ -246,7 +246,7 @@ Người đi dọn đường là Phan Hán Niên. Ông mang tới Tưởng lá t
 Hội đàm Trần - Phan không đi tới đâu, và lời ngỏ gặp Chu Ân Lai cũng không thành. Mao đánh điện cho Phan rằng *"Tưởng tiên sinh giờ đây đã tiến công mạnh khiến cho các tướng lĩnh Hồng quân phải sinh nghi!"*, và Trung Cộng hạ lệnh "quyết chiến".
 {: .text-justify}
 
-Ngày 22 tháng 10, Tưởng bay tới Tây An, chuyến đi mà [Kỳ 6](/dcstq-dau-tri-o-tay-an) sẽ kể. Ở đó, ông nói trước các sĩ quan Quốc dân đảng:
+Ngày 22 tháng 10, Tưởng bay tới Tây An, chuyến đi mà [Kỳ 5](/dcstq-dau-tri-o-tay-an) sẽ kể. Ở đó, ông nói trước các sĩ quan Quốc dân đảng:
 {: .text-justify}
 
 > Quân nhân phải biết lễ nghĩa, liêm sỉ, tại gia tận hiếu, tại quốc tận trung, phải phục tùng thượng cấp. Không tiễu Cộng mà chỉ nói kháng Nhật là không hiếu không trung, phải trừng trị những quân nhân không hiếu không trung đó. Quân nhân cách mạng phải biết địch gần và địch xa. Cộng đảng là địch gần, Đông Bắc quân cần tiêu diệt chúng, còn quân Nhật – đang ở xa lắm!

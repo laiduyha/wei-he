@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 23: Người nằm đó"
+title: "Kỳ 19: Người nằm đó"
 permalink: /dcstq-nguoi-nam-do
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 Tân Hoa môn, cổng nam Trung Nam Hải, ảnh chụp ngày 6/2/2019 – ảnh "Xinhuamen Beijing" của Prcmise, <a href="https://commons.wikimedia.org/wiki/File:Xinhuamen_Beijing.jpg" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>
 </cite>
 
-> Kỳ này mở phần bốn, phần cuối của series, dựa trên phần sách *"28 ngày đêm quyết định vận mệnh Trung Quốc"* do Sư Đông Binh viết. Kỳ 14 đã nêu mốc Mao Trạch Đông mất ngày 9/9/1976; kỳ này kể những tuần trước đó.\
+> Kỳ này mở phần bốn, phần cuối của series, dựa trên phần sách *"28 ngày đêm quyết định vận mệnh Trung Quốc"* do Sư Đông Binh viết. Kỳ 13 đã nêu mốc Mao Trạch Đông mất ngày 9/9/1976; kỳ này kể những tuần trước đó.\
 >  \
 > Sư Đông Binh nói mình từng phỏng vấn ít nhất chín người nguyên là lãnh đạo, trong đó có Hoa Quốc Phong và Uông Đông Hưng. Năm 2009, báo "Nam Phương Chu Mạt" đưa tin con cái của cả chín người đều đã ra tuyên bố phủ nhận việc ông từng phỏng vấn cha mẹ họ. Vì thế, những lời nói trong phòng kín mà chỉ sách có, bài ghi rõ là sách kể.
 {: .notice--info .text-justify}
@@ -39,13 +39,13 @@ Trở lại năm 1976, trong tháng 6, cán bộ cao cấp của Đảng trong c
 Bên giường bệnh, người của Bộ Chính trị trực theo ca. Việc này chép trong hồi ký của Lý Chí Tuy, bác sĩ riêng trong tổ thầy thuốc chăm Mao; cuốn hồi ký tới nay còn bị tranh cãi. Từ sau cơn nhồi máu cơ tim ngày 26/6, bốn ủy viên Bộ Chính trị chia làm hai tổ, thay nhau trực cả ngày lẫn đêm. Hoa Quốc Phong và Trương Xuân Kiều trực ban ngày, Vương Hồng Văn và Uông Đông Hưng trực ban đêm, nên lúc nào bên Mao cũng có hai ủy viên Bộ Chính trị.
 {: .text-justify}
 
-Trong bốn người trực, Hoa lúc này là Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng, còn Uông là Chánh văn phòng Trung ương. Hai người kia, Vương Hồng Văn và Trương Xuân Kiều, cùng Giang Thanh và Diêu Văn Nguyên là bốn người mà Kỳ 14 đã nhắc dưới tên "nhóm bốn người". Giang Thanh không có tên trong lịch trực.
+Trong bốn người trực, Hoa lúc này là Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng, còn Uông là Chánh văn phòng Trung ương. Hai người kia, Vương Hồng Văn và Trương Xuân Kiều, cùng Giang Thanh và Diêu Văn Nguyên là bốn người mà Kỳ 13 đã nhắc dưới tên "nhóm bốn người". Giang Thanh không có tên trong lịch trực.
 {: .text-justify}
 
 Từ tháng 7, Mao thường lúc hôn mê, lúc nửa mê nửa tỉnh, việc ăn uống dần phải qua ống thông mũi. Sang tháng 8, những cơn mê đến dày hơn.
 {: .text-justify}
 
-Trước Mao, năm 1976 đã có hai đám tang lớn. Chu Ân Lai mất ngày 8/1, như Kỳ 22 đã kể. Chu Đức mất ngày 6/7; năm ngày sau, ở lễ truy điệu, Hoa Quốc Phong là người đọc điếu văn.
+Trước Mao, năm 1976 đã có hai đám tang lớn. Chu Ân Lai mất ngày 8/1, như Kỳ 18 đã kể. Chu Đức mất ngày 6/7; năm ngày sau, ở lễ truy điệu, Hoa Quốc Phong là người đọc điếu văn.
 {: .text-justify}
 
 Lúc 3 giờ 42 rạng sáng 28/7, một trận động đất 7,8 độ đánh vào vùng Đường Sơn, Phong Nam, tỉnh Hà Bắc. Trong cả vùng Bắc Kinh, Thiên Tân, Đường Sơn, hơn 24,2 vạn người chết và hơn 16,4 vạn người bị thương nặng. Chính phủ Trung Quốc tuyên bố sẽ tự lực vượt qua khó khăn và từ chối viện trợ từ bên ngoài. Theo Lý Chí Tuy, sau trận động đất Mao được chuyển sang tòa "202".
@@ -59,7 +59,7 @@ Bản *Thông báo về chống động đất, cứu nạn vùng Đường Sơn
 
 ## Sắp xếp từ đầu năm
 
-Chỗ đứng của Hoa Quốc Phong và Diệp Kiếm Anh trong năm cuối đời Mao đã được định từ đầu năm, bằng cùng một văn kiện; muốn kể phải lùi lại mấy tháng. Sau khi Chu Ân Lai mất, hai lần trong tháng 1 Mao đề nghị và Bộ Chính trị thông qua để Hoa làm quyền Thủ tướng, chủ trì công việc thường ngày của Trung ương. Ngày 2/2, Trung ương chính thức ra văn kiện, tức *Văn kiện số 1 năm 1976* mà [Kỳ 14](/dcstq-lan-thu-ba-tro-lai) đã nhắc tới.
+Chỗ đứng của Hoa Quốc Phong và Diệp Kiếm Anh trong năm cuối đời Mao đã được định từ đầu năm, bằng cùng một văn kiện; muốn kể phải lùi lại mấy tháng. Sau khi Chu Ân Lai mất, hai lần trong tháng 1 Mao đề nghị và Bộ Chính trị thông qua để Hoa làm quyền Thủ tướng, chủ trì công việc thường ngày của Trung ương. Ngày 2/2, Trung ương chính thức ra văn kiện, tức *Văn kiện số 1 năm 1976* mà [Kỳ 13](/dcstq-lan-thu-ba-tro-lai) đã nhắc tới.
 {: .text-justify}
 
 Văn kiện này còn một quyết định về quân đội. Theo *Văn kiện số 1*, Diệp Kiếm Anh thôi chủ trì công việc thường ngày của Quân ủy Trung ương. Ông là nguyên soái, sinh năm 1897, năm 1976 ông 79 tuổi. Mao hạ lệnh cho ông nghỉ vì bệnh; Trần Tích Liên lên chủ trì công việc thường ngày của Quân ủy thay ông, cho tới tháng 2/1977. Ghế Chủ tịch Quân ủy thì Mao giữ. Quanh việc Diệp rời Quân ủy, có một chuyện chỉ sách chép: Giang Thanh giải một câu của Mao, *"hoa nở, lá rụng"*, rằng chữ "lá", tức "diệp", là chỉ Diệp Kiếm Anh.
@@ -68,7 +68,7 @@ Văn kiện này còn một quyết định về quân đội. Theo *Văn kiện
 Ngay sau văn kiện có một tờ ghi mà người đời sau hiểu theo hai cách. Trương Xuân Kiều viết mấy dòng, đề là *Cảm nghĩ ngày 3/2/1976*, trong đó có câu *"lại một văn kiện số 1"*. Sách hiểu câu này là Trương không vui vì ghế Thủ tướng về tay Hoa. Lý Tốn, trong một bài viết riêng về tờ ghi mà ông gọi tắt là "Hữu cảm", tức "cảm nghĩ", cho rằng câu này không nhắm vào Hoa Quốc Phong mà nhắm vào Đặng Tiểu Bình.
 {: .text-justify}
 
-Hai tháng sau văn kiện, Hoa lên thêm một bậc. Ngày 7/4, ông thành Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng. Cùng ngày, sau những ngày đông người kéo ra quảng trường Thiên An Môn, Đặng Tiểu Bình mất mọi chức vụ, như Kỳ 14 đã kể. Đó là lần thứ ba Đặng bị hạ. Theo Wikipedia tiếng Trung, trong tháng 4 đó, người cháu Mao Viễn Tân báo với Mao rằng Đặng là *"tổng hậu đài"*, tức chỗ dựa lớn nhất đứng phía sau.
+Hai tháng sau văn kiện, Hoa lên thêm một bậc. Ngày 7/4, ông thành Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng. Cùng ngày, sau những ngày đông người kéo ra quảng trường Thiên An Môn, Đặng Tiểu Bình mất mọi chức vụ, như Kỳ 13 đã kể. Đó là lần thứ ba Đặng bị hạ. Theo Wikipedia tiếng Trung, trong tháng 4 đó, người cháu Mao Viễn Tân báo với Mao rằng Đặng là *"tổng hậu đài"*, tức chỗ dựa lớn nhất đứng phía sau.
 {: .text-justify}
 
 Nửa đầu năm còn để lại một lời được truyền là của Mao, về những gì ông giao cho đời sau. Mỗi bản ghi một ngày khác, từ tháng 1 tới tháng 6/1976. Bản đầy đủ chỉ nằm ở một chú thích trong *Mao Trạch Đông niên phổ (1949 - 1976)*, và ngay sau đó người biên soạn ghi rằng họ không tìm được căn cứ hồ sơ hay tư liệu gốc có thẩm quyền nào cho lời này. Người thuật lại duy nhất xác định được là Diệp Kiếm Anh, ngày 22/3/1977, khi Mao đã mất. Ông chỉ thuật bản rút gọn. Hoa Quốc Phong thì nói với nhà nghiên cứu Lý Hải Văn rằng mình chưa từng nghe Mao nói câu này. Bản chép trong Niên phổ, lược đi vài chỗ:
@@ -93,7 +93,7 @@ Tháng 10, Lưu Băng viết thêm một lá thư nữa. Thư không gửi thẳ
 > Tôi xem thư thấy động cơ không trong sáng, muốn lật đổ Trì Quần và Tiểu Tạ. Mũi giáo trong thư của họ là chĩa vào tôi… Tôi ở Bắc Kinh, viết thư sao không gửi thẳng cho tôi, lại phải qua Tiểu Bình chuyển?
 {: .notice .text-justify}
 
-Trong lời Mao, "Tiểu Tạ" là Tạ Tĩnh Nghi. Sau đó, Mao nói với cháu mình là Mao Viễn Tân rằng *"những vấn đề Thanh Hoa dính vào không phải chuyện riêng lẻ, mà là phản ánh của cuộc đấu tranh hai đường lối hiện nay"*. Mao Viễn Tân, người Kỳ 13 đã nhắc, lúc đó là Chính ủy Quân khu Thẩm Dương. Ngày 10/10/1975, trên đường từ Tân Cương về, ông ghé Bắc Kinh và được Mao giữ lại làm liên lạc viên của Bộ Chính trị, cho tới tháng Mao mất. Liên lạc viên chuyển lời Mao ra ngoài, và ở các cuộc họp Bộ Chính trị thì nói thay Mao.
+Trong lời Mao, "Tiểu Tạ" là Tạ Tĩnh Nghi. Sau đó, Mao nói với cháu mình là Mao Viễn Tân rằng *"những vấn đề Thanh Hoa dính vào không phải chuyện riêng lẻ, mà là phản ánh của cuộc đấu tranh hai đường lối hiện nay"*. Mao Viễn Tân, người Kỳ 12 đã nhắc, lúc đó là Chính ủy Quân khu Thẩm Dương. Ngày 10/10/1975, trên đường từ Tân Cương về, ông ghé Bắc Kinh và được Mao giữ lại làm liên lạc viên của Bộ Chính trị, cho tới tháng Mao mất. Liên lạc viên chuyển lời Mao ra ngoài, và ở các cuộc họp Bộ Chính trị thì nói thay Mao.
 {: .text-justify}
 
 Lời Mao qua Mao Viễn Tân chạm tới Đặng ngay trong năm đó. Mao bảo cháu tìm Đặng Tiểu Bình, Uông Đông Hưng và Trần Tích Liên để nói hết ý của mình, *"nói thẳng, đừng ấp úng"*. Cuộc họp ngày 2/11/1975 của bốn người không xong và tan trong không vui. Mao bảo mở rộng cuộc họp, và hai ngày sau lần họp đầu, Mao Viễn Tân họp tám người, có thêm Lý Tiên Niệm, Kỷ Đăng Khuê, Hoa Quốc Phong và Trương Xuân Kiều.

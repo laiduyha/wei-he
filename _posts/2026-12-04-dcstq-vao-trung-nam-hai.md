@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 9: Vào Trung Nam Hải"
+title: "Kỳ 8: Vào Trung Nam Hải"
 permalink: /dcstq-vao-trung-nam-hai
 layout: single
 classes: wide

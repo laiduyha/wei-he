@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 28: Chìa khóa tủ tài liệu"
+title: "Kỳ 24: Chìa khóa tủ tài liệu"
 permalink: /dcstq-chia-khoa-tu-tai-lieu
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 Văn bản Trung phát (1976) số 16 của Trung ương Đảng Cộng sản Trung Quốc, ngày 18/10/1976 – <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E9%80%9A%E7%9F%A5%EF%BC%88%E4%B8%AD%E5%8F%91%E3%80%941976%E3%80%9516%E5%8F%B7%EF%BC%89.png" target="_blank">Wikimedia Commons</a>
 </cite>
 
-> Kỳ 27 kết ở tối 26/9/1976, khi Hoa Quốc Phong, Lý Tiên Niệm và Ngô Đức chọn cách bắt chứ không đưa ra bỏ phiếu. Kỳ này đi từ đêm 29/9 tới rạng sáng 7/10, và là kỳ cuối của series.
+> Kỳ 23 kết ở tối 26/9/1976, khi Hoa Quốc Phong, Lý Tiên Niệm và Ngô Đức chọn cách bắt chứ không đưa ra bỏ phiếu. Kỳ này đi từ đêm 29/9 tới rạng sáng 7/10, và là kỳ cuối của series.
 {: .notice--info .text-justify}
 
 ## Lá thư xin về Liêu Ninh
@@ -25,12 +25,12 @@ Cuộc họp Bộ Chính trị bàn việc Quốc khánh rốt cuộc xoay quanh
 Hoa đọc lá thư trước Bộ Chính trị. Theo Tiết Khánh Siêu, trong một cuốn sách in năm 2011 về chặng cuối của Cách mạng văn hóa, Hoa, Diệp Kiếm Anh, Lý Tiên Niệm và mấy ủy viên khác đều đồng ý để Viễn Tân về. Giang Thanh nổi giận và một mực phản đối. Trương Xuân Kiều nói Viễn Tân không đi được, vì anh còn phải chỉnh lý bản thảo Mao để lại và chuẩn bị báo cáo chính trị cho Hội nghị Trung ương 3. Phía Giang còn nêu một lý do nữa, được ghi ở trang "Wikipedia tiếng Trung" về Viễn Tân: chỉ có anh quen những lời Mao nói trước khi mất. Hai bên cãi nhau không dứt.
 {: .text-justify}
 
-Giữa cuộc cãi, Giang hỏi *"Mao Chủ tịch mất rồi, lãnh đạo Trung ương thế nào?"*. Họp được một lúc, Giang đòi giải tán cuộc họp và chỉ giữ lại sáu người, gồm bà, Trương Xuân Kiều, Vương Hồng Văn, Diêu Văn Nguyên, Hoa và Uông Đông Hưng. Trước sáu người ấy, bà đòi giao văn kiện và hồ sơ của Mao cho Viễn Tân chỉnh lý và cất giữ. Kỳ 26 đã kể những lần Giang đòi giấy tờ của Mao trong tháng 9; lần này bà đòi chúng cho Viễn Tân. Hoa không đáp. Không nguồn nào ghi cuộc họp kết luận gì về lá thư, và tới tối 6/10 Viễn Tân chưa về Liêu Ninh.
+Giữa cuộc cãi, Giang hỏi *"Mao Chủ tịch mất rồi, lãnh đạo Trung ương thế nào?"*. Họp được một lúc, Giang đòi giải tán cuộc họp và chỉ giữ lại sáu người, gồm bà, Trương Xuân Kiều, Vương Hồng Văn, Diêu Văn Nguyên, Hoa và Uông Đông Hưng. Trước sáu người ấy, bà đòi giao văn kiện và hồ sơ của Mao cho Viễn Tân chỉnh lý và cất giữ. Kỳ 22 đã kể những lần Giang đòi giấy tờ của Mao trong tháng 9; lần này bà đòi chúng cho Viễn Tân. Hoa không đáp. Không nguồn nào ghi cuộc họp kết luận gì về lá thư, và tới tối 6/10 Viễn Tân chưa về Liêu Ninh.
 {: .text-justify}
 
 ## Ba chữ bị gạch
 
-Những ngày quanh Quốc khánh, hai bên đối nhau bằng lời nói trước đám đông và bằng chữ trên giấy, còn phía Hoa bàn thêm một lần chuyện ngày giờ. Tối 30/9, Trung ương mở buổi tọa đàm Quốc khánh với các giới ở thủ đô trên lầu Thiên An Môn. Tan tọa đàm, Hoa, Lý Tiên Niệm và Ngô Đức tới lễ đường nhỏ của Quốc vụ viện xem một bộ phim, giống buổi tối mà Kỳ 27 đã kể. Xem xong, ba người sang phòng họp nhỏ bên cạnh, bàn lại lúc nào giải quyết nhóm bốn người và những việc có thể xảy ra khi làm.
+Những ngày quanh Quốc khánh, hai bên đối nhau bằng lời nói trước đám đông và bằng chữ trên giấy, còn phía Hoa bàn thêm một lần chuyện ngày giờ. Tối 30/9, Trung ương mở buổi tọa đàm Quốc khánh với các giới ở thủ đô trên lầu Thiên An Môn. Tan tọa đàm, Hoa, Lý Tiên Niệm và Ngô Đức tới lễ đường nhỏ của Quốc vụ viện xem một bộ phim, giống buổi tối mà Kỳ 23 đã kể. Xem xong, ba người sang phòng họp nhỏ bên cạnh, bàn lại lúc nào giải quyết nhóm bốn người và những việc có thể xảy ra khi làm.
 {: .text-justify}
 
 Ngày Quốc khánh, Giang Thanh tới nói chuyện ở Đại học Thanh Hoa. Theo "The Paper", bà dặn mọi người phải cảnh giác, vì *"còn có người muốn lật án cho ông ta"*, tức Đặng Tiểu Bình. Một bài trên "Trung Quốc tân văn võng" kể bà còn bảo lớp trẻ tuyên thệ đấu tới cùng. Sách của Sư Đông Binh để bà nói thêm với sinh viên rằng tháng 10 là *"một tháng có tính quyết định"*, một câu mà các nguồn khác không ghi.
@@ -42,7 +42,7 @@ Cuộc đối nhau trên giấy mở đầu bằng một dấu hỏi. Vương Tr
 > Bài phát biểu này có chỗ sai. Câu dẫn lời Mao Chủ tịch, tôi đã tra bản gốc, sai ba chữ so với chữ Mao Chủ tịch tự tay viết. Mao Chủ tịch viết, và tôi truyền đạt ở Bộ Chính trị, là "làm theo phương châm trước đây". Để khỏi truyền sai nữa, tôi đã xóa câu ấy.
 {: .notice--warning .text-justify}
 
-Ba chữ ấy là chỗ khác nhau giữa hai câu chữ Hán, mà Kỳ 25 và Kỳ 27 đã kể gốc gác. Tờ giấy có lời phê được chuyển tới Trương Xuân Kiều, và Trương phê thêm một dòng:
+Ba chữ ấy là chỗ khác nhau giữa hai câu chữ Hán, mà Kỳ 21 và Kỳ 23 đã kể gốc gác. Tờ giấy có lời phê được chuyển tới Trương Xuân Kiều, và Trương phê thêm một dòng:
 {: .text-justify}
 
 > Văn bản này tạm chưa chuyển xuống, để khỏi gây tranh chấp không cần thiết.
@@ -134,7 +134,7 @@ Cuộc họp tan lúc hơn 4 giờ sáng 7/10, và những người dự ở l�
 Trung ương báo việc bắt nhóm bốn người trong Đảng bằng một văn bản ngày 18/10, rồi ba ngày sau công bố qua đài và báo. Chín tháng sau, Hội nghị Trung ương 3 khóa X chuẩn y Hoa làm Chủ tịch Trung ương và Chủ tịch Quân ủy. Tháng 1/1981, Tòa đặc biệt của Tòa án nhân dân tối cao xử Giang Thanh và Trương Xuân Kiều tử hình hoãn hai năm, Vương Hồng Văn tù chung thân, Diêu Văn Nguyên hai mươi năm tù. Mao Viễn Tân bị một tòa ở Thẩm Dương xử riêng về sau, mười bảy năm tù.
 {: .text-justify}
 
-[Kỳ 1](/dcstq-van-co-mao-tuong) của series khép ván cờ Mao - Tưởng ở hai cái chết, của Tưởng ở Đài Bắc và của Mao ở Bắc Kinh. Kỳ 23 đã dẫn một lời được truyền là của Mao, rằng đời ông làm hai việc: đuổi Tưởng Giới Thạch ra mấy hòn đảo ngoài biển, và phát động Cách mạng văn hóa. Người soạn Niên phổ ghi rằng không tìm được tư liệu gốc. Việc thứ nhất dừng ở eo biển Đài Loan. Việc thứ hai chấm dứt trên thực tế vào đêm 6/10/1976, và được Đại hội 11 chính thức tuyên bố kết thúc vào tháng 8/1977.
+[Kỳ 1](/dcstq-van-co-mao-tuong) của series khép ván cờ Mao - Tưởng ở hai cái chết, của Tưởng ở Đài Bắc và của Mao ở Bắc Kinh. Kỳ 19 đã dẫn một lời được truyền là của Mao, rằng đời ông làm hai việc: đuổi Tưởng Giới Thạch ra mấy hòn đảo ngoài biển, và phát động Cách mạng văn hóa. Người soạn Niên phổ ghi rằng không tìm được tư liệu gốc. Việc thứ nhất dừng ở eo biển Đài Loan. Việc thứ hai chấm dứt trên thực tế vào đêm 6/10/1976, và được Đại hội 11 chính thức tuyên bố kết thúc vào tháng 8/1977.
 {: .text-justify}
 
 <details>

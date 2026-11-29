@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 15: Không phải chủ soái"
+title: "Kỳ 14: Không phải chủ soái"
 permalink: /dcstq-khong-phai-chu-soai
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 <a href="https://commons.wikimedia.org/wiki/File:1940%E5%B9%B4_%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E5%8D%97%E6%96%B9%E5%B1%80%E4%B9%A6%E8%AE%B0%E5%91%A8%E6%81%A9%E6%9D%A5%E4%B8%8E%E8%91%A3%E5%BF%85%E6%AD%A6%E5%9C%A8%E9%87%8D%E5%BA%86%E7%BA%A2%E5%B2%A9%E6%9D%91.jpg" target="_blank">Chu Ân Lai (phải), Bí thư Cục Nam phương Trung ương, và Đổng Tất Vũ ở Hồng Nham, Trùng Khánh, 1940</a>, ảnh không rõ tác giả, nguồn: <a href="https://www.dswxyjy.org.cn/n1/2020/0903/c398751-31848391.html" target="_blank">Viện Nghiên cứu Lịch sử và Văn kiện Đảng Trung ương</a>, phạm vi công cộng
 </cite>
 
-> Kỳ này mở phần ba của series, dựa trên phần sách *"Chu Ân Lai – khi Người rời khỏi Thánh đàn"* do Quyền Diên Xích viết. Kỳ 14 đã kể Chu Ân Lai mất ngày 8/1/1976; kỳ này lùi về những năm trước đó.\
+> Kỳ này mở phần ba của series, dựa trên phần sách *"Chu Ân Lai – khi Người rời khỏi Thánh đàn"* do Quyền Diên Xích viết. Kỳ 13 đã kể Chu Ân Lai mất ngày 8/1/1976; kỳ này lùi về những năm trước đó.\
 >  \
 > Phần sách mở bằng một lời dẫn của người viết. Từ chương 1, người kể xưng "tôi" là Hà Thụ Anh, được giới thiệu là người từng mấy chục năm làm việc bên cạnh Thủ tướng. Trong lời bạt bản tiếng Trung năm 1992, chính Quyền Diên Xích viết rằng Hà Thụ Anh là nhân vật hư cấu, dựng nên bằng cách gom hình ảnh và trải nghiệm của mấy chục người làm việc bên Chu, tiêu biểu là Hà Khiêm, Trương Thụ Nghênh, Lôi Anh Phu và Quách Anh Hội; quan điểm và lời bàn của nhân vật đều là của tác giả. Bản dịch tiếng Việt không có lời bạt này. Vì thế, những cảnh "tôi" có mặt trong sách là cảnh tác giả dựng.
 {: .notice--info .text-justify}
@@ -47,7 +47,7 @@ Bấy nhiêu chưa xong, Chu bị gọi về sở. Trước người hỏi cung,
 Con đường tới bàn đàm phán năm 1937 đi qua một trận phục kích giết gần nửa số người ngồi trên xe với Chu. Bài viết về trận này của chính quyền thành phố Diên An, đăng trên "The Paper" năm 2018, mở đầu bằng câu *"con đường ấy dẫn tới Tây An, cũng dẫn tới bàn đàm phán"*. Chuyến xe lăn bánh ngày 25/4/1937. Đó là một chiếc xe tải quân dụng mui trần, ra cửa Nam Diên An rồi theo con đường đất vàng men núi xuôi về Tây An.
 {: .text-justify}
 
-Chu lúc đó là Phó chủ tịch Quân ủy. Hôm trước, ông nói chuyện cả ngày với Mao. Việc của ông là tới Tây An gặp hai đại diện Quốc dân đảng là Cố Chúc Đồng và Trương Xung, rồi lên Lư Sơn bàn với Tưởng Giới Thạch chuyện Quốc - Cộng hợp tác chống Nhật; các vòng đàm phán trong năm đã kể ở [Kỳ 7](/dcstq-hop-tac-lan-hai). Trên xe có 25 người, gồm cảnh vệ, nhà báo, phiên dịch và lái xe. Phó quan Trần Hữu Tài mặc đồ Tây, đầu đội mũ dạ; còn Chu thì ngồi trong buồng lái.
+Chu lúc đó là Phó chủ tịch Quân ủy. Hôm trước, ông nói chuyện cả ngày với Mao. Việc của ông là tới Tây An gặp hai đại diện Quốc dân đảng là Cố Chúc Đồng và Trương Xung, rồi lên Lư Sơn bàn với Tưởng Giới Thạch chuyện Quốc - Cộng hợp tác chống Nhật; các vòng đàm phán trong năm đã kể ở [Kỳ 6](/dcstq-hop-tac-lan-hai). Trên xe có 25 người, gồm cảnh vệ, nhà báo, phiên dịch và lái xe. Phó quan Trần Hữu Tài mặc đồ Tây, đầu đội mũ dạ; còn Chu thì ngồi trong buồng lái.
 {: .text-justify}
 
 Toán phỉ hơn một trăm tên do Lý Thanh Ngũ cầm đầu đi suốt đêm vượt núi Long Bàn, phục sẵn ở đèo Lao Sơn thuộc huyện Cam Tuyền, Thiểm Tây. Chúng có tay trong ở thành Diên An là Phùng Trường Đấu. Khi chiếc xe qua đèo, trận phục kích giết 11 người trên xe. Bọn phỉ lục soát xác chết và chỉ tìm thấy danh thiếp trên người Trần Hữu Tài, thứ ông mang theo để lo việc liên lạc khi tới Tây An. Một tên biết chữ đọc ra ba chữ "Chu Ân Lai". Theo bài trên "The Paper", Lý Thanh Ngũ nghe xong thì mặt trắng bệch, nhảy dựng lên mà kêu:

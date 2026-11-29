@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 17: Uống thay"
+title: "Kỳ 15: Uống thay"
 permalink: /dcstq-uong-thay
 layout: single
 classes: wide

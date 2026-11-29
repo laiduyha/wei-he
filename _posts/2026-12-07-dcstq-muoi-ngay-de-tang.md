@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 24: Mười ngày để tang"
+title: "Kỳ 20: Mười ngày để tang"
 permalink: /dcstq-muoi-ngay-de-tang
 layout: single
 classes: wide
@@ -14,12 +14,12 @@ parent:
 Cổng Thiên An Môn vài ngày sau lễ truy điệu Mao Trạch Đông, tháng 9/1976 – Author: Karl-Heinz Wellmann, <a href="https://commons.wikimedia.org/wiki/File:China_1976-026_Beijing.jpg" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>
 </cite>
 
-> Kỳ 23 dừng ở lúc tim Mao Trạch Đông ngừng đập, mười phút sau nửa đêm 9/9/1976; kỳ này kể mười ngày tiếp theo, tới lễ truy điệu ở quảng trường Thiên An Môn.
+> Kỳ 19 dừng ở lúc tim Mao Trạch Đông ngừng đập, mười phút sau nửa đêm 9/9/1976; kỳ này kể mười ngày tiếp theo, tới lễ truy điệu ở quảng trường Thiên An Môn.
 {: .notice--info .text-justify}
 
 ## Buổi họp lúc rạng sáng
 
-Khi Mao vừa mất, Hoa Quốc Phong, Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng, lặng đi không nói nên lời. Trong những giờ đầu ấy, việc báo tin và gọi họp do Uông Đông Hưng đứng ra lo. Uông là Chánh văn phòng Trung ương, ủy viên Bộ Chính trị từ năm 1973, và là một trong bốn người trực bên giường bệnh mà Kỳ 23 đã kể. Ông cho người báo tin tới các ủy viên Bộ Chính trị và bảo họ họp ngay để bàn việc tiếp theo.
+Khi Mao vừa mất, Hoa Quốc Phong, Phó Chủ tịch thứ nhất Trung ương Đảng kiêm Thủ tướng, lặng đi không nói nên lời. Trong những giờ đầu ấy, việc báo tin và gọi họp do Uông Đông Hưng đứng ra lo. Uông là Chánh văn phòng Trung ương, ủy viên Bộ Chính trị từ năm 1973, và là một trong bốn người trực bên giường bệnh mà Kỳ 19 đã kể. Ông cho người báo tin tới các ủy viên Bộ Chính trị và bảo họ họp ngay để bàn việc tiếp theo.
 {: .text-justify}
 
 Cuộc họp diễn ra khi trời chưa sáng. Bộ Chính trị thảo luận rồi thông qua *Thư gửi toàn Đảng, toàn quân, nhân dân các dân tộc cả nước*, tức văn bản báo tin Mao Trạch Đông qua đời.
@@ -39,7 +39,7 @@ Về nguyên nhân cái chết, thư chỉ nói Mao mất vì bệnh trở nặn
 Theo bản tin Tân Hoa xã ra hôm sau, lúc thư được đọc trên đài, ở khắp nơi, từ thành phố tới nông thôn, từ biên giới tới bờ biển, người đi đường dừng lại đứng lặng và xe cộ ngừng chạy. Tin đến ngay sau Tết Trung thu, và ở Hồng Kông, dịp lễ năm đó kém vui.
 {: .text-justify}
 
-Trong ngày, Trung ương công bố danh sách Ban lễ tang. Trong ban có Hoa Quốc Phong, Vương Hồng Văn, Diệp Kiếm Anh, Trương Xuân Kiều, Giang Thanh, Diêu Văn Nguyên, Tống Khánh Linh cùng nhiều người khác. Cả bốn người mà Kỳ 14 và Kỳ 23 gọi là "nhóm bốn người" đều có tên trong ban, bên cạnh Hoa và Diệp.
+Trong ngày, Trung ương công bố danh sách Ban lễ tang. Trong ban có Hoa Quốc Phong, Vương Hồng Văn, Diệp Kiếm Anh, Trương Xuân Kiều, Giang Thanh, Diêu Văn Nguyên, Tống Khánh Linh cùng nhiều người khác. Cả bốn người mà Kỳ 13 và Kỳ 19 gọi là "nhóm bốn người" đều có tên trong ban, bên cạnh Hoa và Diệp.
 {: .text-justify}
 
 Lịch tang được công bố cùng lúc. Thi hài sẽ được quàn ở Đại lễ đường Nhân dân cho người tới viếng từ ngày 11 tới ngày 17/9, và lễ truy điệu cử hành ngày 18/9. Trung ương còn quyết không mời chính phủ, đảng anh em hay nhân sĩ nước ngoài cử đoàn sang dự tang. Sách cho đó là ý của Trương Xuân Kiều: ông viện tập quán trong nước, và nói rằng Chủ tịch vừa mất, việc trong nhà còn nhiều, không còn sức đâu mà đón khách.
@@ -71,7 +71,7 @@ Một cuộc cãi khác nổ ra quanh cái tên Đặng Tiểu Bình, trong mộ
 Theo lời thuật ấy, giữa cuộc họp, Giang Thanh bất ngờ nêu ba điều. Điều thứ nhất là khai trừ Đặng Tiểu Bình khỏi Đảng. Điều thứ hai nhắm vào Hoa Quốc Phong: bà cho rằng Hoa phê Lâm phê Khổng không tích cực, phê Đặng càng không tích cực, và lãnh đạo Trung ương không đắc lực. Điều thứ ba là tạm thời vẫn đoàn kết quanh Hoa.
 {: .text-justify}
 
-Hai điều đầu đều xoay quanh Đặng. Như Kỳ 14 đã kể, hồi tháng 4 Đặng mất mọi chức vụ nhưng được giữ lại đảng tịch theo đề nghị của Mao. Cuộc phê Đặng mà Giang nhắc tới là cuộc vận động Trung ương mở từ cuối năm 1975 dưới tên "phản kích luồng gió hữu khuynh lật án", như Kỳ 23 đã kể.
+Hai điều đầu đều xoay quanh Đặng. Như Kỳ 13 đã kể, hồi tháng 4 Đặng mất mọi chức vụ nhưng được giữ lại đảng tịch theo đề nghị của Mao. Cuộc phê Đặng mà Giang nhắc tới là cuộc vận động Trung ương mở từ cuối năm 1975 dưới tên "phản kích luồng gió hữu khuynh lật án", như Kỳ 19 đã kể.
 {: .text-justify}
 
 Diệp Kiếm Anh, Phó Chủ tịch Trung ương Đảng, năm đó 79 tuổi, lên tiếng ngay và dựa vào chính lời Mao. Ông không đồng ý điều thứ nhất, vì không khai trừ đảng tịch Đặng là ý của Chủ tịch. Chủ tịch đã nói giữ đảng tịch để xem về sau, nay Chủ tịch vừa mất mà lật lại thì không được.
@@ -106,13 +106,13 @@ Vương Chấn là người Lưu Dương, Hồ Nam, đồng hương với Mao. T
 Sách kể rằng ngay ngày 9/9, khi Diệp họp xong, Vương Chấn đã cùng Nhiếp Vinh Trăn, một nguyên soái từng cùng Diệp dạy ở Hoàng Phố và cùng dự khởi nghĩa Quảng Châu, chờ Diệp ở trụ sở Quân ủy. Vương giục Diệp ra tay bằng bốn chữ *"binh quý thần tốc"*, việc binh cốt ở nhanh.
 {: .text-justify}
 
-Tối 10/9, một ngày sau khi tin được phát, Trì Quần, người phụ trách Đại học Thanh Hoa mà Kỳ 23 đã nhắc tới, nói chuyện ở trường. Ông nói rằng phải chuẩn bị cho *"cuộc đấu tranh gay gắt hơn"*, phải có *"năm không sợ"*, và ra lệnh cho dân quân sẵn sàng chờ điều động. Hùng Hướng Huy gọi điện báo ngay cho Diệp, và Diệp đáp:
+Tối 10/9, một ngày sau khi tin được phát, Trì Quần, người phụ trách Đại học Thanh Hoa mà Kỳ 19 đã nhắc tới, nói chuyện ở trường. Ông nói rằng phải chuẩn bị cho *"cuộc đấu tranh gay gắt hơn"*, phải có *"năm không sợ"*, và ra lệnh cho dân quân sẵn sàng chờ điều động. Hùng Hướng Huy gọi điện báo ngay cho Diệp, và Diệp đáp:
 {: .text-justify}
 
 > Đây là một tín hiệu. Họ sắp ra tay.
 {: .notice .text-justify}
 
-Người đứng giữa xuất hiện vào hôm sau. Theo quyển 8 bộ *Lịch sử nước Cộng hòa Nhân dân Trung Hoa* của Sử Vân và Lý Đan Tuệ, ngay từ đầu những ngày lo tang Hoa Quốc Phong đã tính tới việc giải quyết nhóm bốn người. Ngày 11/9, Hoa nói thật lòng với Lý Tiên Niệm và nhờ Lý đứng giữa liên lạc. Lý là ủy viên Bộ Chính trị kiêm Phó Thủ tướng; Kỳ 23 đã nhắc ông là một trong hai người nghe Mao nói về lá thư từ Thanh Hoa năm 1975. Qua Lý, Hoa thống nhất được ý với Diệp Kiếm Anh.
+Người đứng giữa xuất hiện vào hôm sau. Theo quyển 8 bộ *Lịch sử nước Cộng hòa Nhân dân Trung Hoa* của Sử Vân và Lý Đan Tuệ, ngay từ đầu những ngày lo tang Hoa Quốc Phong đã tính tới việc giải quyết nhóm bốn người. Ngày 11/9, Hoa nói thật lòng với Lý Tiên Niệm và nhờ Lý đứng giữa liên lạc. Lý là ủy viên Bộ Chính trị kiêm Phó Thủ tướng; Kỳ 19 đã nhắc ông là một trong hai người nghe Mao nói về lá thư từ Thanh Hoa năm 1975. Qua Lý, Hoa thống nhất được ý với Diệp Kiếm Anh.
 {: .text-justify}
 
 Ủng hộ Hoa còn có Uông Đông Hưng, Trần Tích Liên và Ngô Đức, người phụ trách Thành ủy và Bộ Tư lệnh Vệ binh Bắc Kinh. Phía Giang Thanh, theo cách Trung ương kể về sau, thì bảo các tỉnh có việc lớn phải báo cáo cho họ.

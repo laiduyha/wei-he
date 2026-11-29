@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 8: Mây mù vần vũ"
+title: "Kỳ 7: Mây mù vần vũ"
 permalink: /dcstq-may-mu-van-vu
 layout: single
 classes: wide
@@ -17,7 +17,7 @@ parent:
 Tiếng súng Lư Câu Kiều đã đẩy Quốc dân đảng và Trung Cộng vào chung một chiến hào. Nhưng "chung chiến hào" không có nghĩa là chung một ván cờ. Suốt tám năm kháng Nhật, dưới lớp khói súng chống ngoại xâm, hai kỳ thủ vẫn lặng lẽ đi những nước cờ của riêng mình – và có lúc, mây mù vần vũ đến mức tưởng chừng cuộc hợp tác đổ vỡ ngay giữa cơn quốc nạn.
 {: .text-justify}
 
-Cuối tháng 8/1937, ở Lạc Xuyên, Trung Cộng đã định cách mình đi trong cuộc hợp tác ấy, như [Kỳ 7](/dcstq-hop-tac-lan-hai) đã kể: đổi mũ, nhưng vẫn là Cộng sản.
+Cuối tháng 8/1937, ở Lạc Xuyên, Trung Cộng đã định cách mình đi trong cuộc hợp tác ấy, như [Kỳ 6](/dcstq-hop-tac-lan-hai) đã kể: đổi mũ, nhưng vẫn là Cộng sản.
 {: .text-justify}
 
 > Năm 1937 khép lại với một sự kiện nhỏ trong đời tư nhưng về sau sẽ trở thành chuyện lớn của cả nước: Lam Bình – tức Giang Thanh – hướng về "đất thánh" Diên An, để rồi trở thành đệ nhất phu nhân, nắm quyền bính một thời.

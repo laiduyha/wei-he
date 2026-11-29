@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 10: Mèo vàng hay mèo đen"
+title: "Kỳ 9: Mèo vàng hay mèo đen"
 permalink: /dcstq-meo-vang-meo-den
 layout: single
 classes: wide

@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 12: Mao mời quân sư"
+title: "Kỳ 11: Mao mời quân sư"
 permalink: /dcstq-mao-moi-quan-su
 layout: single
 classes: wide

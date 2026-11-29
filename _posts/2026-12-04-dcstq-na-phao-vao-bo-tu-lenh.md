@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 11: Nã pháo vào Bộ Tư lệnh"
+title: "Kỳ 10: Nã pháo vào Bộ Tư lệnh"
 permalink: /dcstq-na-phao-vao-bo-tu-lenh
 layout: single
 classes: wide

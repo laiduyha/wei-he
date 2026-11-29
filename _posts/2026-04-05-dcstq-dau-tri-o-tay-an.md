@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 6: Đấu trí ở Tây An"
+title: "Kỳ 5: Đấu trí ở Tây An"
 permalink: /dcstq-dau-tri-o-tay-an
 layout: single
 classes: wide
@@ -9,7 +9,7 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-> [Kỳ 5](/dcstq-nuoc-co-mat-su) kể những cuộc mật đàm suốt năm 1936 giữa Trung Cộng với Trương Học Lương và Dương Hổ Thành, hai người cầm quân của Tưởng Giới Thạch ở Tây Bắc. Từ ngày 1/9/1936, khẩu hiệu của Trung Cộng đổi từ "kháng Nhật phản Tưởng" thành "bức Tưởng kháng Nhật": không chống Tưởng nữa, mà ép Tưởng chống Nhật.\
+> [Kỳ 4](/dcstq-nuoc-co-mat-su) kể những cuộc mật đàm suốt năm 1936 giữa Trung Cộng với Trương Học Lương và Dương Hổ Thành, hai người cầm quân của Tưởng Giới Thạch ở Tây Bắc. Từ ngày 1/9/1936, khẩu hiệu của Trung Cộng đổi từ "kháng Nhật phản Tưởng" thành "bức Tưởng kháng Nhật": không chống Tưởng nữa, mà ép Tưởng chống Nhật.\
 >  \
 > Kỳ này kể hai tháng cuối năm 1936, từ lúc Tưởng tới Tây An cho tới khi ông về Nam Kinh, và phiên tòa xử Trương Học Lương ngày cuối năm. Ở giữa là một đêm hai viên tướng dưới quyền bắt chính người chỉ huy mình, và mười bốn ngày bốn nơi – Tây An, Bảo An, Nam Kinh, Mạc Tư Khoa – mặc cả xem nên làm gì với người bị bắt.
 {: .notice--info .text-justify}

@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 7: Hợp tác lần hai – Tưởng Giới Thạch diễn kịch"
+title: "Kỳ 6: Hợp tác lần hai – Tưởng Giới Thạch diễn kịch"
 permalink: /dcstq-hop-tac-lan-hai
 layout: single
 classes: wide
@@ -9,7 +9,7 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-> [Kỳ 6](/dcstq-dau-tri-o-tay-an) kết ở Nam Kinh. Tưởng Giới Thạch được thả sau mười bốn ngày bị giữ ở Tây An, và Trương Học Lương, người đã bắt ông, đi cùng ông về. Ngày 31/12/1936, Trương bị tòa án binh xử mười năm tù, được ân xá ngay chiều hôm ấy, rồi bị giao cho quân đội quản thúc.\
+> [Kỳ 5](/dcstq-dau-tri-o-tay-an) kết ở Nam Kinh. Tưởng Giới Thạch được thả sau mười bốn ngày bị giữ ở Tây An, và Trương Học Lương, người đã bắt ông, đi cùng ông về. Ngày 31/12/1936, Trương bị tòa án binh xử mười năm tù, được ân xá ngay chiều hôm ấy, rồi bị giao cho quân đội quản thúc.\
 >  \
 > Kỳ này kể mười tháng tiếp theo, từ cuối năm 1936 tới tháng 10/1937. Trong mười tháng ấy thế trận Tây An bị tháo dỡ, Quốc dân đảng và Trung Cộng mặc cả với nhau từng sư đoàn, và quân Nhật nổ súng ở Lư Câu Kiều. Tới mùa thu, Hồng quân đã mang một cái tên khác, trong quân đội của Tưởng.
 {: .notice--info .text-justify}
@@ -109,7 +109,7 @@ Mười giờ đêm 7/7/1937, quân Nhật gây hấn ở Lư Câu Kiều, cây 
 > Cố thủ không lùi, động viên toàn lực, chuẩn bị phản công.
 {: .notice--warning .text-justify}
 
-Bức điện sáu năm trước, cũng gửi cho một viên tướng đang giữ đất phương bắc trước quân Nhật, đã dặn điều ngược lại: không được đề kháng, tránh mọi xung đột. Sáu tháng trước, ở phiên tòa kể trong [Kỳ 6](/dcstq-dau-tri-o-tay-an), Trương đã rút bức điện ấy từ túi áo ra đọc.
+Bức điện sáu năm trước, cũng gửi cho một viên tướng đang giữ đất phương bắc trước quân Nhật, đã dặn điều ngược lại: không được đề kháng, tránh mọi xung đột. Sáu tháng trước, ở phiên tòa kể trong [Kỳ 5](/dcstq-dau-tri-o-tay-an), Trương đã rút bức điện ấy từ túi áo ra đọc.
 {: .text-justify}
 
 Mao ra thông điệp kêu gọi toàn dân kháng chiến, với ba tiếng hô *"Bình Tân nguy cấp! Hoa Bắc nguy cấp! Dân tộc Trung Hoa nguy cấp!"*. Bình Tân là Bắc Bình và Thiên Tân. Ông cũng điện khẩn lên Lư Sơn cho Tưởng:

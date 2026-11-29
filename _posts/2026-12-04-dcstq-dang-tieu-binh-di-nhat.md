@@ -14,7 +14,7 @@ parent:
 <a href="https://commons.wikimedia.org/wiki/File:Takeo_Fukuda_and_Deng_Xiaoping_19781025.jpg" target="_blank">Đặng Tiểu Bình và Fukuda Takeo, Tokyo, 25/10/1978</a>, ảnh: Bộ Ngoại giao Nhật Bản, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank">CC BY 4.0</a>, đã thu nhỏ
 </cite>
 
-Mùa thu năm 1978, Đặng Tiểu Bình, lúc đó là Phó thủ tướng Quốc vụ viện, đi liền hai chuyến ra nước ngoài. Chuyến thứ nhất sang Nhật tám ngày, qua Tokyo, Kyoto, Nara và Osaka, với một buổi họp báo và ba nhà máy. Về nước chưa được bao lâu, tháng sau ông lại lên đường đi Thái Lan, Malaysia, rồi dừng chân cuối ở Singapore. Cả hai chuyến đều diễn ra trước Hội nghị Trung ương 3 khóa 11, kỳ họp mà [Kỳ 14](/dcstq-lan-thu-ba-tro-lai) đã kể.
+Mùa thu năm 1978, Đặng Tiểu Bình, lúc đó là Phó thủ tướng Quốc vụ viện, đi liền hai chuyến ra nước ngoài. Chuyến thứ nhất sang Nhật tám ngày, qua Tokyo, Kyoto, Nara và Osaka, với một buổi họp báo và ba nhà máy. Về nước chưa được bao lâu, tháng sau ông lại lên đường đi Thái Lan, Malaysia, rồi dừng chân cuối ở Singapore. Cả hai chuyến đều diễn ra trước Hội nghị Trung ương 3 khóa 11, kỳ họp mà [Kỳ 13](/dcstq-lan-thu-ba-tro-lai) đã kể.
 {: .text-justify}
 
 ## Lễ nghi ở Tokyo, rồi nhà máy đầu tiên

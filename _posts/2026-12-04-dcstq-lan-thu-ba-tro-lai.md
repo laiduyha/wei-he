@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 14: Lần thứ ba trở lại"
+title: "Kỳ 13: Lần thứ ba trở lại"
 permalink: /dcstq-lan-thu-ba-tro-lai
 layout: single
 classes: wide

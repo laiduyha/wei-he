@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 22: Lần cuối"
+title: "Kỳ 18: Lần cuối"
 permalink: /dcstq-lan-cuoi
 layout: single
 classes: wide

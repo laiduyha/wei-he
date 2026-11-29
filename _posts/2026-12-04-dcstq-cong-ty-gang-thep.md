@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 13: Công ty gang thép"
+title: "Kỳ 12: Công ty gang thép"
 permalink: /dcstq-cong-ty-gang-thep
 layout: single
 classes: wide

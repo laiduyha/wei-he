@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 19: Tây Hoa sảnh"
+title: "Kỳ 17: Tây Hoa sảnh"
 permalink: /dcstq-tay-hoa-sanh
 layout: single
 classes: wide

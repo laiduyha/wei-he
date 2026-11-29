@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 25: Phương châm đã định"
+title: "Kỳ 21: Phương châm đã định"
 permalink: /dcstq-phuong-cham-da-dinh
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 Phố phường treo băng rôn tang Mao Trạch Đông, người đi đường đeo băng đen, tháng 9/1976 – Author: Karl-Heinz Wellmann, <a href="https://commons.wikimedia.org/wiki/File:China_1976-070_Mourning_for_Mao.jpg" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>
 </cite>
 
-> Kỳ 24 kể mười ngày tang lễ, từ rạng sáng 9/9/1976 tới lễ truy điệu chiều 18/9. Kỳ này quay lại rạng sáng 9/9 để kể những việc diễn ra cùng lúc ở một phía khác: giấy tờ Mao để lại, những thông báo gửi xuống các tỉnh, và một bài xã luận.
+> Kỳ 20 kể mười ngày tang lễ, từ rạng sáng 9/9/1976 tới lễ truy điệu chiều 18/9. Kỳ này quay lại rạng sáng 9/9 để kể những việc diễn ra cùng lúc ở một phía khác: giấy tờ Mao để lại, những thông báo gửi xuống các tỉnh, và một bài xã luận.
 {: .notice--info .text-justify}
 
 ## Chiếc chìa khóa két

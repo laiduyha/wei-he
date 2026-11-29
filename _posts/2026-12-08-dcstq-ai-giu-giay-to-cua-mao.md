@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 26: Ai giữ giấy tờ của Mao"
+title: "Kỳ 22: Ai giữ giấy tờ của Mao"
 permalink: /dcstq-ai-giu-giay-to-cua-mao
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 Bến Thượng Hải và sông Hoàng Phố, tháng 9/1976 – Author: Karl-Heinz Wellmann, <a href="https://commons.wikimedia.org/wiki/File:China_1976-033_Shanghai.jpg" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>
 </cite>
 
-> Kỳ 24 dừng ở lễ truy điệu Mao Trạch Đông chiều 18/9/1976, Kỳ 25 quay lại kể bài xã luận ngày 16/9 với câu "Làm theo phương châm đã định". Kỳ này đi tiếp từ sau lễ tới ngày 20/9, có đoạn lùi về ngày 17/9 và xa hơn nữa.
+> Kỳ 20 dừng ở lễ truy điệu Mao Trạch Đông chiều 18/9/1976, Kỳ 21 quay lại kể bài xã luận ngày 16/9 với câu "Làm theo phương châm đã định". Kỳ này đi tiếp từ sau lễ tới ngày 20/9, có đoạn lùi về ngày 17/9 và xa hơn nữa.
 {: .notice--info .text-justify}
 
 ## Bàn họp và mặt báo
@@ -22,7 +22,7 @@ Bến Thượng Hải và sông Hoàng Phố, tháng 9/1976 – Author: Karl-Hei
 Ngày trước lễ truy điệu, ở Bắc Kinh có hai chuyện cùng chạy: giấy tờ Mao để lại được đưa lên bàn họp, còn một câu được gọi là lời Mao dặn thì được đưa lên mặt báo. Chuyện thứ nhất diễn ra chiều 17/9 ở phòng Tân Cương trong Đại lễ đường Nhân dân, nơi Thường vụ Bộ Chính trị họp mở rộng, tức có thêm người ngoài Thường vụ cùng dự. Cuộc họp bàn hai việc: bản thảo của Mao sẽ xử lý ra sao, và Mao Viễn Tân có phải trở về Liêu Ninh hay không. Nhóm bốn người cãi nhau với Hoa Quốc Phong và Diệp Kiếm Anh. Trang Wikipedia tiếng Trung ghi cuộc họp chỉ chừng ấy, không chép lời ai, không nói họp xong thì quyết điều gì.
 {: .text-justify}
 
-Hai việc nằm chung một chương trình họp vì cùng xoay quanh những thứ Mao để lại. Mao Viễn Tân vốn là Phó bí thư Tỉnh ủy Liêu Ninh từ năm 1971, từng là Chính ủy Quân khu Thẩm Dương, và trong những tháng cuối là người liên lạc của Mao, như Kỳ 23 đã kể. Sau khi Mao mất, Giang Thanh muốn ông ở lại Bắc Kinh. Chuyện ông đi hay ở chưa xong ở phòng Tân Cương; phải tới một cuộc họp cuối tháng mới có lời giải.
+Hai việc nằm chung một chương trình họp vì cùng xoay quanh những thứ Mao để lại. Mao Viễn Tân vốn là Phó bí thư Tỉnh ủy Liêu Ninh từ năm 1971, từng là Chính ủy Quân khu Thẩm Dương, và trong những tháng cuối là người liên lạc của Mao, như Kỳ 19 đã kể. Sau khi Mao mất, Giang Thanh muốn ông ở lại Bắc Kinh. Chuyện ông đi hay ở chưa xong ở phòng Tân Cương; phải tới một cuộc họp cuối tháng mới có lời giải.
 {: .text-justify}
 
 Về giấy tờ, sách kể một cuộc gặp riêng trong tuần tang lễ, không ghi ngày. Giang tới văn phòng Hoa. Hoa vừa nói ông sẽ không làm điều gì phụ lòng Chủ tịch thì bà cắt ngang: *"Thôi đủ rồi những lời tốt đẹp, Chủ tịch không còn nữa. Vấn đề mấu chốt bây giờ là thái độ với người sống!"* Rồi bà nói bà làm thư ký cho Mao nhiều năm, hiểu tư tưởng của ông hơn ai hết, nên hồ sơ, văn kiện, bài viết, chỉ thị Mao để lại tốt nhất phải giao cho bà bảo quản, chỉnh lý. Bà viện chuyện Tống Khánh Linh từng lo di cảo của Tôn Trung Sơn, và Krupskaia lo di cảo của Lênin. Hoa đáp rằng di cảo của Mao là tài sản chung của toàn Đảng, toàn dân, sau này sẽ giao cho tập thể Trung ương chỉnh lý; còn lúc này đang để tang, đợi truy điệu xong hãy bàn. Ông thêm rằng nếu đa số Bộ Chính trị đồng ý giao việc đó cho Giang thì ông sẽ phục tùng. Cảnh này chỉ có trong lời kể của chính tác giả sách.
@@ -97,7 +97,7 @@ Một ngày sau lễ truy điệu, Diêu Văn Nguyên và Giang Thanh mỗi ngư
 > Các anh xử lý những bài nói, lời bày tỏ quan trọng của các tỉnh thành ở lễ truy điệu, đừng sợ lặp, cái gì quan trọng thì đưa hết vào, ví dụ "Làm theo phương châm đã định". Chỗ nào có câu này đều phải trích vào tin, chỗ nào không có thì phải có lời tương tự… Còn "ba nên, ba đừng", tin nào có nhắc thì giữ, không có thì thôi.
 {: .notice .text-justify}
 
-*"Ba nên, ba đừng"* là ba cặp câu: nên theo chủ nghĩa Mác - Lênin, đừng theo chủ nghĩa xét lại; nên đoàn kết, đừng chia rẽ; nên quang minh chính đại, đừng mưu mô quỷ kế. Mao nói ba cặp câu đó ở cuộc họp Bộ Chính trị ngày 3/5/1975, lần ông phê bốn người và dặn họ đừng làm "bè bốn người", như Kỳ 13 đã kể. Hoa Quốc Phong đọc lại chúng trong điếu văn ở lễ truy điệu, một ngày trước cuộc gọi của Diêu. Bản điếu văn in trên "Nhân Dân nhật báo" thì không có câu "Làm theo phương châm đã định".
+*"Ba nên, ba đừng"* là ba cặp câu: nên theo chủ nghĩa Mác - Lênin, đừng theo chủ nghĩa xét lại; nên đoàn kết, đừng chia rẽ; nên quang minh chính đại, đừng mưu mô quỷ kế. Mao nói ba cặp câu đó ở cuộc họp Bộ Chính trị ngày 3/5/1975, lần ông phê bốn người và dặn họ đừng làm "bè bốn người", như Kỳ 12 đã kể. Hoa Quốc Phong đọc lại chúng trong điếu văn ở lễ truy điệu, một ngày trước cuộc gọi của Diêu. Bản điếu văn in trên "Nhân Dân nhật báo" thì không có câu "Làm theo phương châm đã định".
 {: .text-justify}
 
 Cuộc gọi thứ hai đi từ Giang Thanh tới Hoa Quốc Phong. Bà đòi họp khẩn Thường vụ Bộ Chính trị để bàn một "vấn đề lớn" do bà nêu. Bà đòi cho chính bà và Diêu Văn Nguyên dự, dù Diêu không ở Thường vụ, cho cả Mao Viễn Tân, người chưa phải ủy viên Trung ương. Riêng Phó Chủ tịch Diệp Kiếm Anh, một trong hai người đã cãi với nhóm bốn người ở phòng Tân Cương, thì bà không cho dự. Chuyện cuộc gọi do Tiết Khánh Siêu kể trong cuốn *Chứng kiến của lịch sử: "Văn cách" kết thúc*, và chỉ có nguồn này kể. Ông chép lại đoạn hỏi đáp:

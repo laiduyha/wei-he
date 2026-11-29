@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 27: Giải quyết bằng cách nào"
+title: "Kỳ 23: Giải quyết bằng cách nào"
 permalink: /dcstq-giai-quyet-bang-cach-nao
 layout: single
 classes: wide
@@ -14,7 +14,7 @@ parent:
 Đường Trường An nhìn từ khách sạn Bắc Kinh, tháng 9/1976 – Author: Karl-Heinz Wellmann, <a href="https://commons.wikimedia.org/wiki/File:China_1976-023_Beijing.jpg" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>
 </cite>
 
-> Kỳ 26 kể phía Giang Thanh và nhóm bốn người, tới ngày 20/9/1976. Kỳ này lùi về 12/9 để kể phía bên kia trong cùng những ngày ấy: Hoa Quốc Phong, Diệp Kiếm Anh, Lý Tiên Niệm và Uông Đông Hưng.
+> Kỳ 22 kể phía Giang Thanh và nhóm bốn người, tới ngày 20/9/1976. Kỳ này lùi về 12/9 để kể phía bên kia trong cùng những ngày ấy: Hoa Quốc Phong, Diệp Kiếm Anh, Lý Tiên Niệm và Uông Đông Hưng.
 {: .notice--info .text-justify}
 
 Ba ngày sau khi Mao Trạch Đông mất, Diệp Kiếm Anh tới Đại lễ đường nhân dân viếng và túc trực bên linh cữu. Giờ nghỉ buổi sáng, ông sang phòng Phúc Kiến ngồi với Uông Đông Hưng. Người kể lại cuộc nói chuyện này là Vũ Kiện Hoa, khi ấy là Phó Cục trưởng Cục Cảnh vệ Trung ương, người dưới quyền trực tiếp của Uông. Ông không ngồi trong phòng; mỗi lần nói chuyện với Hoa hay Diệp xong, Uông về đều báo lại cho ông và Lý Hâm. Vũ Kiện Hoa đếm được bốn lần hai người nói chuyện kín trong gần một tháng, và buổi ở phòng Phúc Kiến là lần đầu. Theo ông, hai người đều thấy tình hình đã nghiêm trọng, và Diệp nói bằng chữ của nhà binh:
@@ -23,7 +23,7 @@ Ba ngày sau khi Mao Trạch Đông mất, Diệp Kiếm Anh tới Đại lễ �
 > Hiện giờ hai bên đều đang bắn thăm dò, chọn chỗ đột phá, tìm thời cơ.
 {: .notice .text-justify}
 
-Bắn thăm dò là lối nhà binh nổ súng để buộc đối phương lộ hỏa điểm. Bên kia là Giang Thanh, Vương Hồng Văn, Trương Xuân Kiều và Diêu Văn Nguyên, bốn người mà Mao lúc còn sống đã phê nhiều lần. Phía Hoa cũng có bốn người, mỗi người đứng một chỗ. Hoa Quốc Phong là Phó Chủ tịch thứ nhất kiêm Thủ tướng. Uông Đông Hưng giữ đơn vị 8341. Diệp Kiếm Anh, theo Văn kiện số 1 của Trung ương, đã thôi chủ trì công việc Quân ủy. Lý Tiên Niệm là người Hoa đã tìm bàn chuyện ngay ngày 11/9, như Kỳ 24 đã kể. Phần lớn những gì phía Hoa, Diệp, Lý, Uông làm trong hai tuần sau đó chỉ còn lại trong hồi ức, và các hồi ức vênh nhau về ngày, về ai nói câu nào. Năm 2014, Hàn Cương đặt các hồi ức cạnh nhau trong một bài nghiên cứu đăng trên "Nhân dân võng" và chỉ ra từng chỗ vênh.
+Bắn thăm dò là lối nhà binh nổ súng để buộc đối phương lộ hỏa điểm. Bên kia là Giang Thanh, Vương Hồng Văn, Trương Xuân Kiều và Diêu Văn Nguyên, bốn người mà Mao lúc còn sống đã phê nhiều lần. Phía Hoa cũng có bốn người, mỗi người đứng một chỗ. Hoa Quốc Phong là Phó Chủ tịch thứ nhất kiêm Thủ tướng. Uông Đông Hưng giữ đơn vị 8341. Diệp Kiếm Anh, theo Văn kiện số 1 của Trung ương, đã thôi chủ trì công việc Quân ủy. Lý Tiên Niệm là người Hoa đã tìm bàn chuyện ngay ngày 11/9, như Kỳ 20 đã kể. Phần lớn những gì phía Hoa, Diệp, Lý, Uông làm trong hai tuần sau đó chỉ còn lại trong hồi ức, và các hồi ức vênh nhau về ngày, về ai nói câu nào. Năm 2014, Hàn Cương đặt các hồi ức cạnh nhau trong một bài nghiên cứu đăng trên "Nhân dân võng" và chỉ ra từng chỗ vênh.
 {: .text-justify}
 
 ## Chữ "giải quyết"
@@ -34,7 +34,7 @@ Kể lùi về hai năm cuối đời, Mao phê bốn người nhiều lần, kh
 Tháng 11/1974, Giang Thanh viết thư cho Mao, và Mao phê ngay trên thư, dặn bà đừng đứng ra lập nội các, làm ông chủ sau màn. Hơn một tháng sau, ở Trường Sa, ông dặn riêng Vương Hồng Văn đừng làm nhóm bốn người, đừng kéo bè phái.
 {: .text-justify}
 
-Sang đầu năm 1975, Mao nói một câu mà báo cáo chính trị đọc ở Đại hội 11 năm 1977 về sau dẫn lại: *"Tôi chết rồi, bà ấy sẽ gây chuyện."* Lần ông nói rõ nhất là ở cuộc họp Bộ Chính trị ngày 3/5/1975, cuộc họp mà Kỳ 26 đã nhắc. Mao trách thẳng: *"Đừng làm nhóm bốn người, các người đừng làm nữa, sao vẫn cứ làm thế?"* Theo Đặng Dung, con gái Đặng Tiểu Bình, ông nói tiếp:
+Sang đầu năm 1975, Mao nói một câu mà báo cáo chính trị đọc ở Đại hội 11 năm 1977 về sau dẫn lại: *"Tôi chết rồi, bà ấy sẽ gây chuyện."* Lần ông nói rõ nhất là ở cuộc họp Bộ Chính trị ngày 3/5/1975, cuộc họp mà Kỳ 22 đã nhắc. Mao trách thẳng: *"Đừng làm nhóm bốn người, các người đừng làm nữa, sao vẫn cứ làm thế?"* Theo Đặng Dung, con gái Đặng Tiểu Bình, ông nói tiếp:
 {: .text-justify}
 
 > Tôi thấy vấn đề không lớn, đừng chuyện bé xé ra to, nhưng có vấn đề thì phải nói cho rõ. Nửa đầu năm không giải quyết được thì nửa cuối năm giải quyết; năm nay không được thì sang năm; sang năm không được thì năm sau nữa.
@@ -58,7 +58,7 @@ Muldoon về rồi, Mao giữ Hoa lại bàn tình hình trong nước. Nguồn 
 > Đồng chí làm việc, tôi yên tâm.
 {: .notice--warning .text-justify}
 
-Người đầu tiên được xem ba mảnh giấy là Kiều Quán Hoa, Bộ trưởng Ngoại giao. Ông chờ Hoa ở Đại lễ đường nhân dân, và Hoa đưa giấy cho ông xem. Câu đầu trong ba câu đã được nhắc ở Kỳ 25.
+Người đầu tiên được xem ba mảnh giấy là Kiều Quán Hoa, Bộ trưởng Ngoại giao. Ông chờ Hoa ở Đại lễ đường nhân dân, và Hoa đưa giấy cho ông xem. Câu đầu trong ba câu đã được nhắc ở Kỳ 21.
 {: .text-justify}
 
 ## Ba người không ngồi chung
@@ -133,7 +133,7 @@ Cùng những ngày đó, Diệp tự liên lạc với các tướng già. Tạ
 Cách làm được chốt giữa ba người, trong một buổi tối, sau một buổi chiếu phim. Tối 26/9, phim chiếu xong ở lễ đường nhỏ của Quốc vụ viện, Hoa giữ Lý Tiên Niệm và Ngô Đức lại để bàn. Hoa nhớ là tối 26; Ngô Đức nhớ là tối 26 hoặc 27. Theo Hàn Cương, người đối chiếu hồi ức của Hoa, *Ngô Đức khẩu thuật* và *Lý Tiên Niệm truyện*, Hoa đưa ra cách "cách ly thẩm tra" và hỏi ý hai người. Hoa nhớ rằng Lý và Ngô Đức lập tức ủng hộ; các bản khác kể dài hơn.
 {: .text-justify}
 
-Theo các bản dài hơn, Ngô Đức nêu ra hai hình thức, một là bắt, hai là họp rồi bỏ phiếu bãi miễn, và có lúc ông đề nghị họp để giải quyết. Lý Tiên Niệm cho là không ổn. Ông phản đối việc họp bỏ phiếu, và nhắc lại chuyện năm xưa Khrushchev thanh trừng Molotov và Malenkov ở Liên Xô. Cái tên Khrushchev đã hiện ra một lần ở Kỳ 26, khi theo lời sách Trương Xuân Kiều gọi về Thượng Hải, nói Khrushchev sẽ lên ngôi ở Liên Xô. Ai nói câu nào trong ba người là theo hồi ức, và các bản không khớp nhau hoàn toàn.
+Theo các bản dài hơn, Ngô Đức nêu ra hai hình thức, một là bắt, hai là họp rồi bỏ phiếu bãi miễn, và có lúc ông đề nghị họp để giải quyết. Lý Tiên Niệm cho là không ổn. Ông phản đối việc họp bỏ phiếu, và nhắc lại chuyện năm xưa Khrushchev thanh trừng Molotov và Malenkov ở Liên Xô. Cái tên Khrushchev đã hiện ra một lần ở Kỳ 22, khi theo lời sách Trương Xuân Kiều gọi về Thượng Hải, nói Khrushchev sẽ lên ngôi ở Liên Xô. Ai nói câu nào trong ba người là theo hồi ức, và các bản không khớp nhau hoàn toàn.
 {: .text-justify}
 
 Cả ba cùng điểm lại thành phần Ban Chấp hành Trung ương lúc bấy giờ. Theo *Ngô Đức khẩu thuật*, họ thấy ở Đại hội 10, tháng 8/1973, nhóm bốn người đã đưa nhiều người phe mình và người phái tạo phản vào Trung ương, nên nếu họp hội nghị Trung ương mà bỏ phiếu thì phải đánh liều. Ở Bộ Chính trị thì họ chắc được đa số phiếu; ở hội nghị Trung ương thì không chắc. Đi theo trình tự bình thường của đấu tranh trong Đảng thì không hạ được bốn người. Họ quyết làm theo lối bắt trước, báo sau: xử xong bốn người rồi mới họp Bộ Chính trị để thông qua.

@@ -1,5 +1,5 @@
 ---
-title: "Kỳ 4: Vạn lý Trường chinh"
+title: "Kỳ 3: Vạn lý Trường chinh"
 permalink: /dcstq-van-ly-truong-chinh
 layout: single
 classes: wide
