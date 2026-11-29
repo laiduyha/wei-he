@@ -2,6 +2,9 @@
 title: 潮汐《不谓侠》- Triều Tịch《Bất Vị Hiệp》
 layout: single
 classes: wide
+parent:
+  label: Đường của đạo
+  url: duong-cua-dao
 tags:
   - tho-van
 ---

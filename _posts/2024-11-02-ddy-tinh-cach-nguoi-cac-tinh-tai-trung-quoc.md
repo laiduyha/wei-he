@@ -7,6 +7,9 @@ toc: true
 toc_label: Danh sách
 toc_icon: map
 toc_sticky: true
+parent:
+  label: Đường của đạo
+  url: duong-cua-dao
 ---
 
 > Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 20 (2000-2020) khi Trung Quốc bắt đầu mở cửa và phát triển vượt bậc .\
