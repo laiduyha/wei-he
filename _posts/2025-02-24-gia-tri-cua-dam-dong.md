@@ -10,128 +10,59 @@ parent:
   url: dam-dong
 ---
 
-![alt]({{ 'assets/images/extraordinary-popular-delusions-and-the-madness-of-crowds.jpg' | absolute_url}})
+![Flora's Wagon of Fools]({{ 'assets/images/hendrik-pot-flora-wagon-of-fools.jpeg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.kobo.com/au/en/ebook/extraordinary-popular-delusions-and-the-madness-of-crowds-10">
-Charles Mackay《Extraordinary Popular Delusions and the Madness of Crowds》- Charles Mackay《Những ảo tưởng phi lý và điên rồ của đám đông》
-</a>
+<a href="https://en.wikipedia.org/wiki/Hendrik_Gerritsz_Pot" target="_blank">Hendrik Pot《Flora's Wagon of Fools》- Hendrik Pot《Chuyến xe ngu ngốc của Flora》</a>
 </cite>
 
-## Tiền của ai dễ lấy nhất
-
-Phụ nữ sợ xấu. Bố mẹ sợ con dốt. Người già sợ chết. Đàn ông sợ thất bại. Nỗi sợ nào cũng có kẻ biết cách biến thành tiền.
+Khoảng năm 1637, họa sĩ Hà Lan Hendrik Gerritsz Pot vẽ một bức tranh: cỗ xe của Nữ thần Hoa – Flora – đang chạy. Trên xe, những người Hà Lan đủ mọi tầng lớp chen chúc nhau: quý tộc ngồi cạnh thợ dệt, thương nhân kế bên nông dân. Tay ai cũng cầm một bông tulip. Cỗ xe không có người cầm cương. Nó đang lao về phía biển.
 {: .text-justify}
 
-Tiền của đàn ông háo sắc, tiền của phụ nữ yêu sắc đẹp, tiền cho giáo dục con trẻ, tiền của người già lo sức khỏe, tiền của kẻ lười muốn đi đường tắt, tiền của người cô đơn dành cho thú cưng – tất cả vận hành theo cùng một nguyên lý: **nỗi sợ và khao khát là hai mặt của một đồng xu**.
+Pot vẽ bức tranh này ngay sau khi cơn sốt hoa tulip ở Hà Lan vỡ. Năm 1634, giá tulip bắt đầu tăng. Tháng 2 năm 1637, nó sụp đổ. Khoảng giữa là một trong những cơn sốt đầu cơ sớm nhất được sử ghi lại – và là lần đầu tiên một đám đông nhận ra rằng niềm tin tập thể có thể tạo ra giá trị thật, miễn là không ai dừng lại hỏi "vì sao".
 {: .text-justify}
 
-## Cơn sốt hoa Tulip
-
-Muốn biết đám đông điên rồ đến mức nào, cứ nhìn về Hà Lan thế kỷ 17.
+Tulip đến châu Âu từ đế quốc Ottoman vào cuối thế kỷ 16. Ở Hà Lan, loài hoa lạ với những cánh màu lửa nhanh chóng trở thành biểu tượng của giàu sang. Người ta bắt đầu lai tạo, sưu tầm, rồi mua đi bán lại. Đến những năm 1630, tulip không còn là hoa nữa – nó là một con số. Giá một củ tulip Semper Augustus, giống quý nhất, từ 5.500 guilder năm 1633 nhảy lên 10.000 guilder năm 1637. Mười nghìn guilder: tương đương giá một ngôi nhà ở Amsterdam, hay gấp năm mươi lần thu nhập một năm của một thợ thủ công lành nghề.
 {: .text-justify}
 
-Đầu thế kỷ 16, Hà Lan bước vào kỷ nguyên giao thương rực rỡ. Hoa Tulip nhập từ Đế chế Ottoman nhanh chóng chinh phục giới thượng lưu nhờ vẻ đẹp và sự khan hiếm của nó. Có thời điểm, một bông Semper Augustus được bán với giá 10.000 guilder – ngang một ngôi nhà sang trọng, khoảng 750.000 USD ngày nay.
+Người ta bỏ nghề để buôn tulip. Hợp đồng tương lai ra đời cho những củ giống còn nằm trong đất. Một củ giống mua đi bán lại hàng chục lần trước khi kịp trồng xuống. Biểu đồ giá tulip giai đoạn 1634 - 1637 vẽ một đường gần như thẳng đứng – rồi gãy ngang.
 {: .text-justify}
 
-![alt]({{ 'assets/images/hendrik-pot-flora-wagon-of-fools.jpeg' | absolute_url}})
+![Prices of tulip bulbs]({{ 'assets/images/prices-of-tulip-bulbs.jpeg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://en.wikipedia.org/wiki/Hendrik_Gerritsz_Pot">
-Hendrik Pot《Flora's Wagon of Fools》- Hendrik Pot《Chuyến xe ngu ngốc của Flora》
-</a>
+<a href="https://www.researchgate.net/figure/Prices-of-tulip-bulbs-1634-1637-in-the-Netherlands_fig1_381003454" target="_blank">《Prices of tulip bulbs 1634-1637 in the Netherlands》- 《Bảng giá củ tulip 1634 - 1637》</a>
 </cite>
 
-Nhà thơ Abraham Cowley từng ví von:
+Năm 1841, gần hai trăm năm sau, một nhà báo người Scotland tên Charles Mackay viết một cuốn sách. Ông đặt tên nó là *"Extraordinary Popular Delusions and the Madness of Crowds"* – Những ảo tưởng phi lý và sự điên rồ của đám đông. Một chương ông dành cho tulip. Cái tên Mackay chọn đã nói sẵn kết luận của ông: đám đông là điên rồ, và những gì đám đông tin là ảo tưởng.
 {: .text-justify}
 
-> Hoa Tulip có thể sánh như vàng, bạc, gấm vóc, lụa là.\
-> Chỉ có những kẻ xứng đáng mới chiêm ngưỡng hết vẻ đẹp của nó.
-{: .notice--warning .text-justify}
-
-Người ta đổ xô mua bán: bán nhà, vay mượn, đánh đổi tài sản quý giá để sở hữu những bông hoa hiếm hoi. Khoảng 5.000 người – tương đương 1% dân số lao động – từ quý tộc đến bình dân đều lao vào trồng và đầu cơ. Hợp đồng hàng hóa hoa Tulip thậm chí còn được niêm yết trên Sở giao dịch chứng khoán Amsterdam.
+Nhưng ảo tưởng của cả một đám đông không giống ảo tưởng của một kẻ điên. Khi một người tin một mình, đó là hoang tưởng. Khi một đám đông cùng tin, niềm tin ấy tạo ra giá trị thật. Mười nghìn guilder cho một củ tulip là tiền thật. Hợp đồng đã ký, nhà cửa đã sang tay, có người giàu lên thật. Đám đông có khả năng biến niềm tin thành giá trị – đó là sức mạnh của nó. Và chính vì giá trị ấy là thật, nên không ai thấy mình đang đứng trên một cỗ xe không phanh.
 {: .text-justify}
 
-Rồi tháng 2 năm 1637, những người am hiểu nhận ra thị trường không thể đứng vững và bắt đầu bán tháo. Hiệu ứng domino kéo giá rơi thẳng đứng hơn 99%.
+Tháng 2 năm 1637, cỗ xe dừng lại – hay đúng hơn là lao xuống biển. Không ai biết chính xác điều gì đã châm ngòi. Mackay có kể một giai thoại thời ấy: một thủy thủ đến thăm một thương nhân giàu có, thấy một củ tulip trên bàn, tưởng là hành tây, bèn ăn sống nó với cá trích. Củ tulip ấy là một Semper Augustus. Giai thoại có thật hay không, ngày nay không ai kiểm được. Nhưng điều chắc chắn là: có người đầu tiên không đến phiên chợ. Một người thôi. Và thế là đủ.
 {: .text-justify}
 
-![alt]({{ 'assets/images/prices-of-tulip-bulbs.jpeg' | absolute_url}})
+Giá trị được cả đám đông dựng lên trong nhiều năm, nhưng chỉ cần một ánh mắt quay đi để nó sụp đổ. Ở Haarlem, trung tâm của cơn sốt, giá tulip rơi từ hàng nghìn guilder xuống gần như zero chỉ trong vài tuần.
+{: .text-justify}
+
+> Giá một củ tulip Semper Augustus rơi từ mười nghìn guilder xuống không ai mua – không phải vì hoa héo, mà vì niềm tin héo trước.
+{: .notice--danger .text-justify}
+
+Có một câu hỏi đáng lẽ phải có từ đầu: tại sao một củ tulip – thứ không ăn được, không uống được, không làm ra gì cả – lại có giá bằng một ngôi nhà? Câu hỏi ấy lúc nào cũng có người nghĩ ra. Nhưng trong một đám đông đang chạy, câu hỏi không có chỗ. Ai dừng lại hỏi "vì sao" sẽ bị bỏ lại phía sau. Và khi tất cả cùng chạy, câu hỏi ấy không ai thốt ra – không phải vì họ không biết, mà vì họ sợ mình là kẻ cuối cùng không có hoa trên tay.
+{: .text-justify}
+
+Đó là cái giá của việc đi theo đám đông. Không phải rủi ro mất tiền. Mất tiền là chuyện của một phiên chợ. Cái mất lớn hơn là mất khả năng tự hỏi "vì sao" – và mất nó ngay khi đang ở giữa những người cùng tin.
+{: .text-justify}
+
+![Mackay's book]({{ 'assets/images/extraordinary-popular-delusions-and-the-madness-of-crowds.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.researchgate.net/figure/Prices-of-tulip-bulbs-1634-1637-in-the-Netherlands_fig1_381003454">
-《Prices of tulip bulbs 1634-1637 in the Netherlands》- 《Chỉ số giá của bong bóng hoa Tulip 1634-1637》
-</a>
+<a href="https://www.kobo.com/au/en/ebook/extraordinary-popular-delusions-and-the-madness-of-crowds-10" target="_blank">Charles Mackay《Extraordinary Popular Delusions and the Madness of Crowds》- Charles Mackay《Những ảo tưởng phi lý và điên rồ của đám đông》</a>
 </cite>
 
-Người ta dễ nghĩ những chuyện như vậy chỉ xảy ra ở cái thời con người còn ít học. Nhưng ngay hôm nay – <a target="_blank" href="https://thanhnien.vn/su-that-ve-thong-tin-lan-dot-bien-tien-ti-sot-gia-tro-lai-185240218154257096.htm">lan đột biến</a>, <a target="_blank" href="https://www.weforum.org/stories/2022/09/what-are-meme-stocks-explainer">meme coin</a> – bản chất vẫn không khác gì mấy. Bông hoa đổi tên, đám đông thì vẫn thế.
+Cuốn sách của Mackay không chỉ viết về tulip. Ông dành hẳn hai chương cho South Sea Bubble và Mississippi Scheme – hai cơn sốt tài chính ở Anh và Pháp vào năm 1720, khi người ta đổ tiền vào những công ty hứa hẹn làm giàu từ những vùng đất chưa ai biết tới. Cả hai đều kết thúc giống nhau: đám đông rút lui, giá trị tan biến, những người đến sau cùng trắng tay. Cỗ xe của Flora không chỉ chạy một lần. Nó chạy qua mọi thời, mọi thị trường, mọi thứ mà con người có thể gán cho một cái giá. Nó chỉ đổi người cầm hoa.
 {: .text-justify}
 
-## Tiền và lý do
-
-Vì đâu con người điên cuồng và vô lý đến thế? Câu trả lời nằm ở hai chữ: **tiền** và **lý do**.
+Trong bức tranh của Pot, những kẻ trên cỗ xe không biết mình sắp lao xuống biển. Họ đang cười. Có người giơ cao bông tulip như một chiến lợi phẩm. Người đàn bà ngồi giữa xe – Flora – không nhìn đường. Cỗ xe không có phanh.
 {: .text-justify}
 
-Một ý tưởng dù phi lý đến đâu, khi được hậu thuẫn bằng nguồn tài chính dồi dào, cũng có thể được chấp nhận rộng rãi. Một người nói, mình cho là xàm. Hai người nói, ba người nói, trăm người nói – mình bắt đầu dao động. Đến khi ông tiến sĩ nọ, vị giáo sư kia đứng ra bảo thứ ấy *"có giá trị nội tại"*, thì niềm tin cá nhân bị thử thách thật sự.
+Cơn sốt tulip đã kết thúc gần bốn trăm năm. Nhưng cỗ xe của Flora chưa từng dừng lại.
 {: .text-justify}
-
-Và nếu việc đổi quan điểm mang lại *"quả ngọt"* tài chính, người ta rơi luôn vào ảo tưởng về sự *"thông minh"* của chính mình.
-{: .text-justify}
-
-> Cái gì không mua được bằng tiền thì mua được bằng rất nhiều tiền.
-{: .notice--warning .text-justify}
-
-Một KOL chứng khoán từng kể:
-{: .text-justify}
-
-> Nhà đầu tư không thiếu tiền, họ chỉ cần một lý do.\
-> Không biết trong năm nay công ty mình có những định hướng gì để nhà đầu tư có lý do xuống tiền?
-{: .notice .text-justify}
-
-*"Nhà đầu tư"* không thiếu tiền; họ chỉ thiếu một lý do khớp với hệ giá trị của mình. Người làm kỹ thuật tin vào luận điểm logic. Người làm tài chính nhìn vào tiềm năng thị trường. Người mới thì bị mê hoặc bởi những câu chuyện tăng trưởng thần kỳ.
-{: .text-justify}
-
-Chỉ có điều: **lý do có thể được tạo ra bằng tiền**.
-{: .text-justify}
-
-## Bơm và xả
-
-*Họ* gọi đó là chiến thuật **bơm xả**. Đạp bàn đạp cho bánh xe lăn, rồi để quán tính của đám đông đẩy nó đi. Công sức chỉ tốn ở cú đạp đầu; quãng đường còn lại, đám đông tự lo.
-{: .text-justify}
-
-Rồi *họ* thu tiền từ những khoảng trượt quán tính đó, dưới những cái tên mỹ miều: *"trào lưu"*, *"cuộc cách mạng"*, *"thời đại của..."*, hay *"chúng ta của sau này"*.
-{: .text-justify}
-
-Bánh xe lăn được bao xa là tùy *"chất lượng"* của đám đông – niềm tin, sự cuồng tín, thu nhập, tri thức và độ chịu chơi của từng cá nhân.
-{: .text-justify}
-
-## Khi tưởng mình khôn
-
-Nhiều người tin rằng tri thức càng phát triển, đám đông càng khôn ngoan. Sự thật ngược lại: kiến thức càng nhiều, càng dễ bị lợi dụng.
-{: .text-justify}
-
-Nhìn Bitcoin. Thoạt đầu chỉ là một cuộc chơi tài chính. Nhưng sau vài vòng luân chuyển, những thế lực đứng sau đã có đủ tiền để thuê chuyên gia tạo ra sản phẩm mang giá trị thực trong thế giới Crypto.
-{: .text-justify}
-
-Nền kinh tế tri thức nghe thì đẹp: người giỏi được trọng dụng. Nhưng có một góc tối ít ai nhắc: đường thăng tiến của người đi sau ngày càng hẹp vì cạnh tranh gay gắt. Giới trẻ ngày càng giỏi, thu nhập tuyệt đối tăng lên, mà khao khát vươn lên còn tăng nhanh hơn. Cái họ thiếu chỉ là một lý do khớp với nhận thức và thế giới quan của mình.
-{: .text-justify}
-
-Và *họ* đánh vào đúng chỗ đó: **FOMO** – sợ bỏ lỡ, sợ thua kém, sợ tụt lại sau những hình mẫu *"tinh hoa"*.
-{: .text-justify}
-
-Rồi sẽ tới lúc *họ* đánh sang chỗ khác: cảm giác thỏa mãn cái tôi – *"tôi sẽ là một thứ gì đó khác biệt"*. Nhưng nếu ai cũng cho mình là khác biệt, thì còn ai thực sự khác biệt nữa?
-{: .text-justify}
-
-## Nương theo con nước
-
-Đừng bao giờ lấy cứng chọi cứng với đám đông. Giỏi đến đâu cũng không địch lại nó – trừ khi tự tạo ra được nó, hoặc tận dụng được nó.
-{: .text-justify}
-
-Việc làm được là nhận cho ra tính chất của đám đông, cái giá trị mà nó tin – dù chính mình không tin. Bỏ cái tôi xuống, coi đây chỉ là một cuộc dạo chơi.
-{: .text-justify}
-
-Đám đông là con nước triều, có lên có xuống. Nắm được quy luật thì theo con nước mà đi.
-{: .text-justify}
-
-*Hãy tin nhưng đừng bám víu.*
-{: .text-justify}
-
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé</a>
-</cite>
