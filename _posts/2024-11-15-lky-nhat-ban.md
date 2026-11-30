@@ -14,6 +14,7 @@ parent:
 <a target="_blank" href="https://nghiencuuquocte.org/2014/03/02/127-ly-quang-dieu-viet-ve-nhat-ban/">
 Lee Kuan Yew (2013). "Japan: Strolling into Mediocrity", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 125-136
 </a>
+</cite>
 
 Thách thức nghiêm trọng nhất Nhật Bản phải đối mặt là vấn đề dân số. Dân số của đất nước này đang nhanh chóng già đi và không tự thay thế. Tất cả những vấn đề khác – một nền kinh tế đình đốn và một sự lãnh đạo chính trị yếu ớt – đều nhạt nhòa đi khi so với vấn đề này. Nếu Nhật Bản không giải quyết vấn đề dân số thì tương lai của nó sẽ rất đáng lo ngại.
 {: .text-justify}

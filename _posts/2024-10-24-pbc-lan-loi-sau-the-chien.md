@@ -225,6 +225,7 @@ Xong tôi cắp sách đi Bắc Kinh, vào trường tôi thăm Thái Nguyên B�
 {: .notice .text-justify}
 
 Lạp đáp:
+{: .text-justify}
 
 > Lao Nông Chính phủ đối với tất cả đồng bào thế giới du học ở Nga rất là hoan nghênh. Người Việt Nam sang Nga du học lại tiện lợi lắm:\
 >  \

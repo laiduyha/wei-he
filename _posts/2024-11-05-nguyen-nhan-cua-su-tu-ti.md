@@ -15,6 +15,7 @@ parent:
 <a target="_blank" href="https://www.puzdy.com/254992.html">
 马援《三个朋友 - 指松、竹、梅》- Mã Viện《Ba người bạn - Thông, Trúc, Mai》
 </a>
+</cite>
 
 Một võ sĩ vô cùng kiêu ngạo đến chào đại sư Thiền Tông. Anh ta vốn là một võ sĩ xuất sắc và nổi tiếng. Thế nhưng khi nhìn thấy vẻ trang nghiêm và cử chỉ nhã nhặn của thiền sư, tự nhiên anh ta cảm thấy tự ti.
 {: .text-justify}

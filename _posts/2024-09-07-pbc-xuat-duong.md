@@ -56,21 +56,21 @@ Tháng 4 năm đó, Tăng quân mới ở hải ngoại về, nay lại cùng t�
 Mùng hai tháng riêng năm Ất Tỵ (1905) chúng tôi ra Hải Phòng để xuất dương. Lúc xuống tàu, tôi ứng khẩu bài thơ *"Xuất dương lưu biệt"* từ giã anh em.
 {: .text-justify}
 
-> **出洋留別**\
+> **出洋留別 – Phan Bội Châu**\
 >  \
 > 生爲男子要希奇\
 > Sinh vi nam tử yếu hy kỳ\
 > 肯許乾坤自轉移\
 > Khẳng hứa càn khôn tự chuyển di.\
-> 於百年中湏有我\
+> 於百年中須有我\
 > Ư bách niên trung tu hữu ngã,\
 > 豈千載下竟無誰\
 > Khởi thiên tải hạ cánh vô thùy.\
 >  \
 > 江山死矣生徒贅\
 > Giang sơn tử hĩ sinh đồ nhuế.\
-> 賢聖寥然頌亦痴\
-> Hiền thánh liêu nhiên tụng riệc si\
+> 賢聖寥然誦亦痴\
+> Hiền thánh liêu nhiên tụng diệc si\
 > 願逐長風東海去\
 > Nguyện trục trường phong Đông hải khứ.\
 > 千重白浪一齊飛\

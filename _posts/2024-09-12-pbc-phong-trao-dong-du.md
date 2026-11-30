@@ -58,6 +58,7 @@ Từ sau Phan Châu Trinh ở Nhật Bản về, lại xướng mạnh lên thuy
 {: .text-justify}
 
 Tôi gấp bỏ Hồng Kông đến Tokyo, thượng tuần tháng 2, năm Đinh Mùi (1907) thì tới nơi. Anh em thấy tôi ai nấy đều vui mừng, mà trong lòng tôi thiệt là một múi sầu như kim châm, vì lo nỗi đảng phân liệt. Tôi mới tự mình thảo một bức thư gửi ông Lưu để đưa về cho cụ Tây Hồ. Trong thư có câu: 
+{: .text-justify}
 
 > Dân chi bất tồn, chủ ư hà hữu?\
 >  \
@@ -72,6 +73,7 @@ Xem thêm *"Thư gửi cụ Tây Hồ"*
 </cite>
 
 Là cốt để hòa hoãn ý kiến của cụ Tây Hồ. Tôi sau đó thương lượng với Kỳ Ngoại Hầu rằng:
+{: .text-justify}
 
 > Các thuyết bài quân, nếu mai này lan rộng thì nhân tâm Trung, Bắc Kỳ tất hiện ra vẻ bàng hoàng, tan vỡ. Nhân tâm không thống nhất thì vận động ở chỗ nào?\
 >  \
@@ -165,11 +167,13 @@ Fukushima nói đến đó, thì ngó Inukai Tsuyoshi tiên sinh mà nói:
 {: .notice .text-justify}
 
 Inukai nói:
+{: .text-justify}
 
 > Xem như hiện tại tình hình khá tốt, nhưng không biết bọn họ có kiên trì nhẫn nại được không.
 {: .notice .text-justify}
 
 Ông Fukushima lại nói:
+{: .text-justify}
 
 > Ta là một quân nhân, theo những việc quan hệ trên chiến lược thì người Việt Nam có hai phần được hơn người Pháp. Nếu có một ngày khai chiến thì phần thắng người Việt nhiều hơn:\
 >  \
@@ -181,11 +185,13 @@ Inukai nói:
 {: .notice .text-justify}
 
 Tôi trả lời:
+{: .text-justify}
 
 > Nước chúng tôi không đến nỗi vô nhân tâm; duy thế lực quá mỏng, nhân tâm chưa có chỗ biểu hiện được.
 {: .notice .text-justify}
 
 Ông Fukushima lại tiếp:
+{: .text-justify}
 
 > Đó chẳng phải lo. Nhân tâm là một giống có thế lực rất to lớn. Muốn xem nhân tâm thì phải chứng thực là chịu nhẫn nại khổ lao được hay không? Phen này Nhật Bản đánh được Nga, nguyên nhân tuy nhiều, nhưng người Nhật Bản nại lao nhẫn khổ là cái nguyên nhân rất to.\
 >  \
@@ -203,6 +209,7 @@ Nói đến đó thì vừa lúc người hầu đưa một mâm khoai đót lê
 Sau ngày đó tôi đến *"Đông Á Đồng Văn Hội"* để nhờ cậy sắp xếp. Được các ông chính khách Nhật Bản giúp đỡ mà một trường riêng cho học sinh Việt Nam được lập ra có tên là *"Đông Á Đồng Văn Thư Viện"*. Hiệu trưởng là ông Bá nguyên Văn Thái Lang ở Hạ Nghị Viện. Nội quy học đường, chương trình học đều do người Nhật Bản quy định. Trong đó chương trình được chia làm hai đoạn lớn:
 - Thượng Bán Nhật Công Khóa: dạy Nhật văn, Nhật ngữ, khoa học phổ thông, toán học, vật lý, lịch sử, hóa học, tu thân, luân lý...
 - Hạ Bán Nhật Công Khóa: dạy kiến thức quân sự, luyện tập binh thao.
+{: .text-justify}
 
 ## Lập *"Tân Việt Nam Cống Hiến"*
 ![alt]({{ 'assets/images/du-hoc-sinh-dong-du.jpg' | absolute_url }})
@@ -222,14 +229,17 @@ Một số lưu học sinh phong trào Đông Du
 {: .text-justify}
 
 *"Công Hiến Hội"* được thành lập, toàn thể thanh niên có chỗ học, có chỗ nuôi, trật tự ngó cũng nghiêm túc. Mỗi tuần lễ tất có vài ngày quan Đan Ba Thiếu Tá đem học sinh ra ngoài cùng tập thể thao bằng các trận đánh, học sinh thì vui vẻ nhưng trong lòng tôi thì có hai việc lo:
+{: .text-justify}
 
 1. Lo làm sao cho toàn thể học sinh được bền chặt.
 2. Lo làm sao cho tài chính hậu viện được tiếp tục.
 
 Về phần học sinh, vì Tam Kỳ nhân sĩ xưa nay không tiếp xúc nhau, mà khí chất lại khác nhau:
+{: .text-justify}
 
 - Người Nam Kỳ có ý hành động mà nóng gấp, muốn chóng. Lại khuynh hướng về phần vật chất quá sâu.
 - Người Trung Kỳ có ý trung dũng, ưa mạo hiểm, mà thái độ thường hay thô sơ, khó dung hợp được tình cảm.
 - Đến người Bắc Kỳ thì văn sức quá nhiều mà hành động có ít.
 
 Tuy xứ nào cũng có phần tử ưu tú, nhưng mà tập hợp chung lại thì rất khó. Tôi ở trong một năm hơn, thiệt nhiều chỗ đau đầu không thể nói ra, mà cũng tự thẹn cho mình tài đức quá kém, không đủ cảm hóa, dung hợp.
+{: .text-justify}

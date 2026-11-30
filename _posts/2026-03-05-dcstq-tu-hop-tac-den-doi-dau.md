@@ -116,7 +116,7 @@ Thực chất, Tưởng đang cảm thấy bức bối trước sức ảnh hư�
 > Người ta nghi ta, nhạo ta, ganh ta, chửi ta, hại ta... Thôi đành li Việt viễn du.
 {: .notice--warning .text-justify}
 
-Tình thế của Tưởng lúc này vô cùng hiểm nghèo: nếu ở lại thì bị chèn ép, nếu đi Nga thì quân quyền sẽ mất sạch vào tay Uông Tinh Vệ. Để tự vệ, Tưởng bắt đầu diễn một ván cờ chính trị vô cùng tinh vi: khoác lên mình "chiếc áo đỏ" tả khuynh, ca tụng kỉ luật của Đảng Cộng sản Nga và hết lời tán dương sự hợp tác Quốc - Cộng. Thậm chí, ông còn được bầu làm Ủy viên dự khuyết Đoàn chủ tịch Quốc tế Cộng sản. Nhưng đằng sau lớp vỏ ấy là một ý chí sắt đá:
+Tình thế của Tưởng lúc này vô cùng hiểm nghèo: nếu ở lại thì bị chèn ép, nếu đi Nga thì quân quyền sẽ mất sạch vào tay Uông Tinh Vệ. Để tự vệ, Tưởng bắt đầu diễn một ván cờ chính trị vô cùng tinh vi: khoác lên mình "chiếc áo đỏ" tả khuynh, ca tụng kỷ luật của Đảng Cộng sản Nga và hết lời tán dương sự hợp tác Quốc - Cộng. Thậm chí, ông còn được bầu làm Ủy viên dự khuyết Đoàn chủ tịch Quốc tế Cộng sản. Nhưng đằng sau lớp vỏ ấy là một ý chí sắt đá:
 {: .text-justify}
 
 > Quyền lực không thể giao cho ai khác ngoài ta!
@@ -175,6 +175,7 @@ Dưới sự đạo diễn của Trương Tĩnh Giang, Hội nghị ngày 15 th�
 {: .text-justify}
 
 Kết quả là Mao Trạch Đông phải từ chức Quyền trưởng ban Tuyên truyền. Những năm tháng cả hai cùng phụng sự dưới một mái nhà Quốc dân đảng bắt đầu xuất hiện những vết rạn không thể hàn gắn. 
+{: .text-justify}
 
 ## Học viện Nông dân: Một "Hoàng Phố" khác của Mao
 

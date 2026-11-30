@@ -70,6 +70,7 @@ Tôi đến Nam Kinh chính vừa giữa lúc hai đám Tân-Cựu giao đấu, 
 {: .notice .text-justify}
 
 Tôi nghe lời Hoàng nói, quá chừng thất vọng, ngán ngẩm nghĩ rằng: *"Tuyển du học sinh thì chẳng qua lại là nước cờ thua ngày xưa mà thôi"*. Tôi ghé qua Thượng Hải, gặp người bạn khi xưa là Đô đốc Trần Kỳ Mỹ mà thổ lộ rằng:
+{: .text-justify}
 
 > Lúc này tôi định cho người về trong nước làm bạo động cách mạng...
 {: .notice .text-justify}
@@ -110,7 +111,7 @@ Sở dĩ chưa dám xướng to lên là vì lúc đầu tôi mới xuất dươ
 Hầu hết mọi người đều tán thành, chỉ duy một vài người Nam Kỳ phản đối. Cũng là vì đồng bào trong Nam đối với Kỳ Ngoại Hầu tín ngưỡng rất sâu, không thể nào phút chốc mà đổi được. Cụ tiền bối Nguyễn Hải Dương có ý không thích Dân Chủ, nhưng cụ cũng ừ cho. Kết quả đa số khuynh hướng là về Dân Chủ, quyết định bỏ đi *"Hội Duy Tân"* mà lập nên *"Việt Nam Quang Phục Hội"*.
 {: .text-justify}
 
-Chương trình Hội Quang Phục do tôi thảo ra, được toàn thể hội viên thừa nhận. Trong đó **"Khôi phục Việt Nam, kiến lập Việt Nam Cộng Hòa Dân Quốc, ấy là tôn chỉ độc nhất của bản hội"**. Hội chức viên đặt làm ba bộ phận:
+Chương trình Hội Quang Phục do tôi thảo ra, được toàn thể hội viên thừa nhận. Trong đó *"Khôi phục Việt Nam, kiến lập Việt Nam Cộng Hòa Dân Quốc, ấy là tôn chỉ độc nhất của bản hội"*. Hội chức viên đặt làm ba bộ phận:
 {: .text-justify}
 
 > 1. Tổng Vụ Bộ
@@ -129,6 +130,7 @@ Chương trình Hội Quang Phục do tôi thảo ra, được toàn thể hội
 {: .notice--warning .text-justify}
 
 Địa điểm mà đảng nhân tụ hội có hai cơ sở:
+{: .text-justify}
 
 > 1. Sa Hà Lưu Gia Từ: ông Lưu Vĩnh Phúc cho mượn, cơ sở này dung được hơn 50 người.
 > 2. Hoàng Sa Chu Thị Lữ quán: cơ sở này dung được hơn 10 người.

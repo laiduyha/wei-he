@@ -37,6 +37,7 @@ Sự tình bắt đầu từ hai tháng trước, vào hạ tuần tháng 9 năm
 {: .text-justify}
 
 Đoàn cải trang thành đại biểu Quốc dân đảng. Người dẫn đầu đeo phù hiệu "Hội đồng quân sự trung ương", bên phải là phó quan súng ống chỉnh tề, bên trái là viên thư ký nho nhã đeo kính cận, đôi mắt sắc sảo giấu sau gọng kính. Trông bên ngoài như một phái đoàn từ Nam Kinh đến đàm phán, nhưng thực chất bên trong lại là những nhân vật then chốt của Hồng quân:
+{: .text-justify}
 
 - Biên Chương Ngũ: 36 tuổi, cựu tham mưu trưởng sư đoàn Quốc quân, nay là sư trưởng Hồng quân;
 - Bành Tuyết Phong: 29 tuổi, chính ủy sư đoàn;
@@ -149,13 +150,13 @@ Về kháng Nhật, hai bên không cần nhiều lời, sớm đã nhất trí:
 Chu Ân Lai trình bày lập trường của Trung Cộng: vì Tưởng Giới Thạch thi hành chính sách "yên trong rồi mới dẹp ngoài", "yên trong" ở đây là "tiễu Cộng", cho nên Trung Cộng chúng tôi phải đưa ra khẩu hiệu "kháng Nhật phản Tưởng". Ông nói: "Dám xin Trương tướng quân cho ý kiến."
 {: .text-justify}
 
-Trương Học Lương rất trực ngôn. Ông nhận thấy Hồng quân là lực lượng kháng Nhật chân chính nhất – điều ấy không còn phải nghi ngờ gì nữa. Nhưng còn Tưởng Giới Thạch, theo quan sát của ông, Tưởng cũng có thể kháng Nhật; khẩu hiệu "kháng Nhật phản Tưởng" e không có lợi cho sự đoàn kết chống ngoại xâm. Trương trình bày thêm lí do: hiện nay Tưởng là phái có thực lực nhất trong nước, là chủ lưu của Quốc dân đảng; nếu "phản Tưởng" tức là gạt đi một lực lượng mạnh nhất. Tưởng nêu chính sách "yên trong rồi mới dẹp ngoài" tất nhiên là sai, nhưng chưa đến mức đầu hàng Nhật. Ông ta đang đứng giữa ngã ba đường. Trương nói:
+Trương Học Lương rất trực ngôn. Ông nhận thấy Hồng quân là lực lượng kháng Nhật chân chính nhất – điều ấy không còn phải nghi ngờ gì nữa. Nhưng còn Tưởng Giới Thạch, theo quan sát của ông, Tưởng cũng có thể kháng Nhật; khẩu hiệu "kháng Nhật phản Tưởng" e không có lợi cho sự đoàn kết chống ngoại xâm. Trương trình bày thêm lý do: hiện nay Tưởng là phái có thực lực nhất trong nước, là chủ lưu của Quốc dân đảng; nếu "phản Tưởng" tức là gạt đi một lực lượng mạnh nhất. Tưởng nêu chính sách "yên trong rồi mới dẹp ngoài" tất nhiên là sai, nhưng chưa đến mức đầu hàng Nhật. Ông ta đang đứng giữa ngã ba đường. Trương nói:
 {: .text-justify}
 
 > Trong đám yếu nhân của Quốc dân đảng, tôi chỉ phục mỗi Tưởng Giới Thạch, ông ta có tinh thần dân tộc và năng lực lãnh đạo. Cho nên có thể hi vọng Tưởng kháng Nhật. Nhưng bên cạnh Tưởng Giới Thạch bao gồm nhiều phái thân Nhật, họ khiến ông ta không dám hạ quyết tâm đánh Nhật, vì vậy Tưởng đang lâm vào hoàn cảnh cực kì mâu thuẫn. Tôi chủ trương: bên trong chúng tôi khuyên, bên ngoài các ông bức, làm cho Tưởng Giới Thạch thay đổi chính sách sai lầm, đi lên con đường kháng Nhật với chúng ta. Nếu quả tình Tưởng Giới Thạch đầu hàng giặc ngoại xâm, thì tôi sẽ từ chức và làm theo cách của mình.
 {: .notice .text-justify}
 
-Chu Ân Lai chăm chú lắng nghe Trương Học Lương trình bày chủ trương "kháng Nhật thì phải liên Tưởng" và cảm thấy có lí:
+Chu Ân Lai chăm chú lắng nghe Trương Học Lương trình bày chủ trương "kháng Nhật thì phải liên Tưởng" và cảm thấy có lý:
 {: .text-justify}
 
 > Tôi tán thành ý kiến của tướng quân, nhưng đây mới chỉ là cá nhân tôi, tôi phải về báo cáo với Trung ương. Sau đó mới bàn bạc và ra quyết định được. Vì phương án của tướng quân thay đổi lớn so với chủ trương trước đây của Đảng.

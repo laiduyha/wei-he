@@ -117,6 +117,7 @@ Lúc tôi và người của ông Trần đến đây Lương Tam Kỳ hoan ngh�
 {: .text-justify}
 
 Lương nói:
+{: .text-justify}
 
 > Chừng nào đại binh các ngài hạ Đông Kinh (Lạng Sơn) thì tôi xin đem hai tỉnh Thái Nguyên, Bắc Kạn ứng theo.
 {: .notice .text-justify}
@@ -147,6 +148,7 @@ Lúc này cụ đang có việc ở Hà Nội, được tin tức tôi, liền l
 {: .notice--warning .text-justify}
 
 Ba điều ấy là tôi yêu cầu với cụ, mà cụ cũng có yêu cầu với tôi:
+{: .text-justify}
 
 > 1. Hễ đồn Phồn Xương có việc đánh, thì Trung Kỳ phải viện trợ cho.
 > 2. Khi nào có việc đánh phát sinh, thì Duy Tân Hội phải lo gánh vác việc ngoại giao.

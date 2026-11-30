@@ -103,6 +103,7 @@ Lữ quán có ba tên trước ở nhờ nhà bà, đến sau làm mật thám 
 {: .notice .text-justify}
 
 Ba người đó từ sau tuyệt tích ở sân nhà bà.
+{: .text-justify}
 
 Trên đời, những người tình cờ gặp ở trong lúc đại thất ý, mà giúp đỡ ta như ân nhân, thật không thể nào quên được!
 {: .text-justify}
