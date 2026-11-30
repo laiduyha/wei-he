@@ -25,7 +25,7 @@ Vào hạ tuần tháng 11 năm đó, một toán người phi ngựa tiến v�
 > — Lâm lão, ông ra tận đây chắc không phải để đón tôi, mà cốt là để nhận mấy đồng Quang Dương phải không? – vị tướng kia cười vang, giọng sảng khoái.
 {: .notice .text-justify}
 
-"Diệp lão" chính là Diệp Kiếm Anh; còn vị trưởng giả kia là Lâm Bá Cừ, Bộ trưởng Tài chính Hồng quân. Khi ấy ngân khố đang trống rỗng, hay tin Diệp mang về năm vạn đồng Quang Dương, Lâm mừng khôn xiết nên mới thân hành ra tận cổng thành nghênh tiếp. Năm vạn đồng tuy chỉ bằng một phần năm tiền thưởng treo giải cho cái đầu của Mao, nhưng với Hồng quân lúc bấy giờ, đó chẳng khác nào "hạn hán gặp mưa rào".
+"Diệp lão" chính là Diệp Kiếm Anh; còn vị trưởng giả kia là Lâm Bá Cừ, Bộ trưởng Tài chính Hồng quân. Khi ấy ngân khố đang trống rỗng, hay tin Diệp mang về năm vạn đồng Quang Dương, Lâm mừng khôn xiết nên mới thân hành ra tận hai mươi dặm ngoài thành đón. Năm vạn đồng tuy chỉ bằng một phần năm tiền thưởng treo giải cho cái đầu của Mao, nhưng với Hồng quân lúc bấy giờ, đó chẳng khác nào "hạn hán gặp mưa rào".
 {: .text-justify}
 
 Nhưng Diệp Kiếm Anh kiếm đâu ra số tiền đó?
@@ -45,7 +45,7 @@ Sự tình bắt đầu từ hai tháng trước, vào hạ tuần tháng 9 năm
 - Đặc biệt, người lặng lẽ đóng vai "mã phu" đứng sau cùng lại chính là trưởng đoàn – tướng quân Diệp Kiếm Anh.
 {: .text-justify}
 
-Đây là đội ngũ tinh anh của tinh anh do Mao Trạch Đông và Chu Ân Lai đích thân tuyển chọn cho sứ mạng đặc biệt tại Tây An.
+Đây là đội ngũ do Mao Trạch Đông và Chu Ân Lai đích thân tuyển chọn cho sứ mạng đặc biệt tại Tây An.
 {: .text-justify}
 
 Dưới sự hỗ trợ ngầm của Trương Học Lương qua mật lệnh cho một sư trưởng họ Lưu, đoàn xe tiến vào Tây An êm thấm. Diệp Kiếm Anh, mang danh xưng "Ngô tiên sinh", đã chính thức lọt vào sào huyệt của đối phương.
@@ -72,7 +72,7 @@ Song Tưởng Giới Thạch đã tính nhầm. Mao Trạch Đông hiểu rõ n�
 <a href="https://commons.wikimedia.org/wiki/File:Zhang_Xueliang_and_his_subordinate.jpg" target="_blank">Trương Học Lương và tướng lĩnh dưới trướng vào năm 1931</a>
 </cite>
 
-> Tôn Minh Cửu là tâm phúc của Trương Học Lương. Cách đây không lâu, vào những năm 2000, đã có người hỏi Trương, nếu được trở về đại lục thăm viếng, ông sẽ tìm gặp ai? Trương không do dự mà rằng: Tôn Minh Cửu! Tháng 8 năm 1991, hãng truyền hình Nhật Bản NHK phỏng vấn ghi hình Trương Học Lương ở Đài Bắc, sau đó họ đem trình chiếu cho Tôn Minh Cửu xem, Tôn nước mắt đầm đìa, nhớ về một quá khứ gắn bó giữa hai người.
+> Tôn Minh Cửu là tâm phúc của Trương Học Lương. Về già, có lần được hỏi nếu về đại lục thì muốn gặp ai, Trương đáp ngay: Tôn Minh Cửu! Tháng 8 năm 1991, hãng truyền hình Nhật Bản NHK phỏng vấn ghi hình Trương Học Lương ở Đài Bắc, sau đó họ đem trình chiếu cho Tôn Minh Cửu xem, Tôn nước mắt đầm đìa, nhớ về một quá khứ gắn bó giữa hai người.
 {: .notice--info .text-justify}
 
 Khi tiến quân vào Tây An, Trương Học Lương hạ trại tại ngõ Kim Gia, còn Tôn Minh Cửu trú ở ngôi nhà tứ hợp cách đó không xa, và hôm nay là nơi đón tiếp "Ngô tiên sinh". Theo căn dặn của Học Lương, Minh Cửu bố trí lực lượng bảo đảm an toàn tuyệt đối cho đại biểu Hồng quân họ Ngô.
@@ -87,13 +87,13 @@ Ngày 29 tháng 10 năm 1936, Diệp Kiếm Anh điện khẩn:
 > Tưởng - Trương đã hội đàm, kết quả rất xấu, Tưởng tuyên bố phỉ không tiễu sạch thì quyết chưa kháng Nhật.
 {: .notice--warning .text-justify}
 
-Diệp Kiếm Anh đề nghị sau ba ngày sẽ rời về Tây An báo cáo tỉ mỉ, đợi lệnh. Thượng tuần tháng 11, Diệp Kiếm Anh nhận điện từ đại bản doanh:
+Diệp Kiếm Anh đề nghị ba ngày sau sẽ rời Tây An về Bảo An báo cáo tỉ mỉ, đợi lệnh. Thượng tuần tháng 11, Diệp Kiếm Anh nhận điện từ đại bản doanh:
 {: .text-justify}
 
 > Trở về Bảo An thương lượng, nhân tiện nhờ Trương tướng quân tài trợ ít nhiều kinh phí.
 {: .notice--warning .text-justify}
 
-Trương Học Lương lập tức đáp ứng năm vạn quan Quang Dương và hôm nay Diệp mang về cho Bộ trưởng Tài chính Hồng quân Lâm Bá Cừ.
+Trương Học Lương lập tức đáp ứng năm vạn đồng Quang Dương và hôm nay Diệp mang về cho Bộ trưởng Tài chính Hồng quân Lâm Bá Cừ.
 {: .text-justify}
 
 Là một Phó tư lệnh của "Tây Bắc tiễu phỉ Tổng tư lệnh bộ", tại sao Trương Học Lương lại khẳng khái chi viện cho "phỉ" như vậy? Chuyện dài ấy đã bắt đầu từ cuộc mật đàm thâu đêm ở giáo đường Thiên Chúa thành Diên An.
@@ -104,7 +104,7 @@ Là một Phó tư lệnh của "Tây Bắc tiễu phỉ Tổng tư lệnh bộ"
 Sáng ngày 9 tháng 4 năm 1936, một chiếc Boeing cất cánh từ sân bay Lạc Xuyên, người lái chuyến bay ấy chính là tướng quân Trương Học Lương. "Hành khách" gồm ba vị: Vương Dĩ Triết – chỉ huy quân đoàn 7 của Đông Bắc quân, Tôn Minh Cửu và một nhân vật thần bí khác. Chiếc máy bay lượn một vòng trên bầu trời Lạc Xuyên rồi lao về hướng bắc, cho đến lúc nhìn thấy dòng Diên Hà uốn lượn trên nền hoàng thổ và trông rõ đỉnh Bảo Tháp nơi ngọn núi bên sông, Trương Học Lương hạ độ cao và cho Boeing từ từ đậu xuống bãi rộng – đây chính là Diên An.
 {: .text-justify}
 
-Phi hành đoàn gồm bốn người đi về doanh trại của quân Đông Bắc đồn trú tại thành Diên An nghỉ ngơi và chờ người của khu đỏ phái ra. Đó là Xuyên Khẩu phía đông Diên An, đợi cho trời tối họ mới vào thành. Ba ngày trước đó, Trương Học Lương và Vương Dĩ Triết nhận được điện báo của Mao Trạch Đông và Bành Đức Hoài:
+Phi hành đoàn gồm bốn người đi về doanh trại của quân Đông Bắc đồn trú tại thành Diên An nghỉ ngơi và chờ người của khu đỏ phái ra. Đoàn của khu đỏ dừng ở Xuyên Khẩu, phía đông Diên An, đợi trời tối mới vào thành. Ba ngày trước đó, Trương Học Lương và Vương Dĩ Triết nhận được điện báo của Mao Trạch Đông và Bành Đức Hoài:
 {: .text-justify}
 
 > Ngày 8, đại biểu của phía chúng tôi là Chu Ân Lai và Lý Khắc Nông sẽ đến Diên An cùng Trương tiên sinh bàn mưu cứu Quốc, định khởi hành từ Ngõa Dao Bảo vào ngày 7, hẹn nhau tại Xuyên Khẩu chờ người của tiên sinh đón vào thành, mọi sự an toàn dám cậy nhờ tiên sinh bố trí thỏa đáng....
@@ -126,7 +126,7 @@ Trương Học Lương giới thiệu với Chu Ân Lai nhân vật thần bí c
 > — Chào Chu tiên sinh! Chào Chu tiên sinh!
 {: .notice .text-justify}
 
-Trương Học Lương ngỡ ngàng vì Chu, Lưu đã biết nhau từ lâu. Đúng vậy, nhân vật "Lưu tiên sinh" chính là Lưu Đỉnh, 33 tuổi, người Tứ Xuyên, từng làm việc dưới quyền của Chu Ân Lai. Năm 1930, sau khi du học ở Liên Xô trở về Thượng Hải, Lưu Đỉnh đã đến báo cáo Chu Ân Lai và Chu đã bố trí cả hai vợ chồng Lưu Đỉnh - Ngô Tiên Thanh cùng làm việc tại phòng đặc vụ của Trung Cộng. Lưu thông minh, tháo vát, được Chu mến phục, còn Ngô quả là một nữ tướng: năm 1933 bà làm tổ trưởng điệp viên của cục tình báo Viễn Đông Quốc tế Cộng sản. Đang là đảng viên Trung Cộng, Lưu Đỉnh bỗng nhiên trở thành thư ký của tướng quân Quốc dân đảng – chuyện thật khúc khuỷu, dài dòng, song cũng đều bắt nguồn từ một quan điểm: "không liên Cộng kháng Nhật, ấy chỉ là nói suông..." và do đó, Trương Học Lương cần có đại biểu Trung Cộng bên cạnh làm "bạn", làm "thư ký" – sứ mạng đó đặt lên vai Lưu Đỉnh. Tương tự, những Lý Khắc Nông, Cao Phúc Nguyên v.v... đều có nhiệm vụ "xe chỉ luồn kim", họ làm nên cuộc mật đàm đêm nay giữa Trương - Chu ở nhà thờ xứ thành Diên An.
+Trương Học Lương ngỡ ngàng vì Chu, Lưu đã biết nhau từ lâu. "Lưu tiên sinh" ấy là Lưu Đỉnh, 33 tuổi, người Tứ Xuyên, từng làm việc dưới quyền của Chu Ân Lai. Năm 1930, sau khi du học ở Liên Xô trở về Thượng Hải, Lưu Đỉnh đã đến báo cáo Chu Ân Lai và Chu đã bố trí cả hai vợ chồng Lưu Đỉnh - Ngô Tiên Thanh cùng làm việc tại phòng đặc vụ của Trung Cộng. Lưu thông minh, tháo vát, được Chu mến phục, còn Ngô quả là một nữ tướng: năm 1933 bà làm tổ trưởng điệp viên của cục tình báo Viễn Đông Quốc tế Cộng sản. Đang là đảng viên Trung Cộng, Lưu Đỉnh bỗng nhiên trở thành thư ký của tướng quân Quốc dân đảng – chuyện có nhiều khúc quanh, nhưng gốc ở một quan điểm: "không liên Cộng kháng Nhật, ấy chỉ là nói suông...". Vì thế, Trương Học Lương cần có đại biểu Trung Cộng bên cạnh làm "bạn", làm "thư ký" – sứ mạng đó đặt lên vai Lưu Đỉnh. Tương tự, những Lý Khắc Nông, Cao Phúc Nguyên v.v... đều có nhiệm vụ "xe chỉ luồn kim", họ làm nên cuộc mật đàm đêm nay giữa Trương - Chu ở nhà thờ xứ thành Diên An.
 {: .text-justify}
 
 ## Từ "Phản Tưởng kháng Nhật" đến "Bức Tưởng kháng Nhật"

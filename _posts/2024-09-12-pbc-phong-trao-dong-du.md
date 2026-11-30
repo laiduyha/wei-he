@@ -41,11 +41,14 @@ Yokohama đầu thế kỷ 20
 </a>
 </cite>
 
+> Phần kể ở ngôi "tôi" là lời Phan Bội Châu, chép phần lớn theo *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956), xen các đoạn của *"Đời cách mạng Phan Bội Châu"* (*"Ngục Trung Thư"*, Đào Trinh Nhất dịch, Hà Nội, 1945); wei-he sửa chính tả và chia mục.
+{: .notice--info .text-justify}
+
 ## Quay lại Nhật Bản
-Khoảng trung tuần tháng chạp, qua cửa ải Nam Quan, theo đường Quảng Tây mà đến Long Châu. Long Châu khá nhiều người ta ở đó, nhưng hơn một nửa là là làm trong các bếp ăn của Tây. Tây quan xứ này có lãnh sự quán của Pháp, vì thế tôi không dám ở lại lâu, tức khắc mướn thuyền buôn đi Nam Ninh.
+Khoảng trung tuần tháng chạp [năm Bính Ngọ, đầu 1907], tôi qua cửa ải Nam Quan, theo đường Quảng Tây mà đến Long Châu. Long Châu khá nhiều người ta ở đó, nhưng hơn một nửa là làm trong các bếp ăn của Tây. Tây quan xứ này có lãnh sự quán của Pháp, vì thế tôi không dám ở lại lâu, tức khắc mướn thuyền buôn đi Nam Ninh.
 {: .text-justify}
 
-Thống lãnh Trần Thế Hoa thay thuyền đặc biệt cho tôi đến Nam Ninh. Đồ đạc trong thuyền hết thảy đều do ông cung ứng. Cảm tình của người Trung Quốc đối với ta, âu đây cũng là một chứng cứ.
+Thống lãnh Trần Thế Hoa thuê thuyền đặc biệt cho tôi đến Nam Ninh. Đồ đạc trong thuyền hết thảy đều do ông cung ứng. Cảm tình của người Trung Quốc đối với ta, âu đây cũng là một chứng cứ.
 {: .text-justify}
 
 Thuyền đến Nam Ninh rồi tới Hồng Kông, trên đường tại Lưỡng Quảng tôi gặp Lưu Ấm Sinh đang gấp gáp muốn qua Nhật gặp Kỳ Ngoại Hầu đưa một bản văn kiện để điều giải ý kiến trong nước.
@@ -94,10 +97,10 @@ Nguyên lúc đầu cụ Tăng Bạt Hổ về nước vì có hai cớ:
 2. Lo vấn đề học phí, mà tính một cách giải quyết cho xong.
 {: .text-justify}
 
-Ông về mới hơn một năm, vận động thiệt có công hiệu, Khoảng 1906-1907 chúng tôi ở ngoài, kể những lữ phí, học phí và hành động các phí. Hết thảy đều duy trì được là nhờ công đức của các nghĩa nhân chí sĩ ở Trung, Bắc hai Kỳ. Mà người kéo mối dắt giây ở trung gian chính là ông Tăng.
+Ông về mới hơn một năm, vận động thiệt có công hiệu, khoảng 1906 - 1907 chúng tôi ở ngoài, kể những lữ phí, học phí và hành động các phí. Hết thảy đều duy trì được là nhờ công đức của các nghĩa nhân chí sĩ ở Trung, Bắc hai Kỳ. Mà người kéo mối dắt giây ở trung gian chính là ông Tăng.
 {: .text-justify}
 
-Mùa xuân năm Bính Ngọ (1096), ông từ Bắc Kỳ chạy khắp khoảng Thanh Hóa, Nghệ Tĩnh, Thái Bình, ngày đêm đi sức hao lòng mỏi. Mùa đông đến Kinh đô Huế, toan vào phía Nam Kỳ vận động... Nào ngờ, do lao lực quá chỉ vừa kịp đến nhà cụ Võ ở Yên Hòa (Huế) bệnh phát nặng. Cụ Võ vì cẩn trọng, thuê một thuyền con đậu dưới bến, khuya sớm phụng dưỡng ông, mới có vài tuần mà ông đã tạ thế trong thuyền.
+Mùa xuân năm Bính Ngọ (1906), ông từ Bắc Kỳ chạy khắp khoảng Thanh Hóa, Nghệ Tĩnh, Thái Bình, ngày đêm đi sức hao lòng mỏi. Mùa đông đến Kinh đô Huế, toan vào phía Nam Kỳ vận động... Nào ngờ, do lao lực quá chỉ vừa kịp đến nhà cụ Võ ở Yên Hòa (Huế) bệnh phát nặng. Cụ Võ vì cẩn trọng, thuê một thuyền con đậu dưới bến, khuya sớm phụng dưỡng ông, mới có vài tuần mà ông đã tạ thế trong thuyền.
 {: .text-justify}
 
 Than ôi! Khi tôi xuất dương thật có nhờ ông, mà tôi chưa từng một phút nào được phụng sự ông. Chí lớn lưng chừng, tuổi trời ngắn ngủi, thật đau xót biết bao!
@@ -111,7 +114,7 @@ Chân dung tướng quân Fukushima Yasumasa (hiệu trưởng Chấn Võ học 
 </a>
 </cite>
 
-Lúc này, bài văn khuyến học của tôi được truyền bá rồi. Thiếu niên nước nhà trốn người Pháp mà xuất dương, tấp nập lên đường.
+Lúc này, bài văn khuyến học của tôi [bài *"Khuyên Thanh Niên du học"*, xem kỳ 6] được truyền bá rồi. Thiếu niên nước nhà trốn người Pháp mà xuất dương, tấp nập lên đường.
 {: .text-justify}
 
 - Trung Kỳ thời có đám Nguyễn Siêu, Lâm Quảng Trung.
@@ -148,7 +151,7 @@ Hạ tuần tháng 8, đám du học sinh đến Nhật Bản tính ra đã gầ
 3. Hỗ trợ học phí cũng chỉ có một hạn mức nhất định. Hiện kinh tế chưa có nền tảng vững vàng, chỉ trông mong ở trong nước quyên trợ, thực không có gì làm chắc chắn, đó là vấn đề thứ ba.
 {: .text-justify}
 
-Các vấn đề này đều không dễ giải quyết. Vì muốn giải quyết hai vấn đề đầu tiên, tất phải cần cứu các chính khách Nhật Bản. Tôi đến gặp Inukai Tsuyoshi và ông Fukushima cùng bàn việc viện trợ cho du học sinh Việt Nam. Lúc bắt đầu, tôi muốn xin tất cả vào học ở Chấn Võ học hiệu. Ông Fukushima nói:
+Các vấn đề này đều không dễ giải quyết. Vì muốn giải quyết hai vấn đề đầu tiên, tất phải cầu cứu các chính khách Nhật Bản. Tôi đến gặp Inukai Tsuyoshi và ông Fukushima cùng bàn việc viện trợ cho du học sinh Việt Nam. Lúc bắt đầu, tôi muốn xin tất cả vào học ở Chấn Võ học hiệu. Ông Fukushima nói:
 {: .text-justify}
 
 > Tôi với các ngài giao kết, chỉ là lấy tư cách cá nhân, tỏ ra tình bạn thân thiết thì được. Nếu lấy tư cách một ông quan Tham mưu bộ Tổng Trưởng của Chính phủ thì không được. Bởi vì Chính phủ một đế quốc, tất không thể có chuyện hiển nhiên liên kết với một đảng cách mạng nước khác. Đó là thông lệ ngoại giao.\
@@ -206,7 +209,7 @@ Nói đến đó thì vừa lúc người hầu đưa một mâm khoai đót lê
 > Chúng ta làm người quân nhân, nếu sợ vỏ khoai không dám ăn thì làm sao ở giữa trận đánh mà ăn được thịt giặc?
 {: .notice .text-justify}
 
-Sau ngày đó tôi đến *"Đông Á Đồng Văn Hội"* để nhờ cậy sắp xếp. Được các ông chính khách Nhật Bản giúp đỡ mà một trường riêng cho học sinh Việt Nam được lập ra có tên là *"Đông Á Đồng Văn Thư Viện"*. Hiệu trưởng là ông Bá nguyên Văn Thái Lang ở Hạ Nghị Viện. Nội quy học đường, chương trình học đều do người Nhật Bản quy định. Trong đó chương trình được chia làm hai đoạn lớn:
+Sau ngày đó tôi đến *"Đông Á Đồng Văn Hội"* để nhờ cậy sắp xếp. Được các ông chính khách Nhật Bản giúp đỡ mà một trường riêng cho học sinh Việt Nam được lập ra có tên là *"Đông Á Đồng Văn Thư Viện"*. Hiệu trưởng là ông Bá Nguyên Văn Thái Lang ở Hạ Nghị Viện. Nội quy học đường, chương trình học đều do người Nhật Bản quy định. Trong đó chương trình được chia làm hai đoạn lớn:
 - Thượng Bán Nhật Công Khóa: dạy Nhật văn, Nhật ngữ, khoa học phổ thông, toán học, vật lý, lịch sử, hóa học, tu thân, luân lý...
 - Hạ Bán Nhật Công Khóa: dạy kiến thức quân sự, luyện tập binh thao.
 {: .text-justify}
@@ -225,7 +228,7 @@ Một số lưu học sinh phong trào Đông Du
 </a>
 </cite>
 
-Đồng thời chúng tôi lại dựng lên *"Tân Việt Nam Cống Hiến"*, bắt chước làm như một Chính phủ lâm thời của nước Nam ở hải ngoại. Tuy là cách thức sắp đặt còn sơ sài, nhưng có ảnh hưởng tới dân khí trong nước nhiều lắm.
+Đồng thời chúng tôi lại dựng lên *"Tân Việt Nam Cống Hiến"* [tức Việt Nam Công Hiến Hội], bắt chước làm như một Chính phủ lâm thời của nước Nam ở hải ngoại. Tuy là cách thức sắp đặt còn sơ sài, nhưng có ảnh hưởng tới dân khí trong nước nhiều lắm.
 {: .text-justify}
 
 *"Công Hiến Hội"* được thành lập, toàn thể thanh niên có chỗ học, có chỗ nuôi, trật tự ngó cũng nghiêm túc. Mỗi tuần lễ tất có vài ngày quan Đan Ba Thiếu Tá đem học sinh ra ngoài cùng tập thể thao bằng các trận đánh, học sinh thì vui vẻ nhưng trong lòng tôi thì có hai việc lo:
@@ -243,3 +246,6 @@ Về phần học sinh, vì Tam Kỳ nhân sĩ xưa nay không tiếp xúc nhau,
 
 Tuy xứ nào cũng có phần tử ưu tú, nhưng mà tập hợp chung lại thì rất khó. Tôi ở trong một năm hơn, thiệt nhiều chỗ đau đầu không thể nói ra, mà cũng tự thẹn cho mình tài đức quá kém, không đủ cảm hóa, dung hợp.
 {: .text-justify}
+
+> Phần tự thuật về việc lo thứ hai, tài chính, không được chép ở đây. Chuyện người Pháp chặn đường tiền ra ngoài được kể ở kỳ 9.
+{: .notice--info .text-justify}

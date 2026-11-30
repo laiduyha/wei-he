@@ -28,6 +28,9 @@ Hong Kông (Hương Cảng) đầu thế kỷ 20
 </a>
 </cite>
 
+> Phần kể dưới đây là lời Phan Bội Châu, chép theo *"Đời cách mạng Phan Bội Châu"* (*"Ngục Trung Thư"*), Đào Trinh Nhất dịch, Nippon-Bunka-Kaikan in năm 1945; wei-he sửa chính tả theo lối nay, chia mục và thêm năm dương lịch.
+{: .notice--info .text-justify}
+
 ## Chuẩn bị xuất dương
 Nay tôi vâng mạng của đảng sai khiến, xuất dương là lần đầu. Tôi đi đây, vốn lấy tư cách là đại biểu của đảng cách mạng một nước mà đi. Cũng tức là đại biểu cho toàn quốc dân một nước mà đi.
 {: .text-justify}
@@ -44,10 +47,10 @@ Nghĩ xem mình đã sinh nhằm non sông còn ấu trĩ, nòi giống còn u m
 Dầu vậy mặc lòng, ban đầu tôi mới phụng mạng của đảng cử đi ra ngoài, thật tôi chưa biết có nông nổi khổ nhục thế này đâu. Con chim bị nhốt trong lồng lâu ngày, ngó thấy trời rộng mây xanh, thèm thuồng hết sức. Thình lình bây giờ có dịp thoát mình ra khỏi lồng được, thì trong óc hớn hở, chỉ biết cái vui được cỡi mây lướt gió, phóng khoáng tự do, chứ đâu có vội nghĩ tới sau khi ra khỏi lồng rồi thì gặp phải tình trạng ra làm sao. Vì đó mà tôi mạnh bạo vâng mạng của đảng ra đi.
 {: .text-justify}
 
-Hạ tuần tháng chạp năm Giáp Thìn (1904) tôi tới Kinh, yết kiến Hội Chủ, dặn dò công việc sau khi tôi đi rồi. Lại đi thăm viếng hết thảy những người trọng yếu trong đảng, bàn bạc mọi việc quan hệ. Sắp đặt đâu đó xong cả rồi, liền từ Quảng Nam lên đường khởi hành.
+Hạ tuần tháng chạp năm Giáp Thìn (đầu năm 1905) tôi tới Kinh, yết kiến Hội chủ, dặn dò công việc sau khi tôi đi rồi. Lại đi thăm viếng hết thảy những người trọng yếu trong đảng, bàn bạc mọi việc quan hệ. Sắp đặt đâu đó xong cả rồi, liền từ Quảng Nam lên đường khởi hành.
 {: .text-justify}
 
-Cùng đi với tôi có hai người, là ông Tăng quân Bạt Hổ và ông Đặng Tử Kính. Tăng quân lúc trước từng làm mặc khách, giúp bàn việc quân cho Lưu Vĩnh Phúc, có dịp đi du lịch khắp hai tỉnh Quảng và Đài Loan nên thông thạo tiếng Quảng Đông.
+Cùng đi với tôi có hai người, là ông Tăng quân Bạt Hổ và ông Đặng Tử Kính. Tăng quân lúc trước từng làm mặc khách, giúp bàn việc quân cho Lưu Vĩnh Phúc, có dịp đi du lịch khắp hai tỉnh Quảng và Đài Loan hơi thông tiếng nói Quảng Đông.
 {: .text-justify}
 
 Tháng 4 năm đó, Tăng quân mới ở hải ngoại về, nay lại cùng tôi lo lắng việc đảng, và đảng lựa chọn cùng xuất dương với tôi, thật là xứng đáng. 
@@ -105,13 +108,13 @@ Lúc tàu đến bến, chúng tôi đợi đêm khuya mới dám mướn một 
 Chuyến đi này tuy là nguy hiểm, nhưng mà vui thú lạ thường. Ra khỏi bờ cõi rồi, các món giấy tờ quan hệ và tiền bạc của chúng tôi đều còn nguyên lành. Ôi người ta nghiêm cấm mình chừng nào, kết quả bà con mình càng thêm giỏi cái ngón phá cũi sổ lồng chừng nấy, không riêng gì một mình tôi, theo chân nối gót chúng tôi đi ra hải ngoại, còn thiếu chi người!
 {: .text-justify}
 
-Ở lại Trúc Sơn một tuần lễ mới đáp ghe buồm Khâm Châu mà đi Bắc Hải, Quảng Tây. Lúc bấy giờ đã bước qua sơ tuần tháng hai, còn có ngọn gió đông bắc thổi khá, thành ra ghe đi chỉ có 7 ngày tới Hiệp Phố. Chúng tôi đổi sang tàu buôn Hồng Mao mà đến Hồng Kông (Hương Cảng).
+Ở lại Trúc Sơn một tuần lễ mới đáp ghe buồm Khâm Châu mà đi Bắc Hải. Lúc bấy giờ đã bước qua sơ tuần tháng hai, còn có ngọn gió đông bắc thổi khá, thành ra ghe đi chỉ có 7 ngày tới Hiệp Phố. Chúng tôi đổi sang tàu buôn Hồng Mao mà đến Hồng Kông (Hương Cảng).
 {: .text-justify}
 
 Tàu đến bến, chúng tôi lên bờ, ở loanh quanh hết hơn một tuần lễ. Trong óc tôi lúc này thấy sự vui sướng không biết sao mà nói, cảm sự đau khổ, cũng không biết sao mà nói.
 {: .text-justify}
 
-Vì tôi mới bỏ nước trốn đi, người Pháp chưa hề nghe biết. Lúc ra khỏi bờ cõi áp chế rồi, mình thấy hoàn cảnh mình đều là không khí tự do, mặc ý mình đi lại thong thả, trái lại, thân mình về trước không khác gì một con ngựa hay bị nhốt trong chuồng, lại bị người ta may kín cả hai mắt lại tối đen, nay bỗng chốc được cắt chỉ mở mắt ra mà chạy nhởn nhơ rong ruổi ở giữa khoảng đồng rộng mênh mông, sung sướng thảnh thơi biết mấy. Nhưng nghĩ mình thì vậy, nhớ tới cái cảnh đồng bào đang bị bó buộc, thì ruột mình muốn dứt ra từng khúc.
+Vì tôi mới bỏ nước trốn đi, người Pháp chưa hề nghe biết. Lúc ra khỏi bờ cõi áp chế rồi, mình thấy hoàn cảnh mình đều là không khí tự do, mặc ý mình đi lại thong thả, trái lại, thân mình về trước không khác gì một con ngựa hay, bị nhốt trong chuồng, lại bị người ta may kín cả hai mắt lại tối đen, nay bỗng chốc được cắt chỉ mở mắt ra mà chạy nhởn nhơ rong ruổi ở giữa khoảng đồng rộng mênh mông, sung sướng thảnh thơi biết mấy. Nhưng nghĩ mình thì vậy, nhớ tới cái cảnh đồng bào đang bị bó buộc, thì ruột mình muốn dứt ra từng khúc.
 {: .text-justify}
 
 Tại Hồng Kông thấy học trò đi học vui vẻ đông đảo, cảnh buôn bán tấp nập đêm ngày; dọc đường không hề thấy ai bị lính bắt đứng lại xét hỏi giấy thân; không có ai đi đêm không đèn mà bị lính thộp ngực dẫn về bốt; không có thứ lính tuần hung bạo ngang tàng, bắt bớ người vô tội ở giữa đường không có cảnh tượng người bản xứ bị người Âu Tây bát nạt mà phải nép mình một bên đường.
@@ -126,7 +129,7 @@ Lúc này tôi nghe nói quan Hiệp đốc đại thần Nguyễn Thiện Thu�
 Tôi bèn đi Quảng Đông, tìm tới viếng cụ. Thấy tôi, cụ hết sức vui mừng, rồi dắt tôi đến yết kiến Uyên Đình Lưu Vĩnh Phúc. Lưu bây giờ đã già, nhưng cùng tôi nói lại chuyện cũ ở Bắc Kỳ, thỉnh thoảng Lưu còn vỗ bàn hàn hét lớn, khiến cho tôi tưởng thấy cái hùng phong như hồi đánh nhau với quân Tây ở Cầu Giấy gần Hà Nội vậy.
 {: .text-justify}
 
-Lúc tôi đến tỉnh thành Quảng Đông, chính là lúc Sầm Xuân Huyền đang làm tổng đốc lưỡng Quảng (Quảng Đông, Quảng Tây).
+Lúc tôi đến tỉnh thành Quảng Đông, chính là lúc Sầm Xuân Huyên đang làm tổng đốc lưỡng Quảng (Quảng Đông, Quảng Tây).
 {: .text-justify}
 
 Tôi gửi cho Sầm một bức thư, nói rõ tình hình tỉnh Quảng và nước Nam ở giáp ranh nhau như thể là môi với răng; hễ môi hở thì răng phải lạnh. Lại nhắc đến tình nghĩa hai nước lâu đời, kẻ chúa người phiên thân thiết với nhau; nay tôi cầu xin họ Sầm giúp cho nước Nam bất cứ về mặt nào cũng được.
@@ -138,7 +141,7 @@ Nhưng tôi gửi thư mấy ngày, chẳng thấy họ Sầm trả lời gì h�
 Trở về Hồng Kông, đợi tàu qua Nhật. Song vì hồi này cuộc hòa giữa Nga với Nhật bàn định chưa xong, thành ra ở Hồng Kông không có tàu đi Nhật, tôi phải đáp tàu Chiêu Thương đi lên Thượng Hải.
 {: .text-justify}
 
-Lúc ấy đã sau ngày rằm tháng ba. Tới Thượng Hải, mới thấy cuộc lữ hành của mình có lắm nông nổi khó khăn đẻ ra lần hồi. Việc khó khăn thứ nhất, là ngôn ngữ. Cả tiếng Anh lẫn tiếng Trung, tôi chưa từng học tập bao giờ. Cũng may cho mình giao tiếp đều là người Trung. Nếu biết chữ Hán thì có thể dùng ngọn bút thay thế cho tấc lưỡi. Nhưng cũng bất tiện đáo để.
+Lúc ấy đã sau ngày rằm tháng ba. Tới Thượng Hải, mới thấy cuộc lữ hành của mình có lắm nông nổi khó khăn đẻ ra lần hồi. Việc khó khăn thứ nhất, là ngôn ngữ. Cả tiếng Anh lẫn tiếng Trung, tôi chưa từng học tập bao giờ. Cũng may cho mình giao tiếp đều là người Trung Quốc. Nếu biết chữ Hán thì có thể dùng ngọn bút thay thế cho tấc lưỡi. Nhưng cũng bất tiện đáo để.
 {: .text-justify}
 
 Than ôi! Sinh ra giữa thời đại là thế kỷ 19, 20 này, ai không có học thuật giỏi giang thì không thế nào cùng thế giới tranh cạnh sống còn cho được. Ngôn ngữ văn tự chính là kẻ dẫn đường đi tới học thuật. Người ngu dốt quê mùa như tôi, mà khỏi bị đào thải, là may mắn biết bao.
