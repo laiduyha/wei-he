@@ -21,22 +21,22 @@ Uất Trì Cố Tử
 向江南折过花\
 *Ngắt nhành hoa chốn Giang Nam*\
 对春风与红蜡\
-*Phối gió xuân hòa cùng nến đỏ.*\
+*Ngồi trước gió xuân bên ngọn nến đỏ.*\
 多情总似我\
 *Người đa tình như ta*\
 风流爱天下\
-*Đem lòng yêu thương cả thiên hạ.*\
+*Phong lưu đem lòng yêu cả thiên hạ.*\
 人世肯相逢\
 *Tương phùng khắp nhân thế*\
 知己幸有七八\
-*Tri kỷ may mắn được mấy người?*\
+*Tri kỷ may còn bảy tám người.*\
 邀我拍坛去, 醉眼万斗烟霞\
-*Cùng ta say chén rượu, ngồi ngắm sương khói lúc chiều buông.*\
+*Rủ ta vỗ vò rượu, mắt say ngắm muôn trùng khói ráng.*\
  \
 向江北饮过马\
-*Cưỡi ngựa phi qua Giang Bắc*\
+*Từng dừng ngựa uống nước nơi Giang Bắc*\
 对西风与黄沙\
-*Đón gió tây mà đạp cát vàng.*\
+*Đối gió tây giữa cát vàng.*\
 无情也似我\
 *Kẻ vô tình như ta*\
 引剑锋斩桃花\
@@ -44,29 +44,33 @@ Uất Trì Cố Tử
 人世难相逢\
 *Nhân thế nào dễ tương phùng*\
 谢青山催白发\
-*Núi xanh cũng héo, tóc rồi cũng bạc.*\
+*Tạ núi xanh đã giục tóc bạc.*\
 慷慨唯霜雪, 相赠眉间一道疤\
-*Vết gió sương năm ấy còn hằn rõ trên đôi hàng mi.*\
+*Khẳng khái chỉ có tuyết sương, tặng ta một vết sẹo giữa mày.*\
  \
 当此世赢输都算闲话\
 *Thắng thua ở đời đều là chuyện phiếm.*\
 来换杯陈酒，天纵我潇洒\
-*Cạn chung rượu này, ta tiêu diêu giữa đất trời.*\
+*Đổi lấy chén rượu cũ, trời cho ta tiêu sái.*\
 风流不曾老, 弹铗唱作年华\
-*Phong lưu cả đời, gảy đàn hát vang khúc niên hoa.*\
+*Phong lưu chưa từng già, gõ kiếm hát thành khúc niên hoa.*\
 凭我纵马去, 过剑底杯中觅生涯\
-*Nhấp cạn chén rượu, ngẫm chuyện đao kiếm thuở xưa.*\
+*Mặc ta phóng ngựa đi, giữa kiếm với chén tìm lẽ sống.*\
  \
 当此世生死也算闲话\
-*Sinh tử kiếp người đều là lẽ thường.*\
+*Ở đời này, sống chết cũng chỉ là chuyện phiếm.*\
 来换场豪醉, 不负天纵潇洒\
 *Say chén rượu này, không phụ một đời tiêu sái.*\
 风流不曾老, 弹铗唱作年华\
-*Phong lưu cả đời, gảy đàn hát vang khúc niên hoa.*\
+*Phong lưu chưa từng già, gõ kiếm hát thành khúc niên hoa.*\
 凭我自由去, 只做狂人不谓侠\
-*Ta chỉ là lãng tử, ngông nghênh, tự tại giữa đất trời.*
+*Mặc ta tự do đi, chỉ làm kẻ cuồng, chẳng gọi là hiệp.*
 {: .text-justify}
 
 > <cite>
 潮汐《不谓侠》- Triều Tịch《Bất Vị Hiệp》(Chẳng phải Hiệp Khách)
+</cite>
+
+> <cite>
+<a target="_blank" href="https://wei-he.xyz">Wéi Hé dịch</a>
 </cite>

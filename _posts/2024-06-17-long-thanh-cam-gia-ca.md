@@ -182,6 +182,10 @@ Hai mắt trừng lên tưởng nhớ chuyện xưa\
 Thương cho đối mặt mà chẳng nhìn nhận ra nhau.
 {: .text-justify}
 
+> <cite>
+<a target="_blank" href="https://www.thivien.net/Nguy%E1%BB%85n-Du/Long-th%C3%A0nh-c%E1%BA%A7m-gi%E1%BA%A3-ca/poem-XvKjFm4rQBZLHSgDqU2gVA">Dịch nghĩa theo thivien.net (trang không ghi tên người dịch)</a>
+</cite>
+
 ## Tham khảo thêm
 - <a target="_blank" href="https://vnexpress.net/long-thanh-cam-gia-ca-tu-tho-den-man-anh-4593521.html">
 'Long thành cầm giả ca' - từ thơ đến màn ảnh

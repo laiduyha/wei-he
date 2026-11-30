@@ -1,5 +1,5 @@
 ---
-title: 庄子《空船理论》- Trang Tử《Lý luận Thuyền Rỗng》
+title: 莊子《山木》- Trang Tử《Thuyền rỗng》
 layout: single
 classes: wide
 categories: duong-cua-dao
@@ -13,24 +13,36 @@ tags:
 ![alt]({{ 'assets/images/wu-xian-gang-shan-shui-zhong-chuan.jpeg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.sohu.com/a/521172764_121124708">
-吴显刚《山水中船》- Ngô Hướng Cương《Vẽ Thuyền》
+吴显刚《山水中船》- Ngô Hiển Cương《Vẽ Thuyền》
 </a>
 </cite>
 
-##  空船理论
-一个人在乘船渡河的时候，前面一只船正要撞过来。\
-这个人喊了好几声没有人回应，于是破口大骂前面开船的人不长眼。\
-结果撞上来的竟是一只空船，于是刚才怒气冲冲的人，一下子怒火就消失得无影无踪了。\
-其实你会发现，生气与不生气，取决撞来的船上有没有人！\
-有时候，你生气仅仅是因为对方"竟然这样""竟然有这样的人"，而非仅仅是那个人对你造成的伤害。\
-可这世界上偏有各种各样的人，"林子大了，什么鸟都有。"\
-如果碰到一个奇葩，就要生一顿气，那就是自己跟自己过不去了。\
-庄子说："不谴是非，以与世俗处。"\
-一个人"看不惯"的东西、人和事越多，这个人的境界也就越低，格局也就越小。
+## 莊子《山木》
+故有人者累，見有於人者憂。\
+Cố hữu nhân giả luỵ, kiến hữu ư nhân giả ưu.
+{: .text-justify}
 
-> <cite> 庄子：空船理论《山木》 - Trang Tử: Lý luận thuyền rỗng《Sơn Mộc》</cite> 
+……
+{: .text-justify}
 
-## Lý luận Thuyền Rỗng
+方舟而濟於河，有虛船來觸舟，雖有褊心之人，不怒；有一人在其上，則呼張歙之，一呼而不聞，再呼而不聞，於是三呼邪，則必以惡聲隨之。向也不怒而今也怒，向也虛而今也實。人能虛己以遊世，其孰能害之？\
+Phương chu nhi tế ư hà, hữu hư thuyền lai xúc chu, tuy hữu biển tâm chi nhân, bất nộ; hữu nhất nhân tại kỳ thượng, tắc hô trương hấp chi, nhất hô nhi bất văn, tái hô nhi bất văn, ư thị tam hô da, tắc tất dĩ ác thanh tuỳ chi. Hướng dã bất nộ nhi kim dã nộ, hướng dã hư nhi kim dã thực. Nhân năng hư kỷ dĩ du thế, kỳ thục năng hại chi?
+{: .text-justify}
+
+……
+{: .text-justify}
+
+直木先伐，甘井先竭。子其意者，飾知以驚愚，脩身以明汙，昭昭乎如揭日月而行，故不免也。昔吾聞之大成之人曰：「自伐者无功，功成者墮，名成者虧。」孰能去功與名，而還與衆人？道流而不明居，得行而不名處，純純常常，乃比於狂，削迹捐勢，不爲功名，是故无責於人，人亦无責焉。至人不聞，子何喜哉？\
+Trực mộc tiên phạt, cam tỉnh tiên kiệt. Tử kỳ ý giả, sức trí dĩ kinh ngu, tu thân dĩ minh ô, chiêu chiêu hồ như yết nhật nguyệt nhi hành, cố bất miễn dã. Tích ngô văn chi đại thành chi nhân viết: "Tự phạt giả vô công, công thành giả đoạ, danh thành giả khuy." Thục năng khứ công dữ danh, nhi hoàn dữ chúng nhân? Đạo lưu nhi bất minh cư, đắc hành nhi bất danh xứ, thuần thuần thường thường, nãi tỉ ư cuồng, tước tích quyên thế, bất vi công danh, thị cố vô trách ư nhân, nhân diệc vô trách yên. Chí nhân bất văn, tử hà hỷ tai?
+{: .text-justify}
+
+> <cite>
+<a target="_blank" href="https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90/%E5%B1%B1%E6%9C%A8">
+莊子《山木》– Trang Tử《Sơn Mộc》
+</a>
+</cite>
+
+## Thuyền rỗng
 Người cai trị mọi người, sống trong lẫn lộn.\
 Người bị người khác cai trị, sống trong buồn bã.
 {: .text-justify}

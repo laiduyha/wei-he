@@ -51,14 +51,14 @@ __ T __ B __ TB
 
 Nhà cửa lô nhô sát bến Hồng,\
 Nghiễm nhiên độc chiếm góc thành xuân.\
-Hai bên lầu các nhà cao ngất,\
-Hồ Hán chia nhau cả mấy phường.
+Đông tây cầu gác vươn trời dựng,\
+Mũ áo người Hồ, Hán rõ phân.
 {: .text-justify}
 
-Ngựa xếp thành hàng nhai gặm cỏ,\
-Người thì bí tỉ chốn lầu cao.\
+Ngựa béo cương vàng thu gặm cỏ,\
+Nho xuân lầu ngọc say giai nhân.\
 Phồn hoa đô hội dài năm tháng,\
-Gió bụi phương Nam chẳng quản gì!
+Chẳng quản trời Nam mấy bụi trần.
 {: .text-justify}
 
 > <cite>

@@ -12,9 +12,9 @@ parent:
   url: duong-cua-dao
 ---
 
-> Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 20 (2000-2020) khi Trung Quốc bắt đầu mở cửa và phát triển vượt bậc .\
+> Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 21 (2000 - 2020), khi Trung Quốc phát triển vượt bậc.\
 >  \
-> Lưu ý là câu chữ sẽ có đôi chỗ phân biệt vùng miền giới tính, nhưng là người cầu học thì cậu hãy cứ coi đây là nhận định chung, bỏ qua cái tiểu tiết để có cái nhìn tổng quát vậy.
+> Câu chữ đôi chỗ phân biệt vùng miền, giới tính; người cầu học cứ coi đây là nhận định chung, bỏ qua tiểu tiết để nhìn tổng quát.
 {: .notice--warning .text-justify}
 
 ## Người Đông Bắc（东北部）
@@ -495,7 +495,7 @@ Quảng Tây có rất nhiều nơi du ngoạn đẹp, nhưng không biết kinh
 ## Người Quảng Đông（广东省）
 ![alt]({{ 'assets/images/tq-quangdong.png' | absolute_url }})
 
-Người Quảng Đông là nhóm người phức tạp nhất Trung Quốc, thân thể nói chung nhỏ, lùn, trán rô, mắt nhỏ mà sâu, mũi hơi rộng, môi dày. Có 3 ngôn ngữ chính: tiếng Phổ Thông, tiếng Triều Châu, tiếng Khách Gia.
+Người Quảng Đông là nhóm người phức tạp nhất Trung Quốc, thân thể nói chung nhỏ, lùn, trán rô, mắt nhỏ mà sâu, mũi hơi rộng, môi dày. Có 3 ngôn ngữ chính: tiếng Quảng Đông, tiếng Triều Châu, tiếng Khách Gia.
 {: .text-justify}
 
 Trong lịch sử Quảng Đông là một vùng pha tạp của Bách Việt, vùng ven biển còn có người Đông Nam Á đến ở, gọi là người Quảng Phủ, gồm cả người Hồng Kông, Ma Cao; người vùng Triều, Sán cũng có ngôn ngữ và phong tục độc đáo. Hai loại người này thuộc người ở đất Quảng Đông. Xem xét từ mặt sinh vật thấy nguồn gốc dân tộc không giống người phương Bắc.
@@ -540,7 +540,7 @@ Nghiện đánh bạc thành tính, nổi tiếng thế giới. Loại xổ số
 Người Quảng Đông rất mê tín, thích đi lễ tại đền chùa, mỗi năm mấy lần. Bàn thờ trong nhà ngày lễ ngày tết không bao giờ để tắt khói hương. Bảng số ô tô, số nhà, số điện thoại, ngày kết hôn, ngày mở cửa hàng đều chọn số 6 và số 8. Còn đến mức mổ bụng mẹ để sinh con đứng ngày đã chọn.
 {: .text-justify}
 
-Ngày quốc nhục 19/8 hàng năm (ngày Nhật xâm lược 3 tỉnh Đông Bắc) lại là ngày lành tháng tốt của người Quảng Đông (vì đối với họ số 9 và số 8 đều là số đẹp). Có người xây mộ cha ông còn hào hoa hơn nhà ở của mình (không hoàn toàn là vì hiếu kính).
+Ngày quốc nhục 18/9 hàng năm (ngày Nhật xâm lược 3 tỉnh Đông Bắc) lại là ngày lành tháng tốt của người Quảng Đông (vì đối với họ số 9 và số 8 đều là số đẹp). Có người xây mộ cha ông còn hào hoa hơn nhà ở của mình (không hoàn toàn là vì hiếu kính).
 {: .text-justify}
 
 Đàn ông Quảng Đông rất vô sỉ, đàn bà thì chẳng ra làm sao. Đi trên phố thi thoảng gặp mỹ nữ thì đều là người Tứ Xuyên, Hồ Nam. Học sinh yêu sớm nổi tiếng cả nước, tiểu học đã bắt đầu biết tay nắm tay nhau, lên trung học là dám mạnh dạn hôn nhau.
@@ -886,7 +886,7 @@ Người Tây Tạng nói chung ít nói chuyện vệ sinh (nghe nói rất nhi
 Vùng núi phía Nam là *"Giang Nam của Tây Tạng"*, có khí hậu á nhiệt đới, sản vật dồi dào, là nơi bắt nguồn của văn minh Tây Tạng nhưng phần lớn bị Ấn Độ chiếm đóng (120.000km2, lớn hơn tỉnh Chiết Giang) là một bang của Ấn Độ.
 {: .text-justify}
 
-Ceylan vốn là thuộc quốc của Tây Tạng. *"Tạng độc"* (tổ chức người Tạng đòi độc lập) tại hải ngoại được Ấn Độ, Âu Mỹ ủng hộ. Người Tây Tạng có quầy hàng nhỏ tại nhiều nơi trong nuớc, bán một số đồ trang sức đặc sắc Tây Tạng. So với người Duy Ngô Nhĩ (Urge) thì tương đối ôn hoà, ít có tội phạm bạo lực.
+Sikkim vốn là thuộc quốc của Tây Tạng. *"Tạng độc"* (tổ chức người Tạng đòi độc lập) tại hải ngoại được Ấn Độ, Âu Mỹ ủng hộ. Người Tây Tạng có quầy hàng nhỏ tại nhiều nơi trong nuớc, bán một số đồ trang sức đặc sắc Tây Tạng. So với người Duy Ngô Nhĩ (Urge) thì tương đối ôn hoà, ít có tội phạm bạo lực.
 {: .text-justify}
 
 Người Hán ở Tây Tạng chưa hình thành văn hoá địa vực, chủ yếu là người Tứ Xuyên, Trùng Khánh đến Tây Tạng buôn bán và làm nhân viên. Diện tích Tây Tạng rộng lớn, dân số ít, khí hậu khắc nghiệt. Người Hán chủ yếu tập trung tại các thành phố, phần đông người Tạng đã qua cuộc sống du mục.
