@@ -28,8 +28,11 @@ Mao dặn dò cấp dưới bằng một câu gọn lỏn mà ai nghe cũng hi�
 > Ta đổi mũ rất nhanh, nhưng ta vẫn là Cộng sản, và phải nhớ "Đảng chỉ huy họng súng".
 {: .notice .text-justify}
 
-Chiếc mũ Quốc dân đảng đội lên đầu Bát lộ quân, Tân tứ quân chỉ là chiếc mũ. Bên dưới nó, guồng máy tổ chức vẫn chạy theo nhịp Diên An. Năm 1937 khép lại với một sự kiện nhỏ trong đời tư nhưng về sau sẽ trở thành chuyện lớn của cả nước: Lam Bình – tức Giang Thanh – hướng về "đất thánh" Diên An, để rồi trở thành đệ nhất phu nhân, nắm quyền bính một thời.
+Chiếc mũ Quốc dân đảng đội lên đầu Bát lộ quân, Tân tứ quân chỉ là chiếc mũ. Bên dưới nó, guồng máy tổ chức vẫn chạy theo nhịp Diên An.
 {: .text-justify}
+
+> Năm 1937 khép lại với một sự kiện nhỏ trong đời tư nhưng về sau sẽ trở thành chuyện lớn của cả nước: Lam Bình – tức Giang Thanh – hướng về "đất thánh" Diên An, để rồi trở thành đệ nhất phu nhân, nắm quyền bính một thời.
+{: .notice--info .text-justify}
 
 ## Sự kiện Hoản Nam – vết dao giữa lúc chung chiến hào
 
@@ -45,7 +48,7 @@ Nhưng bưng bít được báo chí trong nước không có nghĩa bưng bít 
 > Dù giải thích như thế nào, chúng tôi cũng không thể đồng ý với quý quốc về sự biến Hoản Nam! Đối với Trung Quốc, nội chiến có nghĩa là diệt vong.
 {: .notice .text-justify}
 
-Mỹ, Anh, Nga đều tỏ thái độ phản đối, khiến Tưởng Giới Thạch từ niềm vui "tam hỉ lâm môn" chuyển sang điệu buồn "tam bất hoan nghênh". Kẻ hý hửng duy nhất là Nhật Bản – thừa cơ tấn công, không chỉ nhằm vào Tân tứ quân mà cả quân trung ương của Tưởng. Còn Uông Tinh Vệ – phái thân Nhật, sau này trở thành Hán gian – buông một câu "danh ngôn" mà nghe qua đã thấy mỉa mai đến tận cùng:
+Mỹ, Anh, Nga đều tỏ thái độ phản đối, khiến Tưởng Giới Thạch từ chỗ đắc ý rơi vào cảnh *"tam bất hoan nghênh"*. Kẻ hý hửng duy nhất là Nhật Bản – thừa cơ tấn công, không chỉ nhằm vào Tân tứ quân mà cả quân trung ương của Tưởng. Còn Uông Tinh Vệ – phái thân Nhật, sau này trở thành Hán gian – buông một câu "danh ngôn" mà nghe qua đã thấy mỉa mai đến tận cùng:
 {: .text-justify}
 
 > Mấy năm lại đây Tưởng Giới Thạch chưa làm được điều gì hay ho, nhưng lần này qua Hoản Nam, ông ta là con người tốt!
@@ -62,21 +65,21 @@ Bài học đau đớn nhất đến rất nhanh: ngay sau khi mệnh lệnh *"1
 
 ## Tưởng Giới Thạch bước lên vũ đài quốc tế
 
-Nước cờ "kéo nhau" của hai kỳ thủ đành gác lại, bởi một biến cố lớn hơn nhiều đã ập xuống thế giới. Rạng sáng 22 tháng 6 năm 1941, khi mọi người còn say ngủ, quân Đức với 190 sư đoàn, 3700 xe tăng, 4900 máy bay tiêm kích và 190 chiến hạm tấn công Liên Xô. Nửa giờ sau, đại sứ Đức ở Mạc Tư Khoa mới trao tuyên chiến thư. Thế chiến thứ hai bùng nổ.
+Nước cờ "kéo nhau" của hai kỳ thủ đành gác lại, bởi một biến cố lớn hơn nhiều đã ập xuống thế giới. Rạng sáng 22 tháng 6 năm 1941, khi mọi người còn say ngủ, quân Đức với 190 sư đoàn, 3700 xe tăng, 4900 máy bay tiêm kích và 190 chiến hạm tấn công Liên Xô. Nửa giờ sau, đại sứ Đức ở Mạc Tư Khoa mới trao tuyên chiến thư. Chiến tranh ở châu Âu mở thêm mặt trận phía đông.
 {: .text-justify}
 
-Tưởng Giới Thạch lập tức xoay cờ sang một cục diện khác: tuyên chiến với Nhật, tuyên chiến với Đức. Kể cũng buồn cười – từ sau vụ Lư Câu Kiều ngày 7 tháng 7 năm 1937, đúng bốn năm ròng quân Nhật thôn tính, "tam quang" không biết bao nhiêu quốc thổ Trung Quốc mà Tưởng ủy viên trưởng vẫn im hơi lặng tiếng, mãi tới giờ này mới cất giọng "gáy". Không, nhà quân sự mang dòng máu thương gia ấy khôn lắm, có đầu óc lắm: một lúc tuyên chiến cả Nhật lẫn Đức là để đặt Trung Quốc vào đúng chỗ đứng mà ông đã nhắm.
+Ngày 9 tháng 12 năm 1941, hai ngày sau khi Nhật đánh Trân Châu Cảng, Tưởng Giới Thạch xoay cờ: tuyên chiến với Nhật, tuyên chiến với Đức. Từ vụ Lư Câu Kiều ngày 7 tháng 7 năm 1937, hai nước đã đánh nhau hơn bốn năm mà Trùng Khánh chưa tuyên chiến chính thức. Ông chờ Mỹ vào cuộc: một lúc tuyên chiến cả Nhật lẫn Đức là để đặt Trung Quốc vào đúng chỗ đứng mà ông đã nhắm.
 {: .text-justify}
 
 Tưởng đề nghị bốn nước Trung, Mỹ, Anh, Nga lập ở châu Á một đồng minh quân sự. Roosevelt tán thành, Churchill ủng hộ, riêng Stalin chẳng nói chẳng rằng – ông đang lo trận tuyến phía Tây, và bản "Điều ước trung lập" Liên Xô vừa ký với Nhật Bản hồi tháng 4 năm 1941 hãy còn chưa ráo mực. Là người đề xướng, Tưởng phải xung phong thực hiện. Ngày 23 tháng 12 năm 1941, Hội nghị quân sự liên hợp Đông Á được cử hành tại Trùng Khánh với đại biểu Trung, Mỹ, Anh, do chính ông chủ trì. Đó là lần đầu tiên Trung Quốc xuất hiện trên vũ đài quốc tế trong vai trò một nước lớn.
 {: .text-justify}
 
-Đầu năm 1942, đại biểu 26 nước tụ họp tại Washington ký bản *"Tuyên ngôn Liên hợp quốc gia"* chống ba nước trục phát xít Đức - Ý - Nhật, sau đó thêm 19 nước nữa tham gia. Trong bản tuyên bố, bốn nước Mỹ, Anh, Nga, Trung được ghi tên đầu tiên. Chính phủ Tưởng Giới Thạch nghiễm nhiên nằm trong "bốn thượng đỉnh", uy tín quốc tế của ông như diều gặp gió. Nhưng có một người xem ông chẳng ra gì – người đóng vai trò quan trọng bậc nhất trong Thế chiến thứ hai: Stalin.
+Đầu năm 1942, đại biểu 26 nước tụ họp tại Washington ký bản *"Tuyên ngôn Liên hợp quốc gia"* chống ba nước trục phát xít Đức - Ý - Nhật, sau đó thêm 19 nước nữa tham gia. Trong bản tuyên bố, bốn nước Mỹ, Anh, Nga, Trung được ghi tên đầu tiên. Chính phủ Tưởng Giới Thạch nghiễm nhiên nằm trong "bốn thượng đỉnh", uy tín quốc tế của ông như diều gặp gió.
 {: .text-justify}
 
 ## Chỉnh phong ở Diên An – Mao lột xác Trung Cộng
 
-Cùng thời gian ấy, Mao Trạch Đông đi một nước cờ hoàn toàn khác. Ông điện báo cho Chu Ân Lai bằng tám chữ:
+Cùng thời gian ấy, Mao Trạch Đông đi một nước cờ hoàn toàn khác. Ông điện cho Chu Ân Lai một câu ngắn:
 {: .text-justify}
 
 > Phương châm của chúng ta là tự củng cố và trầm tĩnh theo dõi.
@@ -90,7 +93,7 @@ Từ ngày thành lập Hồng quân năm 1927 cho đến hội nghị Tuân Ngh
 
 ## Lâm Bưu thay Mao đi thuyết khách
 
-Đang lúc bằng yên phẳng lặng như vậy thì Tưởng Giới Thạch mời Mao Trạch Đông hội ngộ tại Tây An. Ba cuộc gặp gỡ Tưởng - Mao dự kiến ở Nam Kinh, Vũ Hán và Tây An trước đó đều không thành; lần này, ngày 14 tháng 8 năm 1942, Tưởng nhờ Chu Ân Lai điện khẩn về Diên An.
+Đang lúc yên ả như vậy thì Tưởng Giới Thạch mời Mao Trạch Đông hội ngộ tại Tây An. Ba cuộc gặp gỡ Tưởng - Mao dự kiến ở Nam Kinh, Vũ Hán và Tây An trước đó đều không thành; lần này, ngày 14 tháng 8 năm 1942, Tưởng nhờ Chu Ân Lai điện khẩn về Diên An.
 {: .text-justify}
 
 Chu báo cáo: thái độ của Tưởng không có gì tỏ ra ác ý, nhưng mục đích cuộc gặp thì thật khó lường. Từ Trùng Khánh, ông đề xuất với Mao hai phương án – một là cáo bệnh, cử Lâm Bưu đi thay; hai là Tưởng, Chu cùng về Tây An, sau đó Chu và Lâm Bưu hoặc Chu Đức đại diện Mao gặp Tưởng. Mao sử dụng tổng hợp cả hai, và ông chọn Lâm Bưu.
@@ -102,7 +105,7 @@ Ngày 14 tháng 9 năm 1942, thay mặt Mao Trạch Đông, Lâm Bưu rời Diê
 Lâm Bưu là một võ tướng, tính cách hướng nội, ăn nói khiêm nhường, không quen ngoại giao; lúc ấy Lâm chỉ mới là sư trưởng, sao địch nổi với thống soái họ Tưởng? Vậy nguyên cớ gì mà Mao lại chọn Lâm? Có hai lẽ. Thứ nhất, Lâm Bưu là học sinh khoá 4 Trường quân sự Hoàng Phố, có thể lấy tình thầy trò mà đàm đạo với hiệu trưởng Tưởng – Mao vốn là người dụng nhân như dụng mộc một cách rất thiện nghệ. Thứ hai, sau trận Bình Hình Quan, Lâm đã nổi tiếng là "danh tướng kháng Nhật" mà đến cả các khu do Quốc dân đảng kiểm soát người ta cũng phải kính nể.
 {: .text-justify}
 
-Câu chuyện Lâm Bưu vắng mặt ba năm cũng là một tình tiết oái oăm của thời loạn. Ngày 1 tháng 3 năm 1938 tại tỉnh Sơn Tây, Lâm dẫn binh sĩ đi trinh sát địch tình. Để tiếp cận thật gần quân Nhật, ông và những người cùng đi mặc quân phục Nhật Bản, lưng đeo kiếm dài – toàn bộ quần áo, vũ khí ấy đều là chiến lợi phẩm lấy được ở Bình Hình Quan. Vì hoá trang quá giống, Lâm Bưu trúng đạn của chính quân Quốc dân đảng do Diêm Tích Sơn cầm đầu. Giao tranh một hồi mới biết là nhầm, nhưng vai phải, vai trái, phổi và cột sống của Lâm đều bị thương, máu chảy đầm đìa. Đưa về Diên An chữa mãi không lành, phải gửi sang Liên Xô, đến tháng 1 năm 1942 mới hồi hương và lập tức nhận nhiệm vụ.
+Lâm cũng chỉ vừa về nước được mấy tháng, sau một vết thương suýt mất mạng. Ngày 1 tháng 3 năm 1938 tại tỉnh Sơn Tây, Lâm dẫn binh sĩ đi trinh sát địch tình. Để tiếp cận thật gần quân Nhật, ông và những người cùng đi mặc quân phục Nhật Bản, lưng đeo kiếm dài – toàn bộ quần áo, vũ khí ấy đều là chiến lợi phẩm lấy được ở Bình Hình Quan. Vì hoá trang quá giống, Lâm Bưu trúng đạn của chính quân Quốc dân đảng do Diêm Tích Sơn cầm đầu. Giao tranh một hồi mới biết là nhầm, nhưng vai phải, vai trái, phổi và cột sống của Lâm đều bị thương, máu chảy đầm đìa. Đưa về Diên An chữa mãi không lành, phải gửi sang Liên Xô, đến tháng 1 năm 1942 mới hồi hương và lập tức nhận nhiệm vụ.
 {: .text-justify}
 
 Tưởng Giới Thạch chọn tư gia của Trương Trị Trung làm nơi đàm phán và phó thác mọi việc cho ông này – Trương vốn cũng là thầy của Lâm ở Hoàng Phố, lại quen biết Chu trong hội đồng giáo viên. Gặp lại Tưởng, Lâm Bưu một điều hiệu trưởng, hai điều hiệu trưởng, chuyển lời hỏi thăm của Mao và cáo lỗi rằng vì lâm bệnh nên lần này phải từ chối hội ngộ. Tưởng cám ơn, tỏ ra quan tâm đến "bệnh tình" của Mao, cũng không quên nhờ Lâm "chuyển lời vấn an" về Diên An.
@@ -123,7 +126,7 @@ Tất nhiên Tưởng Giới Thạch không chấp nhận. Nhưng nhiệm vụ c
 
 ## "Không có Đảng Cộng sản thì không có Trung Quốc *mới*"
 
-Chuyến về Diên An của Chu Ân Lai còn mang một nhiệm vụ quan trọng khác: bàn thảo kế sách sau khi Quốc tế Cộng sản tuyên bố giải tán. Người phấn khởi nhất khi "quả bom nguyên tử tân văn" này bùng nổ có lẽ chính là Tưởng Giới Thạch – ông nghĩ Trung Cộng mất chỗ dựa thì ắt diệt vong, liền cho xuất bản cuốn *"Vận mệnh của Trung Quốc"* xoáy quanh luận điểm *"không có Quốc dân đảng thì không có Trung Quốc"*. Sách ấn hành hàng triệu bản, phát tận hang cùng ngõ hẻm, xem như kinh thánh tuyên truyền cho cái gọi là "Chủ nghĩa Tưởng Giới Thạch", lại có nhạc sĩ phổ nhạc luôn câu "danh ngôn" của Tưởng lãnh tụ.
+Chuyến về Diên An của Chu Ân Lai còn mang một nhiệm vụ quan trọng khác: bàn thảo kế sách sau khi Quốc tế Cộng sản tuyên bố giải tán. Người phấn khởi nhất khi tin này loan ra có lẽ chính là Tưởng Giới Thạch – ông nghĩ Trung Cộng mất chỗ dựa thì ắt diệt vong, liền cho xuất bản cuốn *"Vận mệnh của Trung Quốc"* xoáy quanh luận điểm *"không có Quốc dân đảng thì không có Trung Quốc"*. Sách ấn hành hàng triệu bản, phát tận hang cùng ngõ hẻm, xem như kinh thánh tuyên truyền cho cái gọi là "Chủ nghĩa Tưởng Giới Thạch", lại có nhạc sĩ phổ nhạc luôn câu "danh ngôn" của Tưởng lãnh tụ.
 {: .text-justify}
 
 Để chọi lại Trùng Khánh, ở Diên An cũng có bài ca *"không có Đảng Cộng sản thì không có Trung Quốc"*, nhân dân và binh lính hát khắp khu đỏ. Đến như Lý Nạp – con gái của Mao và Giang Thanh – ngày ngày cũng liến thoắng "không có... thì không có...". Nghe mãi, Mao Trạch Đông chợt chột dạ: sai rồi, sai rồi, Trung Quốc có trước và Đảng Cộng sản có sau! Ông thông minh thêm vào một chữ:
@@ -132,10 +135,10 @@ Chuyến về Diên An của Chu Ân Lai còn mang một nhiệm vụ quan trọ
 > Không có Đảng Cộng sản thì không có Trung Quốc *mới*.
 {: .notice .text-justify}
 
-Nghe rất logic, không chê vào đâu được. Bài ca ấy còn lưu mãi đến ngày nay, nhưng chắc không phải ai cũng hiểu rõ nguồn gốc của nó.
+Bài ca ấy còn lưu mãi đến ngày nay, nhưng chắc không phải ai cũng hiểu rõ nguồn gốc của nó.
 {: .text-justify}
 
-Ngược hẳn với suy nghĩ của Tưởng, Mao không hề lo lắng trước sự giải thể của Quốc tế Cộng sản – trái lại, ông như được trút bỏ mọi "chì chiết" của một "bà mẹ chồng". Ngày 20 tháng 3 năm 1943, Mao Trạch Đông chính thức được bầu làm Chủ tịch Bộ Chính trị Trung ương Trung Cộng, và giữ cương vị ấy cho tới ngày 9 tháng 9 năm 1976, lúc nhắm mắt xuôi tay.
+Ngược hẳn với suy nghĩ của Tưởng, Mao không hề lo lắng trước sự giải thể của Quốc tế Cộng sản – trái lại, ông như được trút bỏ mọi "chì chiết" của một "bà mẹ chồng". Trước đó hai tháng, ngày 20 tháng 3 năm 1943, Mao Trạch Đông đã chính thức được bầu làm Chủ tịch Bộ Chính trị Trung ương Trung Cộng, và giữ cương vị ấy cho tới ngày 9 tháng 9 năm 1976, lúc nhắm mắt xuôi tay.
 {: .text-justify}
 
 ## "Thất Đại" và "Lục Toàn" – hai đại hội, hai vận mệnh

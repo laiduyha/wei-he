@@ -35,6 +35,9 @@ Lá Quốc Kỳ đầu tiên của Việt Nam: Ngũ Liên Tinh Châu
 </a>
 </cite>
 
+> Phần kể ở ngôi "tôi" là lời Phan Bội Châu: mục đầu theo chương *"Trần Kỳ Mỹ và Hồ Hán Dân giúp sức"* trong *"Ngục Trung Thư"* (bản dịch Đào Trinh Nhất, Hà Nội, 1945) xen với *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956), các mục sau theo *"Tự Phán"*; wei-he sửa chính tả, lược đoạn và chia mục.
+{: .notice--info .text-justify}
+
 ## Trần Kỳ Mỹ và Hồ Hán Dân giúp sức
 ![alt]({{ 'assets/images/chan-dung-tran-ky-my.png' | absolute_url }})
 > <cite>
@@ -49,10 +52,10 @@ Hạ tuần tháng 11 tới Hồng Kông anh em đồng chí trước đó tản
 Lúc này nghĩ rằng sau cách mạng đảng thành công thì Chính phủ Trung Hoa mới tất nhiên không hủ bại như Chính phủ cũ *(thất bại là tại chỗ đó!)*, và rồi Trung Hoa tất nối gót theo Nhật Bản mà làm một cường quốc. Nếu hai nước Trung-Nhật chung sức toàn lực mà kình với Châu Âu thì chẳng những nước Việt Nam ta, mà nước Ấn Độ, Philippines cũng đồng thời có cơ hội đứng dậy cả.
 {: .text-justify}
 
-Nghĩ thế tôi bèn thảo một bản, tựa là *"Liên Á xổ ngôn"*, cốt bày tỏ kêu gào hai nước Trung Hoa, Nhật Bản nên đấu sức cùng lòng, để sửa sang gây dựng đại cuộc Châu Á. Bài này truyền ra nhiều tri thức xứ Trung đều khen ngợi tán thành.
+Nghĩ thế tôi bèn thảo một bản, tựa là *"Liên Á xổ ngôn"*, cốt bày tỏ kêu gào hai nước Trung Hoa, Nhật Bản nên đấu sức cùng lòng, để sửa sang gây dựng đại cuộc Châu Á. Bài này truyền ra những người kiến thức đều khen ngợi tán thành.
 {: .text-justify}
 
-Song thời cuộc Đông Á đến giờ *(năm 1924)*, xoay đổi khác hẳn sự trông mong của mình lúc đó. Thế mới biết việc đời lý luận đi tới thực tiễn không phải là chuyện dễ dàng. Bọn mình hay ngồi nói ngông tưởng hão, chỉ tổ làm trò cười cho người ta mà thôi.
+Song thời cuộc Đông Á, đến nay, xoay đổi khác hẳn sự trông mong của mình lúc đó. Thế mới biết việc đời lý luận đi tới sự thật, không phải là chuyện dễ dàng. Bọn mình hay ngồi nói ngông tưởng hão, chỉ tổ làm trò cười cho người ta mà thôi.
 {: .text-justify}
 
 Xưa nay Đông Tây các nước, tuyệt không một đảng cách mạng nào chỉ là đoàn ăn mày mà thành công được. Ngẫm lại trong nước không một tổ chức, một thế lực gì, mà chỉ trông chờ ngoại lực, điều gì cũng phải dựa vào lưng người. Khốn vì chúng tôi lúc ấy đã không thế lực nào mạnh ở trong, lại không phát triển ở ngoài, cứ ăn no, ngủ kỹ, bỏ suông ngày tháng *vô liêu* kia thì dầu biết hạ sách cũng phải làm, chỉ may rủi thôi!
@@ -98,7 +101,7 @@ Trung Hoa Dân Quốc dựng lên, như có luồng gió tiếng vang, rung đ�
 Bọn ông Liệt Sanh ở Nam Kỳ qua; bọn ông Hải Thần ở Bắc Kỳ tới; bọn Đặng Tử Kính và Đặng Hồng Phấn thì ở Thái sang; Kỳ Ngoại Hầu từ Hồng Kông về. Cho tới mấy anh em học tốt nghiệp ở trường Lục quân Quảng Tây, nay cũng đồng thời kéo đến Quảng Châu để hội họp nhau.
 {: .text-justify}
 
-Anh em đồng chí ngó thấy vậy, đều khuyên nhủ, thúc giục tôi nên thừa cơ hội này mà cử đồ đại sự. Bình sinh tôi vốn ôm chủ nghĩa Dân Chủ nay lại được đa số anh em đồng chí thúc hối tán thành, cho nên tôi càng quả quyết làm.
+Anh em đồng chí ngó thấy vậy, đều khuyên nhủ, thúc giục tôi nên thừa cơ hội này mà cử đồ đại sự. Bình sinh tôi vốn ôm chủ nghĩa cấp khích nay lại được đa số anh em đồng chí thúc hối tán thành, cho nên tôi càng quả quyết làm.
 {: .text-justify}
 
 ## Lập *"Việt Nam Quang Phục Hội"*
@@ -115,7 +118,7 @@ Chương trình Hội Quang Phục do tôi thảo ra, được toàn thể hội
 {: .text-justify}
 
 > 1. Tổng Vụ Bộ
-> - Bộ trưởng là Việt Nam Quang Phục Hội, Hội Trưởng Kỳ Ngoại Hầu Cường Để.
+> - Hội Trưởng là Kỳ Ngoại Hầu Cường Để.
 > - Phó Hội Trưởng là Hội Tổng Lý Phan Sào Nam.
 > 2. Bình Nghị Bộ: bộ này ba người làm hội viên, chọn trong ba Kỳ mỗi Kỳ một người.
 > - Bắc Kỳ: Nguyễn Thượng Hiền
@@ -150,13 +153,13 @@ Quân dụng phiếu in Quân kỳ và Hội kỳ
 </a>
 </cite>
 
-Lúc đầu tôi theo đường lối tuyên truyền chính sách với diễn tiến hòa bình. Tuy nhiên đến giờ cần phải vũ trang cách mạng, mà vũ trang cách mạng tất phải cần kinh tế mới tiến hành được. Mà muốn kinh tế cho đủ dùng cần phải có vốn.
+Lúc đầu tôi chỉ chủ trương tuyên truyền, cổ động một cách hòa bình. Tuy nhiên đến giờ cần phải vũ trang cách mạng, mà vũ trang cách mạng tất phải cần kinh tế mới tiến hành được.
 {: .text-justify}
 
 Nghĩ thế, tôi cũng làm liều tới ông Tô Thiếu Lâu mà cầu cạnh. Ông Tô Thiếu Lâu là người làm cách mạng ở Quảng Đông, đối với *"Quang Phục Hội"* rất đồng tình. Ông mới chỉ tôi cách dùng *"Quân Dụng Phiếu"*.
 {: .text-justify}
 
-Đây là một cách thức huy động vốn ở đất Lưỡng Quảng này. Ta sẽ phái người phân tán ở khắp nơi, đem tờ *"Quân Dụng Phiếu"* coi như là tờ giấy nợ mà đổi lấy tiền về. Sau này cách mạng thành công thì sẽ theo tờ phiếu này mà trả lại tiền. Việc này thành thì lấy tiền đổi lại phiếu khoán cũng rất dễ, rủi không thành thì cũng là một cách dối người lấy tiền theo lối văn minh vậy.
+Đây là một cách quyên tiền vẫn dùng ở đất Lưỡng Quảng. Ta sẽ phái người phân tán ở khắp nơi, đem tờ *"Quân Dụng Phiếu"* coi như là tờ giấy nợ mà đổi lấy tiền về. Sau này cách mạng thành công thì sẽ theo tờ phiếu này mà trả lại tiền. Việc này thành thì lấy tiền đổi lại phiếu khoán cũng rất dễ, rủi không thành thì cũng là một cách dối người lấy tiền theo lối văn minh vậy.
 {: .text-justify}
 
 Tôi liền ủy thác ông Hoàng Trọng Mậu đi với ông Tô, qua Hồng Kông tìm những người trong đảng cách mạng đã quen với việc ấy. Bí mật chế tạo, in thành phiếu khoán với 4 mệnh giá: 5$, 10$, 20$ và 100$. Mặt trước khắc *"Việt Nam Quang Phục Quân Quân Dụng Phiếu"*, chính giữa in số tiền, mặt sau khắc chữ Hán và chữ Quốc Ngữ ghi rõ đây là do *"Việt Nam Quang Phục Quân, Lâm Thời Chính Phủ"* phát hành. Người ký là Phan Sào Nam, người kiểm phát Hoàng Trọng Mậu.
@@ -173,18 +176,18 @@ Quảng Đông đầu thế kỷ 20
 </a>
 </cite>
 
-Coi như chuyện tổ chức phát hành *"Quân Dụng Phiếu"* đã xong. Nay đến bước vận động quyên góp trong ngoài. Ở ngoài thì nhớ sức viện trợ của Trung Quốc. Quân phí, quân nhu đều cầu người Trung giúp.
+Phiếu in xong, đến việc vận động quyên góp trong ngoài. Ở ngoài thì nhờ sức viện trợ của Trung Quốc. Quân phí, quân nhu đều cầu người Trung giúp.
 {: .text-justify}
 
-Lúc bấy giờ, chúng tôi một mặt phái người về trong nước vận động, một mặt phải lo lập một cơ quan để liên lạc với người Trung bên này. Cô Thiếu Lâm, Đặng Cảnh Á và các đồng chí Trung Quốc bàn với tôi rằng:
+Lúc bấy giờ, chúng tôi một mặt phái người về trong nước vận động, một mặt phải lo lập một cơ quan để liên lạc với người Trung bên này. Tô Thiếu Lâu, Đặng Cảnh Á và các đồng chí Trung Quốc bàn với tôi rằng:
 {: .text-justify}
 
-> Sự nghiệp cách mạng vốn trọng thực tế, nhưng cũng có lúc cũng cần hư danh. Chẳng qua nhờ hư trương thanh thế ban đầu mà thu được hậu thuẫn để có thực lực về sau. Nay thực lực các ông còn thiếu quá, cần phải tiến hành một hoạt động để hư trương thanh thế.\
+> Sự nghiệp cách mạng vốn trọng thực tế, nhưng có lúc cũng cần hư danh. Chẳng qua nhờ hư trương thanh thế ban đầu mà thu được hậu thuẫn để có thực lực về sau. Nay thực lực các ông còn thiếu quá, cần phải tiến hành một hoạt động để hư trương thanh thế.\
 >  \
 > Trước lập một cơ quan, tô vẽ mặt ngoài để người ta chú ý đến, khiến người Quảng Đông đây tưởng rằng các ông bên trong cũng đã có 5, 6 phần rồi. Đó cũng là một cách *"hư giả thực chi"* của nhà binh vậy.
 {: .notice .text-justify}
 
-Tôi nghe lời họ bàn và ý mình cũng không thấy vấn đề gì, mới quyết làm theo cách ấy. Số bạc 4000$ của Trần Kỳ Mỹ tiên sinh cấp cho dùng vào việc trên ngốn hết 2800$. Chúng tôi đặt ra *"Chấn Hoa Hưng Á Hội"*, thảo một chương trình và một bức tuyên ngôn đại lược như sau:
+Tôi nghe lời họ bàn cũng phải, mới quyết làm theo cách ấy. Số bạc 4000$ của Trần Kỳ Mỹ tiên sinh cấp cho dùng vào việc trên ngốn hết 2800$. Chúng tôi đặt ra *"Chấn Hoa Hưng Á Hội"*, thảo một chương trình và một bức tuyên ngôn đại lược như sau:
 {: .text-justify}
 
 > Trung Hoa đất lớn, người đông, của nhiều, chiếm dải đất lớn nhất ở Châu Á. Lại là nước giàu truyền thống văn hóa nhất ở Phương Đông. Thiên chức Trung Hoa đáng làm huynh trưởng cho toàn Á mà vun trồng các tiểu quốc ở Á Đông mới là tròn chức trách ấy. Còn như thời đại Mãn Thanh, vứt bỏ cái chức trách huynh trưởng ấy, thiệt là làm nhục cho Trung Hoa lắm.\
@@ -216,7 +219,7 @@ Trong nhà thiết lập một căn Y viện, trước cửa treo tấm bảng �
 Bộ vị chỉnh tề, quy mô cũng khả quan. Mặt ngoài của đảng cách mạng Việt Nam cũng vì thế mà nhiều người để ý vào. Đó âu cũng là tác dụng của cách hư trương thanh thế vậy.
 {: .text-justify}
 
-Hồi đó các nhà làm báo ở Quảng Đông nhiều người quen với tôi, giúp sức viết báo cổ xúy không ít. Trong khoảng hơn một tháng, người Trung ký tên xin vào *"Chấn Hoa Hưng Á Hội"* non hơn 200 người. Trong đó có cả những người thành danh ở thương trường, cũng có nhiều học giả, tri thức xin gia nhập. Ngày thành lập hội, Đặng Á Cảnh tiên sinh đứng dậy nói rằng:
+Hồi đó các nhà làm báo ở Quảng Đông nhiều người quen với tôi, giúp sức viết báo cổ xúy không ít. Trong khoảng hơn một tháng, người Trung ký tên xin vào *"Chấn Hoa Hưng Á Hội"* non hơn 200 người. Trong đó có cả những người thành danh ở thương trường, cũng có nhiều học giả, tri thức xin gia nhập. Ngày thành lập hội, Đặng Cảnh Á tiên sinh đứng dậy nói rằng:
 {: .text-justify}
 
 > Công cuộc viện Việt, trăm việc gì tiến hành cũng phải cần có tiền, mà phương pháp tiện nhất chính là phát hành *"Quân Dụng Phiếu"*. Nay *"Việt Nam Quang Phục Hội"* đã in ra *"Quân Dụng Phiếu"*, xin đồng bào cả thảy Hoa Việt vui lòng nhận mua cho.

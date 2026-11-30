@@ -11,9 +11,9 @@ parent:
 > **Trong tù – Phan Bội Châu**\
 >  \
 > Đầu hận bất tiên bằng bối đoạn,\
-> Tâm nan tịnh giữ quốc gia vong.\
+> Tâm nan tịnh dữ quốc gia vong.\
 > Giang sơn thặng ngã chi tàn cuộc,\
-> Hồn mông tùy quân thiệp viễn dương.\
+> Hồn mộng tùy quân thiệp viễn dương.\
 >  \
 > *Cụ Huỳnh Thúc Kháng dịch:*\
 >  \
@@ -31,6 +31,9 @@ Trận đánh đầu tiên của Thế chiến I – Trận Liege (08-1914)
 </a>
 </cite>
 
+> Phần cụ Phan kể ở ngôi "tôi" trong kỳ này theo *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956). Wei-he đổi một số chữ sang lời nay, lược đoạn và chia mục.
+{: .notice--info .text-justify}
+
 ## Tin buồn ở trong ngục
 Sở dĩ lúc đầu Long Tế Quang bắt tôi vì nghi ngờ chúng tôi có quan hệ với Trần Quýnh Minh (tỉnh trưởng trước đó của Quảng Đông). Nhà Chu Sư Thái cũng bị khám xét, nhưng may là chỉ thấy được những chứng cứ của Đảng cách mạng Việt Nam, chứ không có một tý gì quan hệ với Trần Quýnh Minh. Long còn bắt người con là Chu Thiết Sinh giam cầm 15 ngày tra đi hỏi lại, nhưng cũng không thấy liên hệ nên mới không nghi ngờ nữa.
 {: .text-justify}
@@ -38,7 +41,7 @@ Sở dĩ lúc đầu Long Tế Quang bắt tôi vì nghi ngờ chúng tôi có q
 Nhưng Long vẫn coi chúng tôi là món hàng ngon để đem đi buôn chác với người Pháp. Long giam chúng tôi ở Sở Lục Quân để kỳ kèo nhằm xin mượn đường xe lửa lên Vân Nam để đánh Đường Kế Nghiêu. Thật không ngờ có một ngày tính mạng tôi lại chẳng khác gì một món hàng để trao đổi!
 {: .text-justify}
 
-May nhờ trời thương, lúc bất giờ Tổng lý ở Bắc Kinh là Đàm Kỳ Thụy tiên sinh, người quân tử nhân hậu, xưa nay đối với Đảng ta bảo hộ rất nhiều. Lại may có Mai Sơn tiên sinh (Nguyễn Thượng Hiền) lúc đó đang ở Bắc Kinh. Anh em ta ở Quảng Đông đánh điện gấp cho tiên sinh cần cứu ông Đoàn. Đoàn lúc này là Bộ Trưởng Lục Quân, lấy mệnh lệnh của Bộ đánh điện lại cho Long, bảo Long phải giữ lại hai người chúng tôi.
+May nhờ trời thương, lúc bấy giờ ở Bắc Kinh có Đoàn Kỳ Thụy tiên sinh, người quân tử nhân hậu, xưa nay đối với Đảng ta bảo hộ rất nhiều. Lại may có Mai Sơn tiên sinh (Nguyễn Thượng Hiền) lúc đó đang ở Bắc Kinh. Anh em ta ở Quảng Đông đánh điện gấp cho tiên sinh cần cứu ông Đoàn. Đoàn lúc này là Bộ Trưởng Lục Quân, lấy mệnh lệnh của Bộ đánh điện lại cho Long, bảo Long phải giữ lại hai người chúng tôi.
 {: .text-justify}
 
 Long bất đắc dĩ mới giam tôi ở Quan Âm Sơn. Cấm tuyệt người nước ta không ai được đi lại thăm hỏi, và cũng không cho tôi gặp người ngoài. Thế nhưng với lãnh sự Pháp thì nói là đã chém tôi rồi. Vì Long vừa muốn mua chuộc người Pháp mà lại sợ trái mệnh lệnh Bắc Kinh, nên chỉ một mình tôi là vừa có cả tin sống và chết lẫn lộn. Còn cụ Mai Lão Bạng thì giam riêng ở dinh cảnh sát.
@@ -50,7 +53,7 @@ Trong suốt 4 năm trong tù, tôi tuyệt không thấy mặt một người n
 Sinh hoạt trong lao khổ nhất là không có rượu uống. Một năm bảy tháng họa may được một bầu rượu thì cho là sung sướng tuyệt vời. Đến như đồ nhắm rượu thì chỉ có văn tự ở trong bụng nhả ra là rất ngon rồi!
 {: .text-justify}
 
-Năm Giáp Dần (1914) đầu tháng 7, tôi vào nhà giam được 8 tháng，trong suốt thời gian đó Á Tam thường mua báo cho tôi xem rồi tôi đọc lại cho nghe. Một ngày kia, trong lúc đọc Quốc Dân Nhật Báo, thấy một hàng chữ to **Âu Châu Chiến Vận Khi Hỷ**, tôi xem đoạn này xong, tưởng ngỡ cách mạng trong nước sẽ tận dụng được thời cơ, để người trong ngục như tôi được vỗ tay hoan hỉ. Nào có biết từ đó về sau thì những tin xấu, tin buồn trùng trùng điệp điệp kéo tới!
+Năm Giáp Dần (1914) đầu tháng 7, tôi vào nhà giam được 8 tháng,trong suốt thời gian đó Á Tam thường mua báo cho tôi xem rồi tôi đọc lại cho nghe. Một ngày kia, trong lúc đọc Quốc Dân Nhật Báo, thấy một hàng chữ to **Âu Châu Chiến Vân Khởi Hĩ**, tôi xem đoạn này xong, tưởng ngỡ cách mạng trong nước sẽ tận dụng được thời cơ, để người trong ngục như tôi được vỗ tay hoan hỉ. Nào có biết từ đó về sau thì những tin xấu, tin buồn trùng trùng điệp điệp kéo tới!
 {: .text-justify}
 
 Than ôi! Trong 4 năm này, vô số trai gái ở trong nước lòng son máu nóng, vì nước vì nòi mà hy sinh quên mình, còn tôi lại may mắn sống sót. Ôi! Trời quá thương chăng!
@@ -68,15 +71,15 @@ Bây giờ đem những hung tin nghe được trong ngục biên lược ra th�
 7. Ông Lâm Đức Mậu, ông Giáo Trung bị bắt ở Thái Lan.
 8. Ông Lâm Đức Mậu, ông Giáo Trung đồng một ngày tuận nghĩa ở Hà Nội.
 9. Ông Nguyễn Trọng Thường về nước bị bắt.
-10. Ông Hoàng Trọng Mậu, ông Trần Hữu Lức tuận nghĩa ở Hà Nội.
+10. Ông Hoàng Trọng Mậu, ông Trần Hữu Lực tuận nghĩa ở Hà Nội.
 11. Vua Duy Tân cách mạng thất bại.
 12. Nam Xương (Thái Phiên) tiên sinh tuận nghĩa. Ông là người nhiệt tâm, đại nghĩa, lại có tài kinh tế và biện sự, là cộng sự với các ông Tiểu La và Ngư Hải đã lâu năm.
 {: .text-justify}
 
-Than ôi! Thảm thay! Hơn ba năm sống gửi nhà lao, mà những tin tức lọt vào tai hết thảy là hơi buồn khí giận, còn gì là cái thú của người sống nữa đâu! Nên tôi ở trong ngục đã tuyệt thực bảy ngày, mong cho được chết. Dè đâu trong lúc ấy thì nghe được cái tin Châu Âu đại chiến nổi lên, tôi mừng quá lại ăn, lại cứ sống. Nhưng nào có biết cái buồn là sự thật, mà cái mừng là chiêm bao đâu!
+Than ôi! Thảm thay! Hơn ba năm sống gửi nhà lao, mà những tin tức lọt vào tai hết thảy là hơi buồn khí giận, còn gì là cái thú của người sống nữa đâu! [Trước đó, hồi mới vào ngục,] tôi đã tuyệt thực bảy ngày, mong cho được chết. Dè đâu trong lúc ấy thì nghe được cái tin Châu Âu đại chiến nổi lên, tôi mừng quá lại ăn, lại cứ sống. Nhưng nào có biết cái buồn là sự thật, mà cái mừng là chiêm bao đâu!
 {: .text-justify}
 
-## Lãnh Sự Đức-Áo hỏi thăm Đảng cách mạng Việt Nam
+## Công Sứ Đức-Áo hỏi thăm Đảng cách mạng Việt Nam
 Tháng 9, năm Ất Mão (1915), tôi đang rầu rĩ trong ngục, bỗng Á Tam đưa cho tôi một bức thư kín. Mở ra xem mới hay ông Đặng Tử Kính ở Thái Lan qua Quảng Đông biên thư gửi tôi.
 {: .text-justify}
 
@@ -92,12 +95,12 @@ Tôi nghĩ cụ Mai Sơn (Nguyễn Thượng Hiền) tiên sinh mới từ Bắc
 Cụ Mai Sơn đến Thái Lan, đi đến cửa Công Sứ nước Đức thì đã có người chờ sẵn ở cửa. Vừa đưa danh thiếp vào tức khắc hai Công Sứ ra tận cửa, bắt tay hai người mình, rồi dắt nhau đi tản bộ. Đến chỗ không có bóng người, Công Sứ nước Đức lấy ra 1 vạn bạc tiền Thái trao cho hai cụ bảo:
 {: .text-justify}
 
-> Chính thức giúp cho các ngài nay chưa phải là thời cơ. Một vạn đồng bạc này gọi là thay một cốc cafe, kết giao với người quý quốc vậy. Nếu ở trong nước, các ngài làm sao cho phát sinh ra một việc ảnh hưởng lớn, đến tận tai Chính phủ hai nước chúng tôi, tất nhiên hai nước chúng tôi sẽ tiếp tục giúp cho.\
+> Chính thức giúp cho các ngài nay chưa phải là thời cơ. Một vạn đồng bạc này gọi là thay một chén cà phê, kết giao với người quý quốc vậy. Nếu ở trong nước, các ngài làm sao cho phát sinh ra một việc ảnh hưởng lớn, đến tận tai Chính phủ hai nước chúng tôi, tất nhiên hai nước chúng tôi sẽ tiếp tục giúp cho.\
 >  \
 > Nếu việc không thành thì cũng coi như là giúp đỡ vậy. Nay số tiền chút đỉnh này là xuất tự ý của hai người chúng tôi, còn chưa phải là ý của Chính phủ hai nước chúng tôi đâu.
 {: .notice .text-justify}
 
-Xem việc này tuy nhỏ, những cũng đủ thấy được tinh thần người Đức lúc hành sự, không chuộng hư văn, không đánh trống khua chiêng. Lúc đầu tự tìm kiếm lấy Đảng ta, sau lại vứt vạn bạc như không. Khi trao bạc thì ở vào chốn không người, lại yêu cầu mình làm cho có ảnh hưởng thì mới tin và hẹn trước cho vài trăm vạn để mình có hy vọng.
+Xem việc này tuy nhỏ, nhưng cũng đủ thấy được tinh thần người Đức lúc hành sự, không chuộng hư văn, không đánh trống khua chiêng. Lúc đầu tự tìm kiếm lấy Đảng ta, sau lại vứt vạn bạc như không. Khi trao bạc thì ở vào chốn không người, lại yêu cầu mình làm cho có ảnh hưởng thì mới tin và hẹn trước cho vài trăm vạn để mình có hy vọng.
 {: .text-justify}
 
 Thân mật mà hàm ý tinh tế như thế, trọng việc nước mà kết người ngoài, không để ra một tí sơ hở. So với cách hành sự của người nước ta, được như thế có bao nhiêu người? Nghĩ mà chạnh lòng!
@@ -111,7 +114,7 @@ Một vạn đồng bạc từ Thái đến Quảng Đông, anh em đồng chí 
 - Một phần thì cấp cho Hoàng Trọng Mậu, toan đánh đường Hà Khẩu - Vân Nam.
 {: .text-justify}
 
-Số bạc này tính ra chỉ có 8000$ mà công dụng chia ra nhiều ngả thì thất bại là chắc rồi. Võ Mẫn Kiến, Nguyễn Hải Thần cùng mươi người anh em đánh lén một đồn Tây ở Lạng Sơn, cuối cùng thất bại lại còn có người bị thương. Hoàng Trọng Mậu thất bại nhiều lần từ Vân Nam về Quảng Tây, rồi qua Hồng Kông để đi qua Thái, cuối cùng bị bắt tại đây.
+Số bạc này [đổi ra bạc Trung Quốc] tính ra chỉ có 8000$ mà công dụng chia ra nhiều ngả thì thất bại là chắc rồi. Võ Mẫn Kiến, Nguyễn Hải Thần cùng mươi người anh em đánh lén một đồn Tây ở Lạng Sơn, cuối cùng thất bại lại còn có người bị thương. Hoàng Trọng Mậu thất bại nhiều lần từ Vân Nam về Quảng Tây, rồi qua Hồng Kông để đi qua Thái, cuối cùng bị bắt ở Hồng Kông.
 {: .text-justify}
 
 Ôi thôi! Vì ý kiến mà chia ra phe phái, hỏng đi việc nước. Đây là bài học mà chúng ta phải trông theo mà làm gương vậy!
@@ -144,10 +147,10 @@ Không lâu sau lại tiếp được bức thư của ông Trần Hữu Công n
 Được giấy Trần như thế, tôi lại nóng lòng qua Nhật Bản. Mặt ngoài thì hội lại với Lê Dư, mặt trong muốn gặp lại những chính khách Nhật ngày xưa như Inukai Tsuyoshi, Fukushima Yasumasa để thăm dò chân tướng mối quan hệ với Đức.
 {: .text-justify}
 
-Lần này tôi ở Nhật hơn bốn tháng, mà món tiền ông Lê hứa với tôi không phải một lần trao ngay mà mỗi tháng cấp cho một ít. Ba tháng sau thì mới được hơn 1000$. Tôi vì nóng lòng về nước, được số ấy cũng đã là hay rồi. Tháng 7 năm ấy cùng với ông Trần Hữu Châu về Hàng Châu. Tại đây thì nhận được thư của hai ông Trương Quốc Uy và Lê Ấp Tốn gửi lại.
+Lần này tôi ở Nhật hơn bốn tháng, mà món tiền ông Lê hứa với tôi không phải một lần trao ngay mà mỗi tháng cấp cho một ít. Ba tháng sau thì mới được hơn 1000$. Tôi vì nóng lòng về nước, được số ấy cũng đã là hay rồi. Tháng 7 năm Mậu Ngọ (1918), tôi cùng với ông Trần Hữu Công về Hàng Châu. Tại đây thì nhận được thư của hai ông Trương Quốc Uy và Lê Ấp Tốn gửi lại.
 {: .text-justify}
 
-Nguyên hai ông này xuất dương lúc *"Việt Nam Quang Phục Hội"* mói thành lập, từng ở Quảng Đông sống cùng với tôi. Quang Phục Hội giải tán, hai ông lên Bắc Kinh vào học trường sĩ quan. Sau khi tốt nghiệp thì lưu lại Bắc Kinh.
+Nguyên hai ông này xuất dương lúc *"Việt Nam Quang Phục Hội"* mới thành lập, từng ở Quảng Đông sống cùng với tôi. Quang Phục Hội giải tán, hai ông lên Bắc Kinh vào học trường sĩ quan. Sau khi tốt nghiệp thì lưu lại Bắc Kinh.
 {: .text-justify}
 
 Trong thời kỳ Châu Âu đại chiến, hai ông bôn tẩu vận động người Đức. Nhưng Công Sứ Đức ở Bắc Kinh lại giữ thái độ chần chừ, nên chưa có dịp gì hay. Tới bây giờ, người Đức ở Thiên Tân tô giới mới được lệnh của Công Sứ Đức mà thăm tìm Đảng cách mạng ta. Họ liên hệ với hai ông Trương, Lê và dặn rằng phải lập một bản hợp đồng, hai bên có người trọng yếu ký mới được.

@@ -15,11 +15,14 @@ Thực dân pháp xử tử phạm nhân ở Hà Nội (1908)
 </a>
 </cite>
 
+> Phần kể ở ngôi "tôi" là lời Phan Bội Châu: hai mục đầu theo *"Tự Phán"* (bản Việt văn của chính tác giả, Anh Minh, Huế, 1956), mục cuối theo chương *"Long Tế Quang bắt tôi hạ ngục"* trong *"Ngục Trung Thư"* (bản dịch Đào Trinh Nhất, Hà Nội, 1945); wei-he sửa chính tả, lược đoạn và chia mục.
+{: .notice--info .text-justify}
+
 ## Tiến hành bạo động
 Tôi viết đến đoạn sử này, thiệt là nuốt đau, quẹt nước mắt mà vẫn không nỡ viết. Bởi vì hy sinh mất những người đồng bào có chí khí, tâm huyết. Vì trông mong cho vận mệnh nước nhà được sống lại, lo hạnh phúc của đại đa số, mà nhận cái thống khổ của thiểu số.
 {: .text-justify}
 
-Than ôi! Việc đời quá chừng trắc trở, cơ trời quá khó đoán định. Hy sinh oan đồng bào, đồng chí mà không có kết quả gì! Thiệt là đại tội cực ác của tôi, mãi đến giờ vẫn tôi vẫn chưa nguôi ngoai được.
+Than ôi! Việc đời quá chừng trắc trở, cơ trời quá khó đoán định. Hy sinh oan đồng bào, đồng chí mà không có kết quả gì! Thiệt là đại tội cực ác của tôi, mãi đến giờ tôi vẫn chưa nguôi ngoai được.
 {: .text-justify}
 
 Mùa thu Nhâm Tý (1912), sau khi *"Hội Quang Phục"* được thành lập, tôi tiếp ba ủy viên ở trong nước ra, cả thảy đều nói rằng:
@@ -51,7 +54,7 @@ Thiệt ý tôi lúc đầu nào có phải vậy đâu! Than ôi, trỏ một �
 Lại vì việc lựu đạn, mà Chính phủ Pháp mới có cớ kiện chúng tôi với Chính phủ Trung Hoa. Tố rằng cơ quan chúng tôi chứa chấp quân sát nhân, mà tên Phàn Sao Nam *(chính là tôi)* là tên đầu sỏ. Công sứ Pháp ở Bắc Kinh đôi ba lần yêu cầu Chính phủ Trung Hoa dẫn độ phạm nhân.
 {: .text-justify}
 
-May mà lúc đó Tổng Thống Trung Hoa là Viên Thế Khải cũng là một tay cứng cỏi. Kỳ Ngoại Hầu từng đến Bắc Kinh yết kiến họ Viên. Viên sai Tổng Lý Đàm Kỳ Thụy thay mặt, tỏ ý hoan nghênh. Đàm có nói rằng:
+May mà lúc đó Tổng Thống Trung Hoa là Viên Thế Khải cũng là một tay cứng cỏi. Kỳ Ngoại Hầu từng đến Bắc Kinh yết kiến họ Viên. Viên sai Tổng Lý Đoàn Kỳ Thụy thay mặt, tỏ ý hoan nghênh. Đoàn có nói rằng:
 {: .text-justify}
 
 > Chờ trong khoảng 5 năm, Đại Tổng Thống thu xếp việc Trung Quốc xong, sẽ có một ngày thị uy với ngoại quốc.\
@@ -81,10 +84,14 @@ Chúng tôi nghe mà mừng khôn siết. Ngờ đâu sao đổi vật dời, s�
 Trung Hoa đệ nhị cách mạng nổi lên, quân Quốc Dân đảng đánh Viên Thế Khải, ba tỉnh cạnh bên Hồ Nam đã nghe tiếng súng đùng đùng, mà Hồ Nam cũng tức khắc tuyên chiến. Những người vừa hôm qua nói chuyện, hôm nay tay chân đã phải cuống quýt việc binh, nào còn thì giờ nghĩ đến việc khác.
 {: .text-justify}
 
-Chúng tôi đành lìa Hồ Nam. Kết quả chỉ được 300$ tiền đi đường chạy về Quảng Đông. Việc đời biến hóa mau chúng không ngờ, thật không có gì lạ hơn thế!
+Chúng tôi đành lìa Hồ Nam. Kết quả chỉ được 300$ tiền đi đường chạy về Quảng Đông. Việc đời biến hóa mau chóng không ngờ, thật không có gì lạ hơn thế!
 {: .text-justify}
 
 ## Long Tế Quang bắt tôi hạ ngục
+
+> Từ đây đến hết kỳ là chương cuối *"Ngục Trung Thư"*, cụ Phan viết trong ngục Quảng Châu cuối năm Quý Sửu (đầu 1914), ba ngày sau khi bị bắt.
+{: .notice--info .text-justify}
+
 Mùa hạ năm đó (1913), ở tỉnh thành Quảng Đông có việc quân lính nổi dậy gây biến, cốt đánh đổ Đô đốc Trần Cảnh Hoa, làm cho Trần phải chạy. Long Tế Quang kéo binh tới, tự lãnh chức Đô đốc Quảng Đông.
 {: .text-justify}
 
@@ -109,7 +116,7 @@ Cách không bao lâu, có tin báo rằng quan Toàn quyền Đông Pháp sắp
 Nguyên trước Hoàng quân Trọng Mậu có việc đi Vân Nam và Phan quân Bá Ngọc hồi xuống tàu đi Nhật Bản, đều căn dặn tôi nêu liệu cơ mà từ giã Quảng Đông kẻo nguy. Song tôi suy nghĩ các bạn đồng chí đang ở Quảng Đông với mình vô số, mình không đành lòng nào lo riêng một mình. Vì đó mà tôi cứ do dự chần chờ, mới vương lấy tai ách bây giờ. Đó là cái hiệu quả tôi không khôn và tôi vô dũng ra vậy.
 {: .text-justify}
 
-Ban đầu mới bị bắt, tôi vẫn tự nghĩ rằng mình không đến nỗi phải chết. Đến lúc thấy cách thức chúng áp giải mình đi dọc đường, nào xiềng tay, nào trói chặt, dẫn về tới ngục thất. Rồi lại giam trong ngục thất chung một chỗ với bọn tử tù, bấy giờ tôi mới biết rằng họ Long đã coi tôi là hạng tù chính trị rồi, vậy thì ngày giờ tôi chết gần đến nơi mất rồi!
+Ban đầu mới bị bắt, tôi vẫn tự nghĩ rằng mình không đến nỗi phải chết. Đến lúc thấy cách thức chúng áp giải mình đi dọc đường, nào xiềng tay, nào trói chặt, dẫn về tới ngục thất. Rồi lại giam trong ngục thất chung một chỗ với bọn tử tù, bấy giờ tôi mới biết rằng Đô đốc Long Tế Quang không đãi tôi là hạng tù chính trị, vậy thì ngày giờ tôi chết gần đến nơi mất rồi!
 {: .text-justify}
 
 Từ khi xuất dương tới giờ, tôi được nếm mùi ở tù, lần này là lần thứ nhất. Nhưng Mai quân hơn tôi, lần này ông vào ngục là lần thứ ba rồi.
@@ -119,13 +126,13 @@ Vào ngục bữa đầu, tôi với Mai quân ở chung một xà lim. Đêm h�
 {: .text-justify}
 
 > 飃蓬我輩各他鄉\
-> Phiêu bồng ngã tối các tha hương;\
+> Phiêu bồng ngã bối các tha hương;\
 > 辛苦偏君分外嘗\
 > Tân khổ thiên quân phận ngoại thường.\
 > 性命幾回頻死地\
 > Tính mạng kỷ hồi tần tử địa.\
 > 鬚眉三度入囹堂\
-> Tu-mi tâm độ nhập linh đường.\
+> Tu-mi tam độ nhập linh đường.\
 > 驚人事業天陶鑄\
 > Kinh nhơn sự nghiệp thiên đào chú;\
 > 不世風雲帝主張\
@@ -133,7 +140,7 @@ Vào ngục bữa đầu, tôi với Mai quân ở chung một xà lim. Đêm h�
 > 假使前途盡夷坦\
 > Giả-sử tiền đồ tận di thản.\
 > 英雄豪傑也庸常\
-> Anh hùng hào kiệt giã dung thường\
+> Anh hùng hào kiệt dã dung thường\
 >  \
 > *Đại ý là:*\
 >  \
@@ -188,7 +195,7 @@ Thì chí muốn đổ máu ra mua sự tự do, đánh đổi cái kiếp tôi 
 Tuy vậy, tôi nghĩ trong thế giới chẳng lẽ nào có một con nước hễ đã xuống rồi thì không bao giờ nó lại lên, chẳng lẽ nào có một cuộc đời hễ đã thành rồi thì không có lúc thay đổi. Bởi vậy cái cuộc thất bại của tôi tạo ra ngày nay, biết đâu không phải là cái phước cho quốc dân ta sau này?
 {: .text-justify}
 
-Than ôi! Dòng dõi Hùng Vương chưa chết hết, chuyện cũ Lê Hoàng còn mới hoài, phàm là quốc dân ta, ai hoài bão chí muốn như ta, tất có ngàn ta, muôn ta, ức triệu ta, nên lấy việc thất bại trước của tôi mà răn mình, để cho được trở nên những người năng lực, không đợi tới chín lần đứt tay mới hay thuốc!
+Than ôi! Dòng dõi Hùng Vương chưa chết hết, chuyện cũ Lê Hoàng còn mới hoài, phàm là quốc dân ta, ai hoài bão chí muốn như ta, tất có ngàn ta, muôn ta, ức triệu ta, nên lấy việc thất bại trước của một ta mà răn mình, để cho được trở nên những người năng y, không đợi tới chín lần đứt tay mới hay thuốc!
 {: .text-justify}
 
 Tôi lại nghĩ tôi là một người trong tay không có lấy một tấc sắt, trên mặt đất cũng không có lấy một chỗ nào đứng chân, chẳng qua mình chỉ là một thằng tay không chân trắng, sức yếu tài hèn, lại đòi vật lộn với hùm beo có nanh dài vuốt nhọn. 
@@ -200,7 +207,7 @@ Ai biết lòng mình thì than tiếc dùm mình mà nói: *Gan to!*
 Ai muốn bắt lỗi mình thì bảo mình: *Ngu quá!*
 {: .text-justify}
 
-Tóm lại, trong đời người thật không có ai ngu dại như tôi. Nếu có phải tính mạng của tôi đến ngày hôm nay là ngày cùng rồi, khi tôi chết, người ta cứ đặt tên hèm cho tôi là *"Kỳ ngu"* thì đúng lắm, không đổi được chữ nào khác hơn. Nhưng nếu mà tôi không chết, thì rồi sau thấy beo cọp há lại không thể đánh được ư? Xin quốc dân ta nên xem gương tôi mà tự răn lấy mình.
+Tóm lại, trong đời người thật không có ai ngu dại như tôi. Nếu có phải tính mạng của tôi đến ngày hôm nay là ngày cùng rồi, khi tôi chết, người ta cứ đặt tên hèm cho tôi là *"Kỳ ngu"* thì đúng lắm, không đổi được chữ nào khác hơn. Nhưng nếu muôn một mà tôi không chết, thì rồi sau thấy beo cọp há lại không thể đánh được ư? Xin quốc dân ta nên xem gương tôi mà tự răn lấy mình.
 {: .text-justify}
 
 > Lịch ta ngày 25 tháng chạp năm Quý Sửu (1913),\
