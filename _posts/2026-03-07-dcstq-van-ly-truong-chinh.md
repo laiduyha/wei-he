@@ -169,7 +169,7 @@ Mười sáu chữ viết ở Tỉnh Cương Sơn năm 1928 có bốn vế, và 
 {: .text-justify}
 
 > <cite>
-Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang zh.wikipedia:
+Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang Wikipedia:
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%83%E6%9C%83%E8%AD%B0">八七会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%BC%80%E6%85%A7">杨开慧</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E6%88%98">中原大战</a>,
@@ -177,6 +177,7 @@ Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Qu�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B9%98%E6%B1%9F%E6%88%98%E5%BD%B9">湘江战役</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE">遵义会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B8%A1%E8%B5%A4%E6%B0%B4">四渡赤水</a>,
+<a target="_blank" href="https://en.wikipedia.org/wiki/Battle_of_Chishui_River">Battle of Chishui River (en)</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E7%BA%A2%E5%86%9B%E6%B8%A1%E8%BF%87%E9%87%91%E6%B2%99%E6%B1%9F%E6%88%98%E6%96%97">中央红军渡过金沙江战斗</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%A4%E6%B2%B3%E5%8F%A3%E4%BC%9A%E8%AE%AE">两河口会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%93%88%E8%BE%BE%E9%93%BA%E4%BC%9A%E8%AE%AE">哈达铺会议</a>,
