@@ -165,8 +165,97 @@ Chu Ân Lai chăm chú lắng nghe Trương Học Lương trình bày chủ trư
 Trương Học Lương rất vừa lòng với câu trả lời của Chu Ân Lai. Cuộc mật đàm kéo dài đến 4 giờ sáng hôm sau. Trước khi chia tay, Trương tặng Chu tập bản đồ Trung Quốc vừa mới xuất bản với lời nguyện cùng nhau bảo vệ Tổ quốc.
 {: .text-justify}
 
-Đoàn Trung Cộng trở về Ngoã Dao Bảo báo cáo Mao Trạch Đông, khi đi năm người, nay thêm Lưu Đỉnh nữa là sáu. Đúng như dự tính, lúc 12 giờ đêm ngày 9 tháng 4 năm 1936, sau khi Chu Ân Lai mật đàm với Trương Học Lương, Mao Trạch Đông đã điện báo cho Trương Văn Thiên hoãn phát lệnh "thảo Tưởng".
+Đoàn Trung Cộng trở về Ngõa Dao Bảo báo cáo Mao Trạch Đông, khi đi năm người, nay thêm Lưu Đỉnh nữa là sáu. Đúng như dự tính, lúc 12 giờ đêm ngày 9 tháng 4 năm 1936, sau khi Chu Ân Lai mật đàm với Trương Học Lương, Mao Trạch Đông đã điện báo cho Trương Văn Thiên hoãn phát lệnh "thảo Tưởng".
 {: .text-justify}
 
 Ngày 5 tháng 5 năm 1936, với danh nghĩa Chủ tịch nước Cộng hòa Xô-viết nhân dân Trung Hoa, Chủ tịch Hội đồng quân sự Hồng quân cách mạng nhân dân Trung Quốc, Mao Trạch Đông và Chu Đức trong "Thông điệp đình chiến, hòa đàm, nhất trí kháng Nhật" đã không sử dụng thuật ngữ "quân bán nước Tưởng Giới Thạch" nữa mà thay bằng cách gọi "ông Tưởng Giới Thạch" trung tính, không khinh không trọng. Ngày 1 tháng 9 năm đó (1936), Trung Cộng ban hành chỉ thị nội bộ chuyển khẩu hiệu "kháng Nhật phản Tưởng" thành *"bức Tưởng kháng Nhật"*.
 {: .text-justify}
+
+## Những mật sứ của Tưởng Giới Thạch
+
+Cũng trong năm 1936, Tưởng Giới Thạch đi tìm Trung Cộng, theo những đường khác. Muốn kể từ phía ông thì phải lùi lại gần một năm, về Nam Kinh, ngày 1 tháng 11 năm 1935. Hôm đó khai mạc kỳ họp thứ 6 Ban chấp hành trung ương khóa 4 của Quốc dân đảng. Từ ngày 28 tháng 1 năm 1932, đảng này vận hành theo "thể chế Tưởng - Uông": Uông Tinh Vệ nắm chính quyền, Tưởng nắm quân đội, hai người cùng nắm đảng. Bảy giờ sáng các ủy viên viếng lăng Tôn Trung Sơn, chín giờ nghe Uông đọc diễn văn khai mạc chừng hai mươi phút, rồi ra sân chụp ảnh. Hơn một trăm người xếp thành năm hàng, ở giữa đặt hai ghế cho Uông và Tưởng. Tưởng không ra chụp, nên một ghế bỏ trống.
+{: .text-justify}
+
+Chín giờ ba mươi lăm, chụp xong, mọi người đứng dậy quay vào hội trường. Trong đám ký giả có tiếng hô "đả đảo quân bán nước", rồi ba phát súng, cả ba trúng Uông. Trương Tĩnh Giang nằm rạp xuống đất, Khổng Tường Hy chui vào gầm một chiếc ô tô gần đó. Chỉ Trương Học Lương quay người ôm ngang lưng hung thủ và đá văng khẩu súng lục khỏi tay y, trước khi vệ sĩ ập tới.
+{: .text-justify}
+
+Tưởng nghe súng thì cùng vệ sĩ chạy ra, quỳ xuống bên Uông. Uông người đầy máu, nghĩ mình sắp chết. Ông dặn lại Tưởng, còn vợ ông là bà Trần Bích Quần thì nhìn khắp lượt các ủy viên trung ương rồi hất hàm về phía Tưởng:
+{: .text-justify}
+
+> — Tưởng tiên sinh, thế là huynh đã rõ, sau khi ta chết, mọi công việc chỉ mình huynh gánh vác – Uông nói.\
+>  \
+> — Ông không muốn Uông tiên sinh đây làm việc thì nói toạc ra, chồng tôi cũng chẳng thèm, cớ sao lại phái người hãm hại? – Trần Bích Quần nói.
+{: .notice .text-justify}
+
+Tưởng không đáp, cùng mọi người đưa Uông đi bệnh viện. Báo chí nghi ông đứng sau vụ ám sát. Hung thủ là Tôn Phượng Minh, phóng viên Thông tấn xã Thần Quang, và theo lời y khai, ba viên đạn vốn dành cho Tưởng. Thể chế Tưởng - Uông dừng ở đó. Ngày 12 tháng 11, Quốc dân đảng khai mạc gấp đại hội khóa 5. Ngày 7 tháng 12, Ban chấp hành trung ương bầu Hồ Hán Dân làm chủ tịch đảng, Tưởng làm phó. Hồ đang ở nước ngoài, nên một mình Tưởng nắm cả đảng, chính quyền và quân đội.
+{: .text-justify}
+
+Quyền vào tay một người, thì tiếng trách cũng dồn về một người. Tưởng giữ chính sách "yên trong rồi mới dẹp ngoài": đánh Hồng quân trước, chống Nhật sau. Năm 1935, có người gửi "tặng" ông một chiếc váy đàn bà, kèm bài thơ chê ông không dám kháng Nhật. Năm giờ chiều ngày 26 tháng 12 năm 1935, trung tướng Tục Phạm Đình dùng gươm tự sát trước lăng Tôn Trung Sơn, để lại một bài thơ kêu gọi đánh giặc. Theo sách, những ngày cuối năm 1935 Tưởng thấy mình đành phải hòa đàm với Trung Cộng, nhưng theo cách của riêng ông.
+{: .text-justify}
+
+Tưởng đọc văn kiện Đại hội 7 của Quốc tế Cộng sản, họp ở Mạc Tư Khoa tháng 7 và tháng 8 năm 1935, và thấy lãnh đạo Quốc tế tán thành đề nghị lập chính phủ quốc phòng thống nhất toàn Trung Quốc của đoàn đại biểu Trung Cộng. Ông từng sang Liên Xô và từng tới chào lãnh đạo Quốc tế Cộng sản, nên biết Quốc tế là cấp trên của Trung Cộng. Ông tính nhờ Liên Xô bắc cầu tới Quốc tế, đề nghị lập Đồng minh Trung - Xô kháng Nhật, và như thế thì Trung Cộng phải "quy phục". Sách gọi nước cờ này là "bỏ gần mà cầu xa".
+{: .text-justify}
+
+Người được chọn đi là Trần Lập Phu. Chú ruột ông, Trần Kỳ Mỹ, là người dẫn Tưởng vào chính trường từ thời Đồng minh hội và kết nghĩa anh em với Tưởng. Trần Lập Phu học mỏ ở Mỹ, năm 1926 làm thư ký cơ yếu cho Tưởng, năm 1928 làm chủ nhiệm cục điều tra trung ương Quốc dân đảng, đứng đầu CC (Central Club), tổ chức đặc vụ của Tưởng, và ở đại hội khóa 5 vào thường vụ Ban chấp hành trung ương. Sau lễ Noel năm 1935, ông cùng một người nữa là Trương Xung đổi tên thành Lý Dung Thanh và Giang Phàm Nam, làm "tùy viên" cho đại sứ Trung Hoa dân quốc ở Đức, rồi xuống tàu Potsdam đi châu Âu.
+{: .text-justify}
+
+Hành trình được giữ kín mà tình báo Nhật vẫn lần ra. Hai người tới Ý, đang liên lạc với Mạc Tư Khoa thì báo Nhật đăng tin *"mật sứ của Tưởng Giới Thạch muốn thăm Liên Xô"*. Tưởng gọi hai người về. Họ vừa tới Tân Cương thì lại nhận điện của Tưởng bảo quay sang Mạc Tư Khoa, cùng Đặng Văn Nghi làm cho xong việc.
+{: .text-justify}
+
+> Đặng Văn Nghi, 31 tuổi, người Hồ Nam, học khóa 1 trường quân sự Hoàng Phố, rồi sang Liên Xô học thêm hai năm. Về nước, ông làm phó ban chính trị của trường, giúp việc cho trưởng ban là Chu Ân Lai. Từ năm 1928 ông làm thư ký và tham mưu tùy tùng cho Tưởng; mùa đông năm 1931 sang Liên Xô làm võ quan ở đại sứ quán Trung Hoa dân quốc.
+{: .notice--info .text-justify}
+
+Lúc Trần, Trương vừa xuống tàu Potsdam, Đặng Văn Nghi đang rời Nga về nước báo cáo. Ông vừa tới Tân Cương thì ngày 9 tháng 12, tờ "Thời báo cứu quốc" của Trung Cộng ra ở Paris đăng bài phát biểu của đoàn đại biểu Trung Cộng tại Quốc tế Cộng sản. Lần đầu tiên bài viết gọi Tưởng là *"Tưởng Tổng Tư lệnh Nam Kinh"*, và đòi chấm dứt nội chiến, đoàn kết mọi đảng phái, mọi quân đội để chĩa súng vào quân xâm lược. Đọc được bài này, Tưởng bảo Đặng quay lại Mạc Tư Khoa, cùng Trần và Trương tìm cách gặp đại diện Trung Cộng ở Quốc tế.
+{: .text-justify}
+
+Đây là lần đầu kể từ năm 1927 Quốc - Cộng ngồi lại với nhau, nhưng ở nước người. Đặng Văn Nghi trao cho Vương Minh, đại diện Trung Cộng ở Quốc tế, ba điều kiện của Tưởng. Một, giải tán chính phủ Xô-viết, người của chính phủ ấy về làm việc cho chính phủ Nam Kinh. Hai, đổi Hồng quân thành quân cách mạng Dân quốc, vì muốn thắng Nhật thì phải thống nhất chỉ huy. Ba, trở lại hình thức hợp tác Quốc - Cộng như thời 1924 - 1927, hoặc một hình thức khác mà Trung Cộng vẫn giữ được độc lập. Rồi Đặng nói thêm, và Vương Minh đáp:
+{: .text-justify}
+
+> — Đương nhiên Hồng quân sẽ không nhận người của Quốc dân đảng rồi, nhưng hai bên có thể trao đổi chuyên gia chính trị để tỏ lòng tin cậy lẫn nhau. Tưởng ủy viên trưởng chúng tôi biết Hồng quân thiếu vũ khí, đạn dược và lương thảo, ngài đồng ý chi viện, thậm chí cả binh lính nữa và yêu cầu Hồng quân tiến ra tiền tuyến Nội Mông, còn chúng tôi sẽ bảo vệ lưu vực Trường Giang!\
+>  \
+> — Hồng quân chắc chắn là không thể tiến ra tiền tuyến Nội Mông. Song có một điều các ngài nên nhớ: Quốc tế Cộng sản tuy là thượng cấp của Trung Cộng, nhưng muốn tiến hành đàm phán Quốc - Cộng thì phải tìm đến Ban chấp hành trung ương của Trung Cộng, phải tìm đến Mao Trạch Đông, ông ta mới là người quyết định cuối cùng.
+{: .notice .text-justify}
+
+Đặng điện về cho Tưởng, và đường đi qua Mạc Tư Khoa dừng ở đó. Vương Minh đã chỉ đường gần.
+{: .text-justify}
+
+Ngày 29 tháng 1 năm 1936, "Tuần san cứu quốc" ở Paris đăng lời Mao Trạch Đông và Vương Gia Tường, ủy viên ngoại giao của chính phủ Xô-viết, trả lời phóng viên tờ "Trung Hoa đỏ": *"Nếu Tưởng Giới Thạch thực lòng muốn kháng Nhật thì chính phủ xô-viết Trung Quốc sẽ bắt tay cùng ông ta trong một mặt trận"*. Lần này Tưởng nhờ Tống Tử Văn tìm người bắc cầu. Tử Văn hỏi chị là Tống Khánh Linh, và bà tiến cử Đổng Kiện Ngô, người hoạt động bí mật cho Trung Cộng ở Thượng Hải. Đổng đi dưới tên mục sư Chu Kế Ngô, mang theo giấy giới thiệu "điều tra viên của Bộ Tài chánh" do Khổng Tường Hy ký. Trước khi đi, ông được Tưởng dặn kỹ và giao bốn điều kiện để chuyển cho Trung Cộng, theo sách là không tiến công Hồng quân, cùng kháng Nhật, thả chính trị phạm, và vũ trang dân chúng. Tống Khánh Linh gửi thêm một bao "thuốc trắng" Vân Nam, vì bà biết Hồng quân thiếu thuốc cầm máu cho thương binh.
+{: .text-justify}
+
+Đi cùng "mục sư" có một "tùy viên" tên Trương Tử Hoa, mới 22 tuổi, chọn theo một đường dây khác. Trước khi sang Liên Xô, Trần Lập Phu và Trương Xung có nhờ người tìm mật sứ, và qua nhiều mắt xích, người được chọn là Tả Cung, đổi tên thành Trương Tử Hoa. Tả Cung vào Đảng Cộng sản năm 16 tuổi, bí danh "Hoàng quân", mà phía Quốc dân đảng không hay. Chính "mục sư" cũng không biết người giúp việc cho mình là ai. Hai mật sứ của chuyến đi này đều là người của Trung Cộng.
+{: .text-justify}
+
+Ngày 19 tháng 2 năm 1936, một chiếc Boeing đưa hai người từ Tây An bay lên Diên An, rồi kỵ binh đưa họ về Ngõa Dao Bảo, đất của Hồng quân. Ngày 27 tháng 2, Mao Trạch Đông, Trương Văn Thiên và Bành Đức Hoài còn ở mặt trận Thạch Lầu bên Sơn Tây, Chu Ân Lai đi việc nơi khác, nên chỉ một mình Bác Cổ tiếp họ. Ngày 2 tháng 3, Mao và Chu mời hai người sang Thạch Lầu, nhưng Đổng phải về Nam Kinh. Trương Tử Hoa ở lại, và qua anh, Tưởng với Mao có thể trao đổi riêng với nhau.
+{: .text-justify}
+
+Nhịp cầu họ Đổng gãy trước. Không rõ từ nguồn nào, Diêm Tích Sơn, người cầm quân Quốc dân đảng ở Sơn Tây, biết Tưởng đã cử người đi Ngõa Dao Bảo, trong khi ở Thạch Lầu Hồng quân của Mao, Chu đang đánh quân của chính Diêm. Diêm điện hỏi thẳng Tưởng: *"Vì sao lại liên Cộng đánh Tấn quân?"* (Tấn là tên gọi tắt của Sơn Tây). Tưởng cắt ngay đường dây qua Đổng Kiện Ngô.
+{: .text-justify}
+
+Trương Tử Hoa còn lại một mình ở vùng đỏ, làm việc cho cả hai đảng. Anh vượt Hoàng Hà ra mặt trận Sơn Tây gặp Mao, Trương Văn Thiên, Bành Đức Hoài. Tháng 3 năm 1936, Bộ Chính trị Trung Cộng họp mở rộng ngay ở Thạch Lầu, bàn việc đàm phán với Quốc dân đảng và giao Quân ủy trung ương cùng Ban thường vụ chỉ huy chung việc này. Tháng 4, đúng tháng Chu Ân Lai mật đàm với Trương Học Lương ở Diên An, Trương Tử Hoa về Nam Kinh, đưa cho Tưởng năm điều kiện của Trung Cộng và mang theo nhiều thư riêng của người hai đảng gửi nhau. Ít lâu sau, Trương Tử Hoa mất tích. Sách chép rằng Nam Kinh đã tìm ra anh là người cộng sản và giết anh. Nhịp cầu "tùy viên" gãy theo.
+{: .text-justify}
+
+Mùa hè, Tưởng thử lại. Kỳ họp thứ 2 Ban chấp hành trung ương khóa 5 diễn ra ở Nam Kinh từ ngày 10 tới 14 tháng 7 năm 1936, và ở đó Tưởng nói giọng ái quốc hơn trước, ngỏ ý muốn gặp Chu Ân Lai ở Hương Cảng hoặc Quảng Châu. Phía Quốc dân đảng hứa ba điều: khu Xô-viết được tồn tại, Hồng quân đổi tên thành Liên quân và được đãi ngộ như các quân khác, đại biểu Trung Cộng được công khai dự quốc dân đại hội.
+{: .text-justify}
+
+Người đi dọn đường là Phan Hán Niên. Ông mang tới Tưởng lá thư Chu Ân Lai viết ngày 22 tháng 9 năm 1936, rồi ngồi hội đàm với Trần Lập Phu, người cuối năm trước còn mang tên giả trên tàu Potsdam. Điều kiện phía Tưởng đặt lên đầu là giải quyết quân đội của Trung Cộng. Phan cự tuyệt:
+{: .text-justify}
+
+> Làm như vậy là đứng trên lập trường "tiễu Cộng" của ông Tưởng Giới Thạch, chứ đâu phải điều kiện để hợp tác kháng Nhật?
+{: .notice .text-justify}
+
+Hội đàm Trần - Phan không đi tới đâu, và lời ngỏ gặp Chu Ân Lai cũng không thành. Mao đánh điện cho Phan rằng *"Tưởng tiên sinh giờ đây đã tiến công mạnh khiến cho các tướng lĩnh Hồng quân phải sinh nghi!"*, và Trung Cộng hạ lệnh "quyết chiến".
+{: .text-justify}
+
+Ngày 22 tháng 10, Tưởng bay tới Tây An, chuyến đi mà [Kỳ 6](/dcstq-dau-tri-o-tay-an) sẽ kể. Ở đó, ông nói trước các sĩ quan Quốc dân đảng:
+{: .text-justify}
+
+> Quân nhân phải biết lễ nghĩa, liêm sỉ, tại gia tận hiếu, tại quốc tận trung, phải phục tùng thượng cấp. Không tiễu Cộng mà chỉ nói kháng Nhật là không hiếu không trung, phải trừng trị những quân nhân không hiếu không trung đó. Quân nhân cách mạng phải biết địch gần và địch xa. Cộng đảng là địch gần, Đông Bắc quân cần tiêu diệt chúng, còn quân Nhật – đang ở xa lắm!
+{: .notice .text-justify}
+
+Cuối tháng 10, mười ba sư đoàn bộ binh của Nam Kinh hành quân về phía Thiểm Bắc, và mật sứ hai bên ai về phía nấy. Những nhịp cầu Tưởng bắc trong năm đó, qua Mạc Tư Khoa rồi Thạch Lầu, không nhịp nào còn đứng. Đường dây còn chạy giữa Tây An và Bảo An là đường dây của Trương Học Lương, người Tưởng đặt ở Tây Bắc để tiễu Cộng. Một tháng sau, theo đường ấy, Diệp Kiếm Anh mang năm vạn đồng Quang Dương của Trương về Bảo An.
+{: .text-justify}
+
+> <cite>
+Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%80%E5%AE%A3%E8%A8%80">八一宣言 – Wikipedia tiếng Trung</a>
+</cite>
