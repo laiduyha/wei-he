@@ -35,7 +35,7 @@ Nhiều năm sau, năm 1990, nói chuyện với một nhà báo Nhật, Trươn
 
 ## Hoa Thanh trì
 
-Đầu tháng 12, Tưởng trở lại Tây An. Lần này Tống Mỹ Linh không đi cùng, vì bà sang Thượng Hải chữa bệnh. Ông lại ở Hoa Thanh trì, thuộc huyện Lâm Đồng, phía đông thành Tây An, dưới chân Li Sơn. Từ đời Đường ở đây đã có cung suối nước nóng, cung mà *"Trường hận ca"* của Bạch Cư Dị có nhắc tới. Tưởng ở dãy Ngũ gian sảnh: gian thứ hai là phòng ngủ, gian thứ ba là phòng làm việc, và ông cho đặt một máy phát điện riêng.
+Ngày 4/12/1936, Tưởng trở lại Tây An. Lần này Tống Mỹ Linh không đi cùng, vì bà sang Thượng Hải chữa bệnh. Ông lại ở Hoa Thanh trì, thuộc huyện Lâm Đồng, phía đông thành Tây An, dưới chân Li Sơn. Từ đời Đường ở đây đã có cung suối nước nóng, cung mà *"Trường hận ca"* của Bạch Cư Dị có nhắc tới. Tưởng ở dãy Ngũ gian sảnh: gian thứ hai là phòng ngủ, gian thứ ba là phòng làm việc, và ông cho đặt một máy phát điện riêng.
 {: .text-justify}
 
 Ngày 6/12, Tưởng gọi Trương và Dương Hổ Thành, Tổng chỉ huy Lộ quân 17 và Chủ nhiệm Công thự Tuy tĩnh Tây An, tới Hoa Thanh trì và bắt hai người chọn một trong hai đường. Một là Đông Bắc quân của Trương và Tây Bắc quân của Dương cùng lên Thiểm Bắc đánh Hồng quân. Hai là Đông Bắc quân dời về Phúc Kiến, Tây Bắc quân dời về An Huy, và giao Thiểm Tây, Cam Túc cho quân trung ương.
