@@ -9,9 +9,9 @@ parent:
   url: chinh-truong-tq-thoi-lap-quoc
 ---
 
-> [Kỳ 6](/dcstq-dau-tri-o-tay-an) kết ngày 26/12/1936 ở Nam Kinh. Tưởng Giới Thạch được thả sau mười bốn ngày bị giữ ở Tây An, và Trương Học Lương, người đã bắt ông, đi cùng ông về. Tưởng về như người thắng trận, còn Trương thành phạm nhân chờ ra tòa.\
+> [Kỳ 6](/dcstq-dau-tri-o-tay-an) kết ở Nam Kinh. Tưởng Giới Thạch được thả sau mười bốn ngày bị giữ ở Tây An, và Trương Học Lương, người đã bắt ông, đi cùng ông về. Ngày 31/12/1936, Trương bị tòa án binh xử mười năm tù, được ân xá ngay chiều hôm ấy, rồi bị giao cho quân đội quản thúc.\
 >  \
-> Kỳ này kể mười tháng tiếp theo, từ cuối năm 1936 tới tháng 10/1937. Trong mười tháng ấy Trương bị xử, Tây An bị giải giáp, Quốc dân đảng và Trung Cộng mặc cả với nhau từng sư đoàn, và quân Nhật nổ súng ở Lư Câu Kiều. Tới mùa thu, Hồng quân đã mang một cái tên khác, trong quân đội của Tưởng.
+> Kỳ này kể mười tháng tiếp theo, từ cuối năm 1936 tới tháng 10/1937. Trong mười tháng ấy thế trận Tây An bị tháo dỡ, Quốc dân đảng và Trung Cộng mặc cả với nhau từng sư đoàn, và quân Nhật nổ súng ở Lư Câu Kiều. Tới mùa thu, Hồng quân đã mang một cái tên khác, trong quân đội của Tưởng.
 {: .notice--info .text-justify}
 
 ![alt]({{ 'assets/images/mao-in-yanan-1939.jpg' | absolute_url }})
@@ -25,29 +25,9 @@ Tưởng vừa về Nam Kinh, Khổng Tường Hy ra thông báo thôi giữ quy
 Ở Tây An, Tưởng đã hứa sẽ không tiễu Cộng nữa. Về Nam Kinh, ông viết trên "Trung ương nhật báo" về lòng yêu nước của quốc dân và sự phục hưng dân tộc, và trong bài không có lời hứa ấy. Ở Bảo An, Mao Trạch Đông chỉ thị cho toàn đảng giám sát Tưởng, buộc ông giữ lời hứa kháng Nhật. Trung Cộng cũng bắt đầu chuyển "Hồng đô", thủ phủ của mình, từ Bảo An về Diên An.
 {: .text-justify}
 
-## Ngày cuối năm
-
-Trương Học Lương và bảy người tùy tùng về Nam Kinh trên một chiếc máy bay khác, hạ cánh sau Tưởng một lúc, rồi lên xe cùng Tống Tử Văn về dinh họ Tống. Những ngày đầu, Trương đi thăm bạn bè như một người tự do, nhưng đi đâu cũng có hai chiếc xe theo sau để "bảo vệ".
-{: .text-justify}
-
-Sáng 31/12/1936, Trương được mời đi dự hội nghị của Hội đồng quân sự. Căn phòng ông bước vào là một tòa án binh. Tội danh đọc lên là "bạo hành uy bức thượng quan", dùng bạo lực uy hiếp cấp trên. Trước quan tòa, Trương lấy ra một bức mật điện mà ông luôn mang theo trong túi áo, cùng những giấy tờ khác. Bức điện do Tưởng gửi ông ngày 16/9/1931, hai ngày trước khi quân Nhật đánh Thẩm Dương:
-{: .text-justify}
-
-> Dù quân Nhật ở Đông Bắc có khiêu khích như thế nào, quân ta cũng không được đề kháng chống trả, tránh mọi xung đột.
-{: .notice--warning .text-justify}
-
-Trương là người nhận và thi hành lệnh ấy. Ba tỉnh Đông Bắc, đất của cha con họ Trương, rơi vào tay Nhật, và người ta gọi ông là "tướng quân không đề kháng". Năm năm sau, đứng trước tòa, ông đọc lại bức điện, rồi giải thích vì sao ông dấy binh ở Tây An. Tòa tuyên án mười năm tù.
-{: .text-justify}
-
-> Chiều cùng ngày 31/12/1936, Tưởng trình chính phủ xin ân xá cho Trương. Chính phủ chuẩn y, và giao Trương cho quân đội, tức Hội đồng quân sự, quản thúc. Tin ân xá được đăng trên mọi tờ báo ở Nam Kinh.
-{: .notice--danger .text-justify}
-
-Trương bị giữ hơn năm mươi năm, chuyển từ nơi này sang nơi khác: Khê Khẩu - Phụng Hóa, Hoàng Sơn - An Huy, Bình Hương - Giang Tây, Sâm Châu, Vĩnh Hưng, Nguyên Lăng - Hồ Nam, Tu Văn, Đồng Tử, Quý Dương - Quý Châu. Nếu chỉ phải chịu án mười năm tù, ông đã được về với gia đình sau năm 1946. Năm 1946, ông bị bí mật đưa ra Đài Loan, và bị quản thúc tiếp ở đó. Tới năm 1990 ông mới được trả tự do.
-{: .text-justify}
-
 ## Khê Khẩu
 
-Lùi lại bốn ngày trước phiên tòa: ngày 27/12/1936, một ngày sau khi Tưởng về Nam Kinh, Tưởng Giới Khanh qua đời. Giới Khanh là anh cùng cha khác mẹ của Tưởng, con bà hai họ Từ, hơn Tưởng mười tuổi. Ông từng làm giám đốc hải quan Ninh Ba, nên người ta gọi ông là "Tưởng giám đốc". Sách chép lại một lời "nghe nói": Giới Khanh đang xem hát thì nghe tin em bị bắt ở Tây An, ông vốn sẵn huyết áp cao nên ngã bệnh, nằm liệt từ đó, và mất lúc người nhà báo tin Tưởng đã được thả về Nam Kinh.
+Ngày 27/12/1936, một ngày sau khi Tưởng về Nam Kinh, Tưởng Giới Khanh qua đời. Giới Khanh là anh cùng cha khác mẹ của Tưởng, con bà hai họ Từ, hơn Tưởng mười tuổi. Ông từng làm giám đốc hải quan Ninh Ba, nên người ta gọi ông là "Tưởng giám đốc". Sách chép lại một lời "nghe nói": Giới Khanh đang xem hát thì nghe tin em bị bắt ở Tây An, ông vốn sẵn huyết áp cao nên ngã bệnh, nằm liệt từ đó, và mất lúc người nhà báo tin Tưởng đã được thả về Nam Kinh.
 {: .text-justify}
 
 Ở Tây An, năm mới mở ra bằng một thế trận. Tết dương lịch 1937, Hà Ứng Khâm chia quân trung ương làm năm lộ, chuẩn bị tiến vào Tây An, còn Dương Hổ Thành lập bảy đạo phòng tuyến để chờ. Cùng ngày, Đông Bắc quân và Tây Bắc quân mít tinh ở sân vận động Tây An phản đối việc Tưởng giam Trương, và hô khẩu hiệu *"bước trên con đường máu đấu tranh giải phóng dân tộc"*.
@@ -126,7 +106,7 @@ Mười giờ đêm 7/7/1937, quân Nhật gây hấn ở Lư Câu Kiều, cây 
 > Cố thủ không lùi, động viên toàn lực, chuẩn bị phản công.
 {: .notice--warning .text-justify}
 
-Bức điện sáu năm trước, cũng gửi cho một viên tướng đang giữ đất phương bắc trước quân Nhật, đã dặn điều ngược lại: không được đề kháng, tránh mọi xung đột. Sáu tháng trước, Trương đã rút bức điện ấy từ túi áo ra đọc ở tòa án binh.
+Bức điện sáu năm trước, cũng gửi cho một viên tướng đang giữ đất phương bắc trước quân Nhật, đã dặn điều ngược lại: không được đề kháng, tránh mọi xung đột. Sáu tháng trước, ở phiên tòa kể trong [Kỳ 6](/dcstq-dau-tri-o-tay-an), Trương đã rút bức điện ấy từ túi áo ra đọc.
 {: .text-justify}
 
 Mao ra thông điệp kêu gọi toàn dân kháng chiến, với ba tiếng hô *"Bình Tân nguy cấp! Hoa Bắc nguy cấp! Dân tộc Trung Hoa nguy cấp!"*. Bình Tân là Bắc Bình và Thiên Tân. Ông cũng điện khẩn lên Lư Sơn cho Tưởng:
@@ -140,13 +120,21 @@ Mao ra thông điệp kêu gọi toàn dân kháng chiến, với ba tiếng hô
 Sáng 1/8/1937, Trương Xung tới Diên An, mang theo lời mời của Tưởng: Mao, Chu Đức và Chu Ân Lai bay đi Nam Kinh dự hội nghị quốc phòng. Mao phân vân, vì đàm phán ở Lư Sơn chưa có kết quả. Ông chia người đi theo việc. Nếu hội nghị bàn quân sự thì Chu Ân Lai, Chu Đức và Diệp Kiếm Anh đi. Nếu bàn việc khác thì Chu Ân Lai, Diệp Kiếm Anh, Lâm Bá Cừ và Bác Cổ đi. Khi chưa cần thiết, Mao không tự mình đi Nam Kinh.
 {: .text-justify}
 
-Tháng 8/1937, Phương diện quân 1, 2, 3, 4 và Hồng quân Thiểm Bắc được cải tổ thành Lộ quân thứ 8 của quân Cách mạng Quốc dân, gọi tắt là Bát lộ quân. Chu Đức làm tổng tư lệnh, Bành Đức Hoài làm phó tổng tư lệnh, Diệp Kiếm Anh làm tham mưu trưởng. Hai ghế đầu là đúng hai cái tên Chu, Bành mà điện Lạc - Mao đã nêu. Lâm Bá Cừ làm thủ trưởng hành chính của khu đỏ. Cuối tháng ấy, Bộ Chính trị Trung Cộng họp ở Lạc Xuyên, và hội nghị này thuộc về [Kỳ 8](/dcstq-may-mu-van-vu).
+Tháng 8/1937, Phương diện quân 1, 2, 3, 4 và Hồng quân Thiểm Bắc được cải tổ thành Lộ quân thứ 8 của quân Cách mạng Quốc dân, gọi tắt là Bát lộ quân. Chu Đức làm tổng tư lệnh, Bành Đức Hoài làm phó tổng tư lệnh, Diệp Kiếm Anh làm tham mưu trưởng. Hai ghế đầu là đúng hai cái tên Chu, Bành mà điện Lạc - Mao đã nêu. Lâm Bá Cừ làm thủ trưởng hành chính của khu đỏ.
 {: .text-justify}
 
 Tháng 10/1937, theo lệnh Mao, quân du kích của Trung Cộng ở tám tỉnh phía nam – Giang Tây, Phúc Kiến, Quảng Đông, Hồ Nam, Hồ Bắc, Hà Nam, Chiết Giang và An Huy – tập hợp lại thành Quân thứ tư của quân Cách mạng Quốc dân, gọi tắt là Tân tứ quân, do Diệp Đĩnh làm quân trưởng.
 {: .text-justify}
 
-Tới mùa thu năm 1937, lệnh của Tưởng gửi người cầm quân phương bắc đã đổi từ không được đề kháng sang cố thủ không lùi, và đạo quân mà đầu năm ông không chịu ký cùng Mao một văn bản nào đã mang phiên hiệu trong quân đội của ông. Người mang bức điện cũ vào tòa án binh thì đứng ngoài những đổi thay ấy, vì Trương Học Lương mới ở năm đầu tiên trong hơn năm mươi năm quản thúc.
+## Lạc Xuyên
+
+Lùi lại hai tháng trước khi có Tân tứ quân: từ ngày 22 tới 25/8/1937, Mao chủ trì hội nghị Bộ Chính trị Trung Cộng ở Lạc Xuyên, trên đường từ Tây An lên Thiểm Bắc. Hội nghị thông qua chủ trương *"sơn tước mãn thiên phi"*, chim sẻ núi bay khắp trời: nhân kháng Nhật và hợp tác Quốc - Cộng, đưa đảng viên cộng sản tỏa về mọi miền đất nước. Sách chép lời Mao:
+{: .text-justify}
+
+> Ta đổi mũ rất nhanh, nhưng ta vẫn là Cộng sản và phải nhớ "Đảng chỉ huy họng súng".
+{: .notice .text-justify}
+
+Mũ đã đổi xong. Tới mùa thu năm 1937, lệnh Tưởng gửi tướng giữ phương bắc không còn là không được đề kháng mà là cố thủ không lùi. Hồng quân, mà đầu năm ông không chịu ký cùng Mao một văn bản nào, đã mang phiên hiệu trong quân đội của ông, còn Trương Học Lương, người mang bức điện cũ vào tòa án binh, mới ở năm đầu tiên trong hơn năm mươi năm quản thúc.
 {: .text-justify}
 
 > <cite>
@@ -160,5 +148,6 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://en.wikipedia.org/wiki/Song_Zheyuan">Song Zheyuan – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B">八路军 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9B%9B%E5%86%9B">新四军 – Wikipedia tiếng Trung</a><br>
-<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a><br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%B7%9D%E4%BC%9A%E8%AE%AE">洛川会议 – Wikipedia tiếng Trung</a>
 </cite>
