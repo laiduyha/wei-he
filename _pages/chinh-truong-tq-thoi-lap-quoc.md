@@ -80,3 +80,5 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 ### <a href="/dcstq-phuong-cham-da-dinh">Kỳ 21: Phương châm đã định</a>
 
 ### <a href="/dcstq-ai-giu-giay-to-cua-mao">Kỳ 22: Ai giữ giấy tờ của Mao</a>
+
+### <a href="/dcstq-giai-quyet-bang-cach-nao">Kỳ 23: Giải quyết bằng cách nào</a>
