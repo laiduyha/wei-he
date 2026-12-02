@@ -42,7 +42,7 @@ Trương là người nhận và thi hành lệnh ấy. Ba tỉnh Đông Bắc, 
 > Chiều cùng ngày 31/12/1936, Tưởng trình chính phủ xin ân xá cho Trương. Chính phủ chuẩn y, và giao Trương cho quân đội, tức Hội đồng quân sự, quản thúc. Tin ân xá được đăng trên mọi tờ báo ở Nam Kinh.
 {: .notice--danger .text-justify}
 
-Trương bị giữ hơn năm mươi năm, chuyển từ nơi này sang nơi khác: Khê Khẩu - Phụng Hóa, Hoàng Sơn - An Huy, Bình Hương - Giang Tây, Bang Châu, Vĩnh Hưng, Nguyên Lăng - Hồ Nam, Tu Văn, Đồng Tử, Quý Dương - Quý Châu. Nếu chỉ phải chịu án mười năm tù, ông đã được về với gia đình sau năm 1946. Năm 1946, ông bị bí mật đưa ra Đài Loan, và bị quản thúc tiếp ở đó.
+Trương bị giữ hơn năm mươi năm, chuyển từ nơi này sang nơi khác: Khê Khẩu - Phụng Hóa, Hoàng Sơn - An Huy, Bình Hương - Giang Tây, Sâm Châu, Vĩnh Hưng, Nguyên Lăng - Hồ Nam, Tu Văn, Đồng Tử, Quý Dương - Quý Châu. Nếu chỉ phải chịu án mười năm tù, ông đã được về với gia đình sau năm 1946. Năm 1946, ông bị bí mật đưa ra Đài Loan, và bị quản thúc tiếp ở đó. Tới năm 1990 ông mới được trả tự do.
 {: .text-justify}
 
 ## Khê Khẩu
@@ -159,5 +159,6 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://en.wikipedia.org/wiki/Marco_Polo_Bridge">Marco Polo Bridge – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Song_Zheyuan">Song Zheyuan – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B">八路军 – Wikipedia tiếng Trung</a><br>
-<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9B%9B%E5%86%9B">新四军 – Wikipedia tiếng Trung</a>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9B%9B%E5%86%9B">新四军 – Wikipedia tiếng Trung</a><br>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF">张学良 – Wikipedia tiếng Trung</a>
 </cite>
