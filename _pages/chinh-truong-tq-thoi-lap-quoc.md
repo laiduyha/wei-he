@@ -49,6 +49,8 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ## Phần 2: Đặng Tiểu Bình ba lần vào ra Trung Nam Hải
 
+### <a href="/dcstq-na-phao-vao-bo-tu-lenh">Kỳ 11: Nã pháo vào Bộ Tư lệnh</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
