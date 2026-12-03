@@ -74,7 +74,7 @@ Tháng 2/1954, Hội nghị Trung ương 4 khóa 7 phê phán Cao, Nhiêu. Mao k
 
 ## Năm 1956 – báo cáo mật và trăm hoa
 
-Tháng 2/1956, Đặng có mặt trong đoàn Trung Cộng dự Đại hội 20 Đảng Cộng sản Liên Xô. Đêm 24 rạng 25/2, Khrushchev đọc báo cáo *"Về sùng bái cá nhân và hậu quả của nó"* trong một phiên họp kín; 55 đoàn đại biểu các đảng anh em không được mời. Các thành viên đoàn Trung Cộng nhiều ý kiến khác nhau, nhưng nhanh chóng thống nhất là phải báo cáo về nước. Đại hội xong, Đặng và Sư Triết bay về Bắc Kinh trước. Trên máy bay, Sư Triết mấy lần muốn hỏi ông nghĩ gì về Đại hội, và Đặng không nói một lời. Ngày 5/4/1956, Nhân Dân nhật báo đăng bài *"Về kinh nghiệm lịch sử của chuyên chính vô sản"*, do hội nghị Bộ Chính trị mở rộng thảo luận và thông qua.
+Tháng 2/1956, Đặng có mặt trong đoàn Trung Cộng dự Đại hội 20 Đảng Cộng sản Liên Xô. Đêm 24 rạng 25/2, Khrushchev đọc báo cáo *"Về sùng bái cá nhân và hậu quả của nó"* trong một phiên họp kín; 55 đoàn đại biểu các đảng anh em không được mời. Các thành viên đoàn Trung Cộng nhiều ý kiến khác nhau, nhưng nhanh chóng thống nhất là phải báo cáo về nước. Đại hội xong, Đặng và Sư Triết bay về Bắc Kinh trước. Trên máy bay, Sư Triết mấy lần muốn hỏi ông nghĩ gì về Đại hội, và Đặng không nói một lời. Ngày 5/4/1956, tờ "Nhân Dân nhật báo" đăng bài *"Về kinh nghiệm lịch sử của chuyên chính vô sản"*, do hội nghị Bộ Chính trị mở rộng thảo luận và thông qua.
 {: .text-justify}
 
 Ngày 26/5/1956, Lục Định Nhất thay mặt Trung ương nói trước giới trí thức thủ đô về chủ trương *"trăm hoa đua nở, trăm nhà đua tiếng"*: trăm hoa cho văn nghệ, trăm nhà cho khoa học. Ông nói rõ chủ trương này Mao đã tuyên bố tại hội nghị tối cao của Quốc vụ viện.
