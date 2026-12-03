@@ -8,9 +8,9 @@ parent:
   url: duong-cua-dao
 ---
 
-![alt]({{ 'assets/images/lu-zhi-zhuangzi-butterfly-dream.jpg' | absolute_url }})
+![Tranh Trang Chu mộng hồ điệp, thế kỷ 16]({{ 'assets/images/lu-zhi-zhuangzi-butterfly-dream.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://vi.wikipedia.org/wiki/Trang_Chu_m%E1%BB%99ng_h%E1%BB%93_%C4%91i%E1%BB%87p">
+<a target="_blank" href="https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg">
 陆治《庄周梦蝶》- Lục Tri《Trang Tử Mộng Hồ Điệp》
 </a>
 </cite>
