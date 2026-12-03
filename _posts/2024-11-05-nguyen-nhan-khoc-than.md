@@ -10,10 +10,10 @@ parent:
   url: duong-cua-dao
 ---
 
-![Vương Gia Xuân, Lão phu mắt lạnh mà nhìn đời]({{ 'assets/images/wang-jia-chun-lao-fu-leng-yan-kan-shi-jie.jpg' | absolute_url }})
+![Thạch Đào, Người trong nhà dưới vách đá]({{ 'assets/images/shitao-man-in-a-house-beneath-a-cliff.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.puzdy.com/254992.html">
-王家春《老夫冷眼看世界》- Vương Gia Xuân《Lão phu mắt lạnh mà nhìn đời》
+<a target="_blank" href="https://commons.wikimedia.org/wiki/File:Man_in_a_House_beneath_a_Cliff_by_Shitao.jpg">
+Shitao《Man in a House beneath a Cliff》- Thạch Đào《Người trong nhà dưới vách đá》
 </a>
 </cite>
 
