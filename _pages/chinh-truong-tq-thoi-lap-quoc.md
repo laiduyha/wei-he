@@ -49,6 +49,12 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ## Phần 2: Đặng Tiểu Bình ba lần vào ra Trung Nam Hải
 
+### <a href="/dcstq-vao-trung-nam-hai">Kỳ 9: Vào Trung Nam Hải</a>
+
+### <a href="/dcstq-meo-vang-meo-den">Kỳ 10: Mèo vàng hay mèo đen</a>
+
+### <a href="/dcstq-na-phao-vao-bo-tu-lenh">Kỳ 11: Nã pháo vào Bộ Tư lệnh</a>
+
 ### <a href="/dcstq-mao-moi-quan-su">Kỳ 12: Mao mời quân sư</a>
 
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
