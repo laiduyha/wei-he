@@ -15,7 +15,7 @@ parent:
 </a>
 </cite>
 
-> *"Sóng lừng ngoài khơi Kanagawa"* là bức đầu trong loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* của Katsushika Hokusai. Bức tranh ra đời cuối năm 1831, thời Edo. Giữa tranh, một con sóng lớn đang dựng ngọn, cuộn thành xoắn ốc phía trên ba chiếc thuyền. Đó là những thuyền chở cá sống về chợ ở vịnh Edo, mỗi thuyền có tám người chèo. Núi Phú Sĩ hiện lên nhỏ ở phía sau. Loạt tranh này dùng xanh Phổ, chất màu tổng hợp đầu tiên của thời hiện đại, có lẽ được pha ra lần đầu ở Berlin khoảng năm 1706, và được nhập vào Nhật từ Hà Lan bắt đầu năm 1820. Trước đó tranh khắc Nhật dùng chàm và xanh thài lài, những màu xanh mau phai; xanh thài lài phơi nắng vài tháng đã ngả vàng lục. Xanh Phổ đậm và bền màu hơn hẳn. Hokusai dùng nó rất nhiều, và màu xanh mới này đã làm thay đổi tranh khắc Nhật Bản.
+> *"Sóng lừng ngoài khơi Kanagawa"* là bức đầu trong loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* của Katsushika Hokusai. Bức tranh ra đời cuối năm 1831, thời Edo. Giữa tranh, một con sóng lớn đang dựng ngọn, cuộn thành xoắn ốc phía trên ba chiếc thuyền. Đó là những thuyền chở cá sống về chợ ở vịnh Edo, mỗi thuyền có tám người chèo. Núi Phú Sĩ hiện lên nhỏ ở phía sau. Loạt tranh này dùng xanh Phổ, chất màu tổng hợp đầu tiên của thời hiện đại, có lẽ được pha ra lần đầu ở Berlin khoảng năm 1706. Từ năm 1820, Nhật nhập màu này từ Hà Lan. Trước đó tranh khắc Nhật dùng chàm và xanh thài lài, những màu xanh mau phai; xanh thài lài dưới ánh nắng chỉ vài tháng đã ngả vàng lục. Xanh Phổ đậm và bền màu hơn hẳn. Hokusai dùng nó rất nhiều, và màu xanh mới này đã làm thay đổi tranh khắc Nhật Bản.
 {: .notice--info .text-justify}
 
 ![Đường cong chữ S]({{ 'assets/images/whitney-johnson-smart-grow-curve.jpg' | absolute_url }})
