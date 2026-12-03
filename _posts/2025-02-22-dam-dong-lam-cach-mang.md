@@ -17,14 +17,13 @@ Jean Vincent, AFP (1966) "Hồng vệ binh – học sinh trung học và đại
 </a>
 </cite>
 
-Năm 2013, khi được hỏi người bên dưới ở Trung Quốc có còn đường vươn lên không, Lý Quang Diệu đáp:
+Năm 2013, trong một cuộc hỏi đáp về chính trị Trung Quốc, Lý Quang Diệu được hỏi về những người ở tầng dưới của xã hội:
 {: .text-justify}
 
-**Hỏi:** *Có đủ sự dịch chuyển linh động trong xã hội để họ hi vọng rằng một ngày nào đó họ có thể gia nhập tầng lớp trung lưu được không?*
-{: .text-justify}
-
-**Đáp:** Tôi nghĩ ở Trung Quốc, sự linh động xã hội vẫn tồn tại ở đó. Nó không phải là một xã hội phân tầng trong theo nghĩa này. Nếu lấy ví dụ về nước Anh, nước mà tôi hiểu rõ, mỗi thế hệ sẽ sản sinh ra một nhóm thượng lưu. Nhóm này lớn lên và cưới nhau, và tạo thành giới thượng lưu. Và con cái của họ, bởi vì cả di truyền và cơ hội giáo dục, tiếp tục ở trong tầng lớp thượng lưu. Trung Quốc sẽ phải mất một thời gian dài để có được tình trạng đó. Singapore đang có nguy cơ đạt đến tình trạng đó sớm hơn dự kiến do sự tiến bộ nhanh chóng về mặt giáo dục. Vì thế con người vươn lên rất nhanh, những đứa con của tài xế taxi lớn lên vào đại học, con trai lấy con gái, cả hai đều có xuất thân từ (gia đình) bán hàng rong hoặc lái xe taxi, và khi cưới nhau, họ vươn đến giai cấp thượng lưu. Sau đó đặc tính di truyền cộng với các cơ hội giáo dục mà họ mang lại cho con cái họ sẽ tạo ra sự phân tầng giai cấp đó. Điều này xảy ra với mọi xã hội. Rồi cuối cùng, **khi sự bất mãn lên cao, nhóm bên dưới sẽ nói: "Được rồi, hãy xáo lại bài". Đó là cách mà cuộc cách mạng cộng sản đã diễn ra**. Quốc Dân đảng bị lật đổ. Bây giờ, một tầng lớp tinh hoa của cộng sản nổi lên. Nhưng chúng ta chưa đạt đến vị trí đó.
-{: .text-justify}
+> **Hỏi:** Có đủ sự dịch chuyển linh động trong xã hội để họ hi vọng rằng một ngày nào đó họ có thể gia nhập tầng lớp trung lưu được không?\
+>  \
+> **Đáp:** Tôi nghĩ ở Trung Quốc, sự linh động xã hội vẫn tồn tại ở đó. Nó không phải là một xã hội phân tầng trong theo nghĩa này. Nếu lấy ví dụ về nước Anh, nước mà tôi hiểu rõ, mỗi thế hệ sẽ sản sinh ra một nhóm thượng lưu. Nhóm này lớn lên và cưới nhau, và tạo thành giới thượng lưu. Và con cái của họ, bởi vì cả di truyền và cơ hội giáo dục, tiếp tục ở trong tầng lớp thượng lưu. Trung Quốc sẽ phải mất một thời gian dài để có được tình trạng đó. Singapore đang có nguy cơ đạt đến tình trạng đó sớm hơn dự kiến do sự tiến bộ nhanh chóng về mặt giáo dục. Vì thế con người vươn lên rất nhanh, những đứa con của tài xế taxi lớn lên vào đại học, con trai lấy con gái, cả hai đều có xuất thân từ (gia đình) bán hàng rong hoặc lái xe taxi, và khi cưới nhau, họ vươn đến giai cấp thượng lưu. Sau đó đặc tính di truyền cộng với các cơ hội giáo dục mà họ mang lại cho con cái họ sẽ tạo ra sự phân tầng giai cấp đó. Điều này xảy ra với mọi xã hội. Rồi cuối cùng, **khi sự bất mãn lên cao, nhóm bên dưới sẽ nói: "Được rồi, hãy xáo lại bài". Đó là cách mà cuộc cách mạng cộng sản đã diễn ra**. Quốc Dân đảng bị lật đổ. Bây giờ, một tầng lớp tinh hoa của cộng sản nổi lên. Nhưng chúng ta chưa đạt đến vị trí đó.
+{: .notice .text-justify}
 
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/wp-content/uploads/2014/07/Nghiencuuquocte.net-201-Ly-Quang-Dieu-ve-chinh-tri-Trung-Quoc.pdf">
@@ -32,7 +31,7 @@ Lee Kuan Yew (2013). "China: A Strong Centre", in L.K. Yew, One Man's View of th
 </a>
 </cite>
 
-Cách mạng Văn hóa không đi theo đường xáo bài từ dưới lên. Người phát động nó không phải kẻ thua, mà là Mao Trạch Đông, người đã đứng trên đỉnh quyền lực tuyệt đối. Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, ông nói:
+Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm đám đông lên. Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, ông nói:
 {: .text-justify}
 
 > Đời tôi chỉ làm có hai việc: một là đuổi Tưởng Giới Thạch ra cái đảo nhỏ ấy, hai là phát động Cách mạng Văn hóa.
@@ -44,7 +43,7 @@ Cách mạng Văn hóa không đi theo đường xáo bài từ dưới lên. Ng
 </a>
 </cite>
 
-Ông từng làm thơ hoan hô Tôn Đại Thánh, con khỉ vàng vung cây gậy nghìn cân:
+Ông từng làm thơ hoan hô Tôn Đại Thánh:
 {: .text-justify}
 
 > **Họa Quách Mạt Nhược đồng chí – Mao Trạch Đông**\
@@ -82,22 +81,26 @@ Hoàng Trung Thông, Nam Trân dịch – Thi Viện
 </a>
 </cite>
 
-Tập đoàn FedEx không xáo cả cỗ bài mà cho xử lại từng ván, theo quy định Cao Đức chép trong *Thuật tẩy não*:
+Những người vẫy Tiểu Hồng Thư trên phố Bắc Kinh tháng 6 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Về sau, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước. Mao vẫn giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976.
 {: .text-justify}
 
-> "Tòa án" công ty – Niềm tin được cứu vớt\
->  \
-> Tập đoàn FedEx ban hành quy định "đối xử công bằng với nhân viên", để người quản lý và nhân viên giám sát lẫn nhau trong việc thực hiện văn hóa công ty. Nếu nhân viên cảm thấy mình bị phân xử không công bằng, anh ta có thể báo cáo với cấp trên của sếp trong vòng bảy ngày. Trong bảy ngày kế tiếp, cấp trên của sếp sẽ phải mở "phiên tòa" phán quyết nhân viên đó đúng hay người quản lý của anh ta đúng. Nếu nhân viên vẫn chưa hài lòng, họ có thể tiếp tục khiếu nại lên cấp cao hơn. Không ít quyết định ban đầu của các cấp quản lý đã bị "tòa án" này bác bỏ, chính vì vậy trong tập đoàn chỉ có quyền lực lý tưởng chứ không có quyền lực cá nhân.
-{: .notice--warning .text-justify}
-
 > <cite>
-<a target="_blank" href="https://www.alphabooks.vn/thuat-tay-nao">
-Cao Đức《Thuật Tẩy Não - Nghệ thuật thao túng và kiểm soát tâm lý đối phương》
+<a target="_blank" href="https://en.wikipedia.org/wiki/Four_Olds">
+Four Olds – Wikipedia tiếng Anh
 </a>
 </cite>
 
-Ở FedEx, người thua một ván không cần đến đám đông.
-{: .text-justify}
+> <cite>
+<a target="_blank" href="https://zh.wikisource.org/wiki/%E5%85%B3%E4%BA%8E%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E5%85%9A%E7%9A%84%E8%8B%A5%E5%B9%B2%E5%8E%86%E5%8F%B2%E9%97%AE%E9%A2%98%E7%9A%84%E5%86%B3%E8%AE%AE">
+《关于建国以来党的若干历史问题的决议》- Nghị quyết về một số vấn đề lịch sử của Đảng từ khi lập nước (1981) – Wikisource
+</a>
+</cite>
 
-Những người vẫy Tiểu Hồng Thư trên phố Bắc Kinh tháng 6 năm 1966 là học sinh trung học và đại học, không phải những người vừa thua một ván bài. Họ được người thắng trao cho cây gậy.
+> <cite>
+<a target="_blank" href="https://vi.wikipedia.org/wiki/Mao_Tr%E1%BA%A1ch_%C4%90%C3%B4ng">
+Mao Trạch Đông – Wikipedia tiếng Việt
+</a>
+</cite>
+
+Đám đông bên dưới tự bùng cháy thì lật đổ nhóm cai trị, làm nên cách mạng. Còn lửa do người cầm quyền châm thì chỉ cháy trong vòng kiểm soát của người châm lửa. Hỗn loạn là thật, tổn thất là thật, nhưng cuộc cách mạng thì giả: lửa tắt rồi, quyền lực không đổi.
 {: .text-justify}
