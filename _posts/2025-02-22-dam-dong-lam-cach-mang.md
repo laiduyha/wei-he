@@ -10,10 +10,10 @@ parent:
   url: dam-dong
 ---
 
-![Hồng vệ binh 1966]({{ 'assets/images/hong-ve-binh-va-cach-mang-van-hoa.jpg' | absolute_url }})
+![Hồng vệ binh ở Thiên An Môn, 1966]({{ 'assets/images/hong-ve-binh-thien-an-mon-1966.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.gettyimages.com/detail/news-photo/red-guards-high-school-and-university-students-waving-news-photo/491970614">
-Jean Vincent, AFP (1966) "Hồng vệ binh – học sinh trung học và đại học – vẫy những bản sao Tiểu Hồng Thư của Chủ tịch Mao Trạch Đông trong một cuộc diễu hành vào tháng 6 năm 1966 trên đường phố Bắc Kinh vào đầu cuộc Cách mạng Văn hóa của Trung Quốc"
+<a target="_blank" href="https://commons.wikimedia.org/wiki/File:Red_Guards_in_Tian%27anmen_Square.jpg">
+孟昭瑞《红卫兵等待接见》- Mạnh Chiêu Thụy, Hồng vệ binh chờ được tiếp kiến ở Quảng trường Thiên An Môn, ngày 15/9/1966 (Wikimedia Commons)
 </a>
 </cite>
 
@@ -87,7 +87,7 @@ Hoàng Trung Thông, Nam Trân dịch – Thi Viện
 </a>
 </cite>
 
-Những người vẫy Tiểu Hồng Thư trên phố Bắc Kinh tháng 6 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
+Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn tháng 9 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
 {: .text-justify}
 
 > <cite>
