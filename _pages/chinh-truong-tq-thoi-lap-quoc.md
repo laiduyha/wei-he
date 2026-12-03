@@ -51,6 +51,8 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-vao-trung-nam-hai">Kỳ 9: Vào Trung Nam Hải</a>
 
+### <a href="/dcstq-meo-vang-meo-den">Kỳ 10: Mèo vàng hay mèo đen</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
