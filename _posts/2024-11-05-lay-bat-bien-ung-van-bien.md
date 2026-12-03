@@ -10,7 +10,7 @@ parent:
   url: duong-cua-dao
 ---
 
-![alt]({{ 'assets/images/long-guo-ping-deng-shan-ting-quan.jpg' | absolute_url }})
+![Long Quốc Bình, Lên Núi Nghe Nguồn]({{ 'assets/images/long-guo-ping-deng-shan-ting-quan.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.baike.com/wikiid/5644319668872120399">
 龙国屏《登山听泉》- Long Quốc Bình《Lên Núi Nghe Nguồn》
@@ -48,6 +48,12 @@ Thiền sư trả lời:
 >  \
 > Quan hệ giữa có và không là bất biến ứng vạn biến. Tôi *"vô biến"* đương nhiên là thắng *"hữu biến"*!
 {: .notice .text-justify}
+
 > <cite>
 Dương Danh Dy -《Tuyển tập truyện cực ngắn hay Trung Quốc》
 </cite>
+
+## Lời Bàn
+
+Mưa gió hôm nay, đom đóm hôm sau: đạo sĩ đổi phép, và mỗi phép đã thử là một phép bớt đi trong số ông còn. Thiền sư không đáp lại phép nào nên không mất gì; câu trả lời của ông ngày nào cũng như ngày nào, là ở lại. Hơn mười năm chẳng ai làm gì đạo sĩ, vậy mà sức ông cạn dần, tiêu hết vào mưa gió và đom đóm ông gọi ra để dọa chúng tăng.
+{: .text-justify}
