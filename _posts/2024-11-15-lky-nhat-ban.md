@@ -138,8 +138,7 @@ Nhưng giờ tôi không còn tin vào việc Nhật chắc chắn sẽ có ph�
 **Hỏi:** *Một quốc gia phụ thuộc?*
 {: .text-justify}
 
-**Đáp:** Họ không thể chiến đấu với Trung Quốc. Họ phải lắng nghe Trung Quốc. Nếu có va chạm giữa tàu Nhật và tàu Trung Quốc trên Nối dòng 139 lên cuối dòng 138 thành "trên quần đảo Senkaku hay Điếu Ngư thì tàu Nhật sẽ rút lui."
-hay Điếu Ngư thì tàu Nhật sẽ rút lui.
+**Đáp:** Họ không thể chiến đấu với Trung Quốc. Họ phải lắng nghe Trung Quốc. Nếu có va chạm giữa tàu Nhật và tàu Trung Quốc trên quần đảo Senkaku hay Điếu Ngư thì tàu Nhật sẽ rút lui.
 {: .text-justify}
 
 **Hỏi:** *Ông có thấy Nhật Bản đang bình thường hóa Lực lượng Tự vệ của mình không?*
