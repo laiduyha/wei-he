@@ -31,7 +31,7 @@ Lee Kuan Yew (2013). "China: A Strong Centre", in L.K. Yew, One Man's View of th
 </a>
 </cite>
 
-Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm đám đông lên. Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, ông nói:
+Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm lửa cho đám đông bùng lên. Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, ông nói:
 {: .text-justify}
 
 > Đời tôi chỉ làm có hai việc: một là đuổi Tưởng Giới Thạch ra cái đảo nhỏ ấy, hai là phát động Cách mạng Văn hóa.
@@ -43,7 +43,7 @@ Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi c
 </a>
 </cite>
 
-Ông từng làm thơ hoan hô Tôn Đại Thánh:
+Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
 {: .text-justify}
 
 > **Họa Quách Mạt Nhược đồng chí – Mao Trạch Đông**\
@@ -81,7 +81,13 @@ Hoàng Trung Thông, Nam Trân dịch – Thi Viện
 </a>
 </cite>
 
-Những người vẫy Tiểu Hồng Thư trên phố Bắc Kinh tháng 6 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Về sau, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước. Mao vẫn giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976.
+> <cite>
+<a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E5%BE%8B%C2%B7%E5%92%8C%E9%83%AD%E6%B2%AB%E8%8B%A5%E5%90%8C%E5%BF%97">
+七律·和郭沫若同志 – Wikipedia tiếng Trung
+</a>
+</cite>
+
+Những người vẫy Tiểu Hồng Thư trên phố Bắc Kinh tháng 6 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
 {: .text-justify}
 
 > <cite>
