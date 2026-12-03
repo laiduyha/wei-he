@@ -10,7 +10,7 @@ parent:
   url: duong-cua-dao
 ---
 
-![alt]({{ 'assets/images/wang-jia-chun-lao-fu-leng-yan-kan-shi-jie.jpg' | absolute_url }})
+![Vương Gia Xuân, Lão phu mắt lạnh mà nhìn đời]({{ 'assets/images/wang-jia-chun-lao-fu-leng-yan-kan-shi-jie.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.puzdy.com/254992.html">
 王家春《老夫冷眼看世界》- Vương Gia Xuân《Lão phu mắt lạnh mà nhìn đời》
@@ -35,7 +35,7 @@ Các đệ tử vô cùng kinh ngạc hỏi:
 >  \
 > *"Có kiên trì học tập không? Phẩm hạnh có đoan chính không? Có làm việc thiện không?"*\
 >  \
->  Ta đều trả lời được là *"có"*. Thế nhưng khi tự hỏi:\
+> Ta đều trả lời được là *"có"*. Thế nhưng khi tự hỏi:\
 >  \
 > *"Đã qua cuộc sống của người bình thường chưa?"*\
 >  \
