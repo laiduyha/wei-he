@@ -59,6 +59,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
+### <a href="/dcstq-khong-phai-chu-soai">Kỳ 15: Không phải chủ soái</a>
 
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
