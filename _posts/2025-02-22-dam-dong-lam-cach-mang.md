@@ -74,7 +74,7 @@ Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn th
 
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/wp-content/uploads/2014/07/Nghiencuuquocte.net-201-Ly-Quang-Dieu-ve-chinh-tri-Trung-Quoc.pdf">Lee Kuan Yew (2013). "China: A Strong Centre", in L.K. Yew, One Man's View of the World (Singapore: Straits Times Press), pp. 14-27. Trần Xuân Thủy dịch, Lê Hồng Hiệp hiệu đính – Nghiên cứu quốc tế</a> – lời hỏi đáp năm 2013<br>
-<a target="_blank" href="https://www.aisixiang.com/data/96593.html">韩钢《考证与分析：毛泽东晚年的"两件事"谈话》- Hàn Cương, 中共党史研究 2015/3</a> – lời Mao về "hai việc", theo hồi ức y tá trưởng Ngô Húc Quân<br>
+<a target="_blank" href="https://web.archive.org/web/20260716101326/https://www.aisixiang.com/data/96593.html">韩钢《考证与分析：毛泽东晚年的"两件事"谈话》- Hàn Cương, 中共党史研究 2015/3 (bản lưu Wayback)</a> – lời Mao về "hai việc", theo hồi ức y tá trưởng Ngô Húc Quân<br>
 <a target="_blank" href="https://www.thivien.net/Mao-Tr%E1%BA%A1ch-%C4%90%C3%B4ng/Ho%E1%BA%A1-Qu%C3%A1ch-M%E1%BA%A1t-Nh%C6%B0%E1%BB%A3c-%C4%91%E1%BB%93ng-ch%C3%AD/poem-pYxkXxCZxEqs4fGuy4VJsg">Hoàng Trung Thông, Nam Trân dịch – Thi Viện</a> – bản dịch bài thơ<br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E5%BE%8B%C2%B7%E5%92%8C%E9%83%AD%E6%B2%AB%E8%8B%A5%E5%90%8C%E5%BF%97">七律·和郭沫若同志 – Wikipedia tiếng Trung</a> – nguyên văn bài thơ<br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Four_Olds">Four Olds – Wikipedia tiếng Anh</a> – "phá bốn cũ" năm 1966<br>
