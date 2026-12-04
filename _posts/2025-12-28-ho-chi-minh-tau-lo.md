@@ -12,7 +12,7 @@ tags:
 
 ![alt]({{ 'assets/images/fan-kuan-xi-shan-xing-lu.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.artauctioner.com/web/auction/dL2554500100007">
+<a target="_blank" href="https://theme.npm.edu.tw/exh104/FanKuan/en/legacy.html">
 范寬《谿山行旅》- Phạm Khoan《Đoàn lữ khách giữa khe núi》
 </a>
 </cite>
