@@ -59,6 +59,8 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-cong-ty-gang-thep">Kỳ 13: Công ty gang thép</a>
 
+### <a href="/dcstq-lan-thu-ba-tro-lai">Kỳ 14: Lần thứ ba trở lại</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
