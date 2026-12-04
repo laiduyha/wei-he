@@ -13,9 +13,12 @@ parent:
 ![Hồng vệ binh ở Thiên An Môn, 1966]({{ 'assets/images/hong-ve-binh-thien-an-mon-1966.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://commons.wikimedia.org/wiki/File:Red_Guards_in_Tian%27anmen_Square.jpg">
-孟昭瑞《红卫兵等待接见》- Mạnh Chiêu Thụy, Hồng vệ binh chờ được tiếp kiến ở Quảng trường Thiên An Môn, ngày 15/9/1966 (Wikimedia Commons)
+1966年9月15日，等待接见的红卫兵 – 孟昭瑞《共和国震撼瞬间》- Mạnh Chiêu Thụy, Hồng vệ binh chờ được tiếp kiến ở Quảng trường Thiên An Môn, ngày 15/9/1966 (Wikimedia Commons)
 </a>
 </cite>
+
+> Ảnh của Mạnh Chiêu Thụy, phóng viên "Giải phóng quân họa báo", chụp ngày 15/9/1966, lúc Hồng vệ binh chờ được tiếp kiến ở Thiên An Môn. Ông cũng là người chụp lễ khai quốc và phiên tòa xử "Bè lũ bốn tên".
+{: .notice--info .text-justify}
 
 Năm 2013, trong một cuộc hỏi đáp về chính trị Trung Quốc, Lý Quang Diệu được hỏi về những người ở tầng dưới của xã hội:
 {: .text-justify}
@@ -76,5 +79,6 @@ Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn th
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%83%E5%BE%8B%C2%B7%E5%92%8C%E9%83%AD%E6%B2%AB%E8%8B%A5%E5%90%8C%E5%BF%97">七律·和郭沫若同志 – Wikipedia tiếng Trung</a> – nguyên văn bài thơ<br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Four_Olds">Four Olds – Wikipedia tiếng Anh</a> – "phá bốn cũ" năm 1966<br>
 <a target="_blank" href="https://zh.wikisource.org/wiki/%E5%85%B3%E4%BA%8E%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E5%85%9A%E7%9A%84%E8%8B%A5%E5%B9%B2%E5%8E%86%E5%8F%B2%E9%97%AE%E9%A2%98%E7%9A%84%E5%86%B3%E8%AE%AE">《关于建国以来党的若干历史问题的决议》- Nghị quyết về một số vấn đề lịch sử của Đảng từ khi lập nước (1981) – Wikisource</a> – đánh giá năm 1981 về Cách mạng Văn hóa<br>
-<a target="_blank" href="https://vi.wikipedia.org/wiki/Mao_Tr%E1%BA%A1ch_%C4%90%C3%B4ng">Mao Trạch Đông – Wikipedia tiếng Việt</a> – Mao giữ ghế Chủ tịch Đảng tới năm 1976
+<a target="_blank" href="https://vi.wikipedia.org/wiki/Mao_Tr%E1%BA%A1ch_%C4%90%C3%B4ng">Mao Trạch Đông – Wikipedia tiếng Việt</a> – Mao giữ ghế Chủ tịch Đảng tới năm 1976<br>
+<a target="_blank" href="https://www.thepaper.cn/newsDetail_forward_1315005">孟昭瑞《亲历抗美援朝的战地摄影师镜头下那些"最寒冷的冬天"》 – 澎湃新闻, 26/3/2015</a> – Mạnh Chiêu Thụy, phóng viên "Giải phóng quân họa báo"
 </cite>
