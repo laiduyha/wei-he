@@ -71,5 +71,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-duong-toi-ban-dam-phan">Kỳ 16: Đường tới bàn đàm phán</a>
 
+### <a href="/dcstq-uong-thay">Kỳ 17: Uống thay</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
