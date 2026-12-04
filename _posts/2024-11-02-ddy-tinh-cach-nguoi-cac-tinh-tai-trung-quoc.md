@@ -15,7 +15,7 @@ parent:
 > Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 21 (2000 - 2020), khi Trung Quốc phát triển vượt bậc.\
 >  \
 > Câu chữ đôi chỗ phân biệt vùng miền, giới tính; người cầu học cứ coi đây là nhận định chung, bỏ qua tiểu tiết để nhìn tổng quát.
-{: .notice--warning .text-justify}
+{: .notice--info .text-justify}
 
 ## Người Đông Bắc（东北部）
 ![alt]({{ 'assets/images/tq-3-tinhdongbac.png' | absolute_url }})
@@ -486,7 +486,7 @@ Người Quảng Tây phổ biến gầy ốm, nước da xấu, tỷ lệ nam t
 Quan chức hủ bại, bất học vô thuật (bỏ tiền mua quan). Kinh tế tuy lạc hậu, nhưng quan niệm về tình dục rất cởi mở, đã có câu *"đại học Quảng Tây không còn gái trinh"*. Có 1000 NDT (khoảng 3 triệu vnd) là có thể bao được nữ sinh viên Học viện Nghệ thuật Quảng Tây.
 {: .text-justify}
 
-Quảng Tây có rất nhiều nơi du ngoạn đẹp, nhưng không biết kinh doanh. Ngành nhà đất, may mặc bị người Ôn Châu (tỉnh Phúc Kiến) nắm hết. Lưỡng Quảng (Quảng Đông, Quảng Tây) mặc dù cùng nguồn cội, nhưng lại *"tính tương cận, tập tương viễn"*. Tính cách chung của cả hai tỉnh này là cái gì cũng dám ăn.
+Quảng Tây có rất nhiều nơi du ngoạn đẹp, nhưng không biết kinh doanh. Ngành nhà đất, may mặc bị người Ôn Châu (tỉnh Chiết Giang) nắm hết. Lưỡng Quảng (Quảng Đông, Quảng Tây) mặc dù cùng nguồn cội, nhưng lại *"tính tương cận, tập tương viễn"*. Tính cách chung của cả hai tỉnh này là cái gì cũng dám ăn.
 {: .text-justify}
 
 Đàn ông Quảng Tây tiểu khí, tự tư, nhát gan, nhưng một khi đến Quảng Đông thì đã có biến đổi lớn về tính cách. "Đảng ô tô" chủ yếu là người Quảng Tây. Người nông thôn Quảng Tây tương đối thiện lương (kể cả người Choang ở vùng xa xôi hẻo lánh mà về cơ bản đã bị tộc Hán đồng hoá) thành thực, trung hậu, không có tính công kích, chỉ cần người ta thương hại là được. Nghiện đánh bạc, chơi các loại sổ xố khiến nhiều người tan cửa nát nhà, rất nhiều người chưa từng ngồi xe lửa.

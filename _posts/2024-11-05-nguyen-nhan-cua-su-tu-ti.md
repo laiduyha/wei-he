@@ -13,7 +13,7 @@ parent:
 ![alt]({{ 'assets/images/ma-yuan-san-ge-peng-you.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://www.puzdy.com/254992.html">
-马援《三个朋友 - 指松、竹、梅》- Mã Viện《Ba người bạn - Thông, Trúc, Mai》
+马远《三个朋友 - 指松、竹、梅》- Mã Viễn《Ba người bạn - Thông, Trúc, Mai》
 </a>
 </cite>
 
