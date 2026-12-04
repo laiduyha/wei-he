@@ -15,7 +15,7 @@ parent:
 > Đây là nhận định của Dương Danh Dy vào những năm đầu thế kỷ 21 (2000 - 2020), khi Trung Quốc phát triển vượt bậc.\
 >  \
 > Câu chữ đôi chỗ phân biệt vùng miền, giới tính; người cầu học cứ coi đây là nhận định chung, bỏ qua tiểu tiết để nhìn tổng quát.
-{: .notice--warning .text-justify}
+{: .notice--info .text-justify}
 
 ## Người Đông Bắc（东北部）
 ![alt]({{ 'assets/images/tq-3-tinhdongbac.png' | absolute_url }})
