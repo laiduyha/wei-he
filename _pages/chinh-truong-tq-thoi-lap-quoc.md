@@ -61,6 +61,8 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-lan-thu-ba-tro-lai">Kỳ 14: Lần thứ ba trở lại</a>
 
+### <a href="/dcstq-dang-tieu-binh-di-nhat">Ngoại truyện: Đặng Tiểu Bình đi Nhật</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
