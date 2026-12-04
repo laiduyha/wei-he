@@ -69,5 +69,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-khong-phai-chu-soai">Kỳ 15: Không phải chủ soái</a>
 
+### <a href="/dcstq-duong-toi-ban-dam-phan">Kỳ 16: Đường tới bàn đàm phán</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
