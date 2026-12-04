@@ -60,5 +60,7 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
+### <a href="/dcstq-duong-toi-ban-dam-phan">Kỳ 16: Đường tới bàn đàm phán</a>
+
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
 
