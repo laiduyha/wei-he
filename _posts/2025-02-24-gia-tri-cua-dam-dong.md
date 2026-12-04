@@ -44,10 +44,10 @@ Tháng 2 năm 1637, cỗ xe dừng lại – hay đúng hơn là lao xuống bi�
 Giá trị được cả đám đông dựng lên trong nhiều năm, nhưng chỉ cần một ánh mắt quay đi để nó sụp đổ. Ở Haarlem, trung tâm của cơn sốt, giá tulip rơi từ hàng nghìn guilder xuống gần như zero chỉ trong vài tuần.
 {: .text-justify}
 
-> Giá một củ tulip Semper Augustus rơi từ mười nghìn guilder xuống không ai mua – không phải vì hoa héo, mà vì niềm tin héo trước.
+> Giá một củ tulip Semper Augustus rơi từ mười nghìn guilder xuống không ai mua – không phải vì hoa không nở, mà vì niềm tin héo trước.
 {: .notice--danger .text-justify}
 
-Có một câu hỏi đáng lẽ phải có từ đầu: tại sao một củ tulip – thứ không ăn được, không uống được, không làm ra gì cả – lại có giá bằng một ngôi nhà? Câu hỏi ấy lúc nào cũng có người nghĩ ra. Nhưng trong một đám đông đang chạy, câu hỏi không có chỗ. Ai dừng lại hỏi "vì sao" sẽ bị bỏ lại phía sau. Và khi tất cả cùng chạy, câu hỏi ấy không ai thốt ra – không phải vì họ không biết, mà vì họ sợ mình là kẻ cuối cùng không có hoa trên tay.
+Có một câu hỏi đáng lẽ phải có từ đầu: tại sao một củ tulip – thứ chỉ để trồng ra một bông hoa – lại có giá bằng một ngôi nhà? Câu hỏi ấy lúc nào cũng có người nghĩ ra. Nhưng trong một đám đông đang chạy, câu hỏi không có chỗ. Ai dừng lại hỏi "vì sao" sẽ bị bỏ lại phía sau. Và khi tất cả cùng chạy, câu hỏi ấy không ai thốt ra – không phải vì họ không biết, mà vì họ sợ mình là kẻ cuối cùng không có hoa trên tay.
 {: .text-justify}
 
 Đó là cái giá của việc đi theo đám đông. Không phải rủi ro mất tiền. Mất tiền là chuyện của một phiên chợ. Cái mất lớn hơn là mất khả năng tự hỏi "vì sao" – và mất nó ngay khi đang ở giữa những người cùng tin.

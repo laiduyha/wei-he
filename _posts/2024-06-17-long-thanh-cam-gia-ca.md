@@ -12,7 +12,7 @@ tags:
 
 ![alt]({{ 'assets/images/yang-shu-tao-gong-bi-shi-nu-hua.jpg' | absolute_url }})
 > <cite>
-杨淑涛《工笔仕女画》- Dương Thụ Đào《Bức họa thiếu nữ》
+杨淑涛《工笔仕女画》- Dương Thục Đào《Bức họa thiếu nữ》
 </cite>
 
 ## Lời tựa của Nguyễn Du
