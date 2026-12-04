@@ -57,6 +57,8 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-mao-moi-quan-su">Kỳ 12: Mao mời quân sư</a>
 
+### <a href="/dcstq-dang-tieu-binh-di-nhat">Ngoại truyện: Đặng Tiểu Bình đi Nhật</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
 
 
