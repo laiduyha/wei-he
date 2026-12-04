@@ -40,8 +40,8 @@ Phan Bội Châu viết *"Ngục Trung Thư"* lúc ở trong tù tại Quảng C
 ### <a href="/pbc-tuoi-tre-nuoi-chi-lon">Kỳ 1: Tuổi trẻ nuôi chí lớn</a>
 * 1862: Pháp chiếm Nam Kỳ
 * 1867: Ra đời giữa lúc mất Nam Kỳ đã 6 năm
-* 1884 (17 tuổi) - Pháp chiếm Hà Nội và các tỉnh Bắc Kỳ
-* 1886 (19 tuổi) - Lập Sĩ tử Cần Vương đội nhưng thất bại; Ở nhà dạy học, săn sóc bịnh cha trong 9 năm
+* 1883 (17 tuổi) - Pháp chiếm Hà Nội và các tỉnh Bắc Kỳ
+* 1885 (19 tuổi) - Lập Sĩ tử Cần Vương đội nhưng thất bại; Ở nhà dạy học, săn sóc bịnh cha trong 9 năm
 
 ### <a href="/pbc-buoi-dau">Kỳ 2: Buổi đầu</a>
 * 1896 (29 tuổi) - Vào Huế dạy học; Tạo liên kết với các chí sĩ yêu nước

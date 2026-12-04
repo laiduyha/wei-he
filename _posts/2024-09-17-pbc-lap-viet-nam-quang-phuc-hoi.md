@@ -49,7 +49,7 @@ Chân dung Trần Kỳ Mỹ
 Hạ tuần tháng 11 tới Hồng Kông anh em đồng chí trước đó tản tác các nơi, giờ đều quần tụ lại đây.
 {: .text-justify}
 
-Lúc này nghĩ rằng sau cách mạng đảng thành công thì Chính phủ Trung Hoa mới tất nhiên không hủ bại như Chính phủ cũ *(thất bại là tại chỗ đó!)*, và rồi Trung Hoa tất nối gót theo Nhật Bản mà làm một cường quốc. Nếu hai nước Trung-Nhật chung sức toàn lực mà kình với Châu Âu thì chẳng những nước Việt Nam ta, mà nước Ấn Độ, Philippines cũng đồng thời có cơ hội đứng dậy cả.
+Lúc này nghĩ rằng sau cách mạng đảng thành công thì Chính phủ Trung Hoa mới tất nhiên không hủ bại như Chính phủ cũ *(thất bại là tại chỗ đó!)*, và rồi Trung Hoa tất nối gót theo Nhật Bản mà làm một cường quốc. Nếu hai nước Trung - Nhật chung sức toàn lực mà kình với Châu Âu thì chẳng những nước Việt Nam ta, mà nước Ấn Độ, Philippines cũng đồng thời có cơ hội đứng dậy cả.
 {: .text-justify}
 
 Nghĩ thế tôi bèn thảo một bản, tựa là *"Liên Á xổ ngôn"*, cốt bày tỏ kêu gào hai nước Trung Hoa, Nhật Bản nên đấu sức cùng lòng, để sửa sang gây dựng đại cuộc Châu Á. Bài này truyền ra những người kiến thức đều khen ngợi tán thành.
@@ -64,7 +64,7 @@ Xưa nay Đông Tây các nước, tuyệt không một đảng cách mạng nà
 Mùa xuân năm Nhâm Tý (1912), nước Trung Hoa Dân Quốc thành lập, Tôn Trung Sơn tiên sinh được cử làm Trung Hoa lâm thời Đại Tổng Thống. Hạ tuần tháng hai tôi lên Nam Kinh yết kiến Tôn Trung Sơn, có được vào dự lần họp Quốc Hội đầu tiên. Lúc đó Nam Kinh Chính phủ mới được thành lập hai tháng, mà Viên Thế Khải lại muốn lên thay. Tôn Trung Sơn vì đại cuộc mà phải nhường chức Đại Tổng Thống cho họ Viên.
 {: .text-justify}
 
-Tôi đến Nam Kinh chính vừa giữa lúc hai đám Tân-Cựu giao đấu, công việc rối như tơ vò, Tôn tiên sinh không có thời gian ứng tiếp. Tôi chỉ gặp được Tôn tiên sinh vài phút đồng hồ, sau chỉ đi lại tiếp chuyện với Hoàng Hưng tiên sinh. Qua lại vài lần mới bàn tới chuyện trợ giúp Việt Nam. Hoàng Hưng nói:
+Tôi đến Nam Kinh chính vừa giữa lúc hai đám Tân - Cựu giao đấu, công việc rối như tơ vò, Tôn tiên sinh không có thời gian ứng tiếp. Tôi chỉ gặp được Tôn tiên sinh vài phút đồng hồ, sau chỉ đi lại tiếp chuyện với Hoàng Hưng tiên sinh. Qua lại vài lần mới bàn tới chuyện trợ giúp Việt Nam. Hoàng Hưng nói:
 {: .text-justify}
 
 > Nước tôi viện Việt là nghĩa vụ của bọn tôi, không thể từ được; nhưng lúc này bàn tới hơi sớm. Nay chỉ có thể nghĩ giùm được cho các ngài một việc sau:\

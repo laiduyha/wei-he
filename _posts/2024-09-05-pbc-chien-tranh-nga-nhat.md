@@ -72,7 +72,7 @@ Anh em chúng tôi lo quanh tính quẩn, mất nhiều ngày giờ mà chỉ c�
 Cách không bao lâu, bỗng dưng có những tiếng súng nổ ở Lữ Thuận Liêu Đông [nay thuộc tỉnh Liêu Ninh, Trung Quốc], lướt theo sóng gió vang đội tới đây làm cho rung động, chói chát lỗ tai anh em chúng tôi.
 {: .text-justify}
 
-Trận Nga-Nhật chiến tranh mà Nhật đại thắng, thật có chỗ hay cho chúng tôi rất lớn. Trong óc chúng tôi đến đây có một thế giới mới lạ mở ra.
+Trận Nga - Nhật chiến tranh mà Nhật đại thắng, thật có chỗ hay cho chúng tôi rất lớn. Trong óc chúng tôi đến đây có một thế giới mới lạ mở ra.
 {: .text-justify}
 
 Nước Nam ta trước khi chưa có Pháp Quốc bảo hộ, chỉ biết thế gian này có nước Trung Quốc mà thôi. Tới lúc có Pháp Quốc bảo hộ ta rồi thì ta lại chỉ biết có Pháp Quốc. Thế giới đổi dời, phong trào mới lạ, thật bà con ta chưa hề mộng tưởng tới đó.

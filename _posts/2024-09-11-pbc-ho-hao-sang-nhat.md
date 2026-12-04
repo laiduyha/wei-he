@@ -157,7 +157,7 @@ Qua ngày hôm sau, tôi cầm danh thiếp ông Inukai và giấy giới thiệ
 Vì đã đọc qua bản *"Việt Nam Vong Quốc Sử"*，ông biết trong óc tôi chưa thoát khỏi Quân Chủ tư tưởng, nên ông hết sức bài bác đảng Quân Chủ Lập Hiến coi nó là hư ngụy, mà kết thúc thì cốt muốn đảng cách mạng Việt Nam gia nhập đảng cách mạng Trung Quốc. Hễ đến lúc Trung Quốc cách mạng thành công thì theo đà kéo dắt hết các nước bị bảo hộ ở Á Châu đồng thời được độc lập, mà nước thứ nhất được hỗ trợ là Việt Nam.
 {: .text-justify}
 
-Còn đến lời đáp của tôi thì cũng thừa nhận Dân chủ - Cộng Hòa là hoàn mỹ, đồng thời lại có chủ ý muốn đảng cách mạng Trung Quốc trợ giúp cho Việt Nam. Lúc Việt Nam độc lập rồi thì xin lấy Bắc Kỳ cho đảng Trung Quốc mượn làm căn cứ địa, sẽ tấn vào lưỡng Quảng mà lấy đến Trung Nguyên.
+Còn đến lời đáp của tôi thì cũng thừa nhận dân chủ cộng hòa là hoàn mỹ, đồng thời lại có chủ ý muốn đảng cách mạng Trung Quốc trợ giúp cho Việt Nam. Lúc Việt Nam độc lập rồi thì xin lấy Bắc Kỳ cho đảng Trung Quốc mượn làm căn cứ địa, sẽ tấn vào lưỡng Quảng mà lấy đến Trung Nguyên.
 {: .text-justify}
 
 Tôi với Tôn tiên sinh bút đàm đến hơn vài giờ đồng hồ. Đến 11 giờ, tôi đứng dậy từ biệt, ông Tôn hẹn với tôi hội đàm lần thứ hai.

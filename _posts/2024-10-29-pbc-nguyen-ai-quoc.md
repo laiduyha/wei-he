@@ -40,10 +40,10 @@ Day dứt trước hiện tình của đất nước, cụ Phan cũng như nhi�
 > *Tức là:*\
 >  \
 > Khuya sớm những mong ghi tên vào sử sách,\
-> Lập thân hèn nhát ấy văn chương.\
+> Lập thân hèn nhất ấy văn chương.\
 >  \
 > Ông Nguyễn Ái Quốc lúc lên 10 tuổi, nghe tôi lúc rượu say ngâm câu này, đến bây giờ ông vẫn còn thuật lại.
-{: .notice .text-justify}
+{: .notice--warning .text-justify}
 
 ## <a href="/pbc-ho-hao-sang-nhat">Thời kỳ phong trào Đông Du</a>
 Đầu năm 1905, cụ Phan xuất dương và tổ chức phong trào Đông du đưa thanh niên sang Nhật. Uy tín của Phan Bội Châu ngày càng lớn trong và ngoài nước. Cụ Phan muốn đưa Nguyễn Tất Thành và một số thanh niên sang Nhật nhưng anh không đi.

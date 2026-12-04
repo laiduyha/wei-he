@@ -32,7 +32,7 @@ Thượng tuần tháng tư, tôi đáp tàu Nhật ở bến Thượng Hải, t
 Lúc đầu tôi xuất dương không biết một tiếng Nhật nào, lại cũng không ai giới thiệu, thành ra lúc đi đường cần dùng chuyện chi, đều cậy chú lính gác đường; chú chỉ vẽ cho mình một cách rất tử tế. Thấy vậy lòng tôi rất cảm phục chính sách cảnh sát của Nhật Bản sắp đặt hẳn hoi, trọn vẹn; ngó lại chế độ cảnh sát ở xứ mình mà buồn. 
 {: .text-justify}
 
-Lúc đó nhà văn học Trung Hoa là Lương công Khải Siêu đang ở Yokohama làm chủ *"Tân Dân tùng báo"* . Nghe nói Lương công ở Nhật lâu ngày, hơi rõ công việc nước Nhật, tôi bèn quyết định trước hết tới ra mắt họ Lương để cầu ông giới thiệu với người Nhật.
+Lúc đó nhà văn học Trung Hoa là Lương công Khải Siêu đang ở Yokohama làm chủ *"Tân Dân tùng báo"*. Nghe nói Lương công ở Nhật lâu ngày, hơi rõ công việc nước Nhật, tôi bèn quyết định trước hết tới ra mắt họ Lương để cầu ông giới thiệu với người Nhật.
 {: .text-justify}
 
 Tuy là tôi với Lương công chưa hề gặp mặt quen nhau lần nào, nhưng tôi nghĩ ông là bực người mới, chắc có con mắt và tư tưởng không như bọn tầm thường. Tôi liền viết một bức thư xin ra mắt. Trong thư có câu như vầy: 
@@ -55,7 +55,7 @@ Nhân đó tôi nói cho Lương công nghe việc chúng tôi mưu tính cậy 
 
 > Nhiệt tâm của các ông như thế, sức tôi có được tới đâu tôi giúp liền tới đó, không hề chạy chối. Nhưng nghĩ lại sự giúp sức cho đảng cách mạng đánh đổ Chính phủ, thuở nay các nước không có lệ đó bao giờ.\
 >  \
-> Nếu có chăng nữa, chỉ là lúc nào hai nước có chuyện xích mích tới đánh nhau mà thôi. Nay hai nước Pháp-Nhật chưa tới cơ hội xích mích đánh nhau, có khi nào Chính phủ Nhật chịu giúp khí giới cho các ông.
+> Nếu có chăng nữa, chỉ là lúc nào hai nước có chuyện xích mích tới đánh nhau mà thôi. Nay hai nước Pháp - Nhật chưa tới cơ hội xích mích đánh nhau, có khi nào Chính phủ Nhật chịu giúp khí giới cho các ông.
 {: .notice .text-justify}
 
 Sau đó ông đề ra một số ý sau:
@@ -81,7 +81,7 @@ Lúc tôi tỏ ý đến việc cầu viện với Nhật Bản, ông nói:
 
 > Mưu sự ấy sợ không tốt: quân Nhật Bản đã một lần vào nước, quyết không lý gì đuổi nó ra được. Thế là muốn phục quốc, mà thực là làm cho chóng mất.\
 >  \
-> Quý quốc chớ lo không có cơ hội độc lập, mà chỉ lo không có nhân tài hay chụp được cơ hội. Hễ đến ngày Đức-Pháp tuyên chiến với nhau, tức là một cơ hội rất tốt cho quý quốc độc lập đấy.
+> Quý quốc chớ lo không có cơ hội độc lập, mà chỉ lo không có nhân tài hay chụp được cơ hội. Hễ đến ngày Đức - Pháp tuyên chiến với nhau, tức là một cơ hội rất tốt cho quý quốc độc lập đấy.
 {: .notice .text-justify}
 
 Sau đó vài ngày, lại tới nhà Lương công, xin ông giới thiệu tôi đến các chính khách ở Nhật Bản, vì muốn cho đạt được mục đích cầu viện. Ông nói:
@@ -113,7 +113,7 @@ Tôi nói có, rồi đem tờ thông hành của Kỳ Ngoại Hầu [Cường �
 Tôi liền đồng ý. Lúc bấy giờ ba người: Bá tước Okuma, Inukai, Lương công bàn bạc với nhau. Ước chừng vài ba phút đồng hồ, [ba người] nói với tôi:
 {: .text-justify}
 
-> Lấy Dân đảng Nhật Bản giúp cho các ngài thì được; nếu giúp binh lực thì nay chưa phải là phút thích hợp. Hiện tình thế chiến tranh đời bây giờ, chẳng phải là vấn đề riêng Pháp với Nhật, mà là vấn đề Âu-Á đua hơn nhau.\
+> Lấy Dân đảng Nhật Bản giúp cho các ngài thì được; nếu giúp binh lực thì nay chưa phải là phút thích hợp. Hiện tình thế chiến tranh đời bây giờ, chẳng phải là vấn đề riêng Pháp với Nhật, mà là vấn đề Âu - Á đua hơn nhau.\
 >  \
 > Nhật muốn giúp cho quý quốc, tất phải tuyên chiến với Pháp, chiến cơ đồng thời kéo cả toàn cầu. Lấy sức Nhật Bản ngày nay mà tranh quyền với cả Châu Âu thiệt chưa đủ sức. Các ngài có thể ẩn nhẫn mà chờ cơ hội không?
 {: .notice .text-justify}
@@ -182,5 +182,5 @@ Tiệc hội ấy từ chính trưa đến chặp tối mới xong. Ngày ấy c
 Tôi nghe được bấy nhiêu lời, óc và mắt tôi bây giờ mới tỉnh táo được nhiều. Bút đàm xong tôi từ biệt về nhà trọ, rồi thao thức suy nghĩ cả đêm, không sao nhắm mắt ngủ được. Dòm quanh thế giới như rồng bay hổ thét, như điện chớp mây tuôn, nhân tài có ngàn thứ muôn thứ, không có vẻ nào mà không mới lạ. Ngay đến một xó Đông Dương này, nước nhà mình so sánh đã đủ thua kém, người ta muôn phần, mình chẳng có một, còn nói Âu Mỹ làm gì?
 {: .text-justify}
 
-Sau đó tôi viết ra cuốn *"越南亡國史 – Việt Nam Vong Quốc Sử"* . Viết xong đem tới cho Lương công xem và nhờ ông xuất bản, ông đồng ý ngay. Từ ngày đầu xuất dương tới giờ, đây là cuốn sách đầu tiên tôi viết. Chỉ một tuần lễ sách in xong, tôi tới nhà Lương công xin từ biệt về nước.
+Sau đó tôi viết ra cuốn *"越南亡國史 – Việt Nam Vong Quốc Sử"*. Viết xong đem tới cho Lương công xem và nhờ ông xuất bản, ông đồng ý ngay. Từ ngày đầu xuất dương tới giờ, đây là cuốn sách đầu tiên tôi viết. Chỉ một tuần lễ sách in xong, tôi tới nhà Lương công xin từ biệt về nước.
 {: .text-justify}

@@ -95,7 +95,7 @@ Chúng tôi đành lìa Hồ Nam. Kết quả chỉ được 300$ tiền đi đ�
 Mùa hạ năm đó (1913), ở tỉnh thành Quảng Đông có việc quân lính nổi dậy gây biến, cốt đánh đổ Đô đốc Trần Cảnh Hoa, làm cho Trần phải chạy. Long Tế Quang kéo binh tới, tự lãnh chức Đô đốc Quảng Đông.
 {: .text-justify}
 
-Thuở nay, họ Long với đảng Việt Nam cách mạng vẫn không quen biết nhau và không quan hệ liên lạc với nhau bao giờ. Đã vậy mà Long lại là người thù ghét vây cánh Hồ Hán Dân và Trần Cảnh Hoa, chỉ muốn có dịp bài trừ cho tận gốc. Thành ra đảng ta bị vạ lây. Tôi phải ôm cái cảm khái thỏ chết chồn đau, vì Hồ-Trần thất bại, mà đảng ta không còn chỗ để nương náu ở đất Quảng Đông này nữa.
+Thuở nay, họ Long với đảng Việt Nam cách mạng vẫn không quen biết nhau và không quan hệ liên lạc với nhau bao giờ. Đã vậy mà Long lại là người thù ghét vây cánh Hồ Hán Dân và Trần Cảnh Hoa, chỉ muốn có dịp bài trừ cho tận gốc. Thành ra đảng ta bị vạ lây. Tôi phải ôm cái cảm khái thỏ chết chồn đau, vì Hồ - Trần thất bại, mà đảng ta không còn chỗ để nương náu ở đất Quảng Đông này nữa.
 {: .text-justify}
 
 Lúc đó tôi muốn bỏ đi nơi khác cho mau, nhưng vì có công việc của đảng còn ràng buộc, thu xếp không kịp, đành phải nấn ná ở lại.

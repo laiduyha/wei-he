@@ -141,7 +141,7 @@ Không lâu sau lại tiếp được bức thư của ông Trần Hữu Công n
 
 > Kế hoạch của Bộ Tham Mưu Nhật Bản tuyên chiến với Đức không phải là chân tướng của nó đâu. Chẳng qua đây là cách xỏ lá của họ, chỉ là dây máu ăn phần: toan chờ lúc hai bên cùng kiệt thì Nhật nó mới ra tay đâm một lúc được hai cọp.\
 >  \
-> Hiện có được tin trọng yếu rằng Nhật-Đức có ý muốn kết điều ước đặc biệt. Nếu kế hoạch này thực hiện thì cục diện ngoại giao lại biến hóa lần nữa.
+> Hiện có được tin trọng yếu rằng Nhật - Đức có ý muốn kết điều ước đặc biệt. Nếu kế hoạch này thực hiện thì cục diện ngoại giao lại biến hóa lần nữa.
 {: .notice--warning .text-justify}
 
 Được giấy Trần như thế, tôi lại nóng lòng qua Nhật Bản. Mặt ngoài thì hội lại với Lê Dư, mặt trong muốn gặp lại những chính khách Nhật ngày xưa như Inukai Tsuyoshi, Fukushima Yasumasa để thăm dò chân tướng mối quan hệ với Đức.
@@ -162,7 +162,7 @@ Vì việc ấy nên Trương, Lê mới viết thư cho tôi, bảo tôi lên B
 Ông Lê nhận được thư tôi, quay lại Thiên Tân, tiếp chuyện với người Đức. Họ nói rằng:
 {: .text-justify}
 
-> Hiện Đức-Hoa tuyên chiến, chúng tôi sắp phải rời khỏi Trung Hoa, còn có bấy nhiêu quân giới, bấy nhiêu hiện khoản, tương lai tất bị Chính phủ Trung Quốc tịch thu.\
+> Hiện Đức - Hoa tuyên chiến, chúng tôi sắp phải rời khỏi Trung Hoa, còn có bấy nhiêu quân giới, bấy nhiêu hiện khoản, tương lai tất bị Chính phủ Trung Quốc tịch thu.\
 >  \
 > Giả như Đảng các ngài khởi nghĩa được ở Đông Dương thì chúng tôi quyết đem những hạng mục ấy giúp cho Đảng các ngài. Nhưng buộc phải lập tờ khế ước để đảm bảo lợi ích ngày sau.
 {: .notice .text-justify}

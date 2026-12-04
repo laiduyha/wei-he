@@ -62,7 +62,7 @@ Mùng hai tháng riêng năm Ất Tỵ (1905) chúng tôi ra Hải Phòng để 
 > **出洋留別 – Phan Bội Châu**\
 >  \
 > 生爲男子要希奇\
-> Sinh vi nam tử yếu hy kỳ\
+> Sinh vi nam tử yếu hy kỳ,\
 > 肯許乾坤自轉移\
 > Khẳng hứa càn khôn tự chuyển di.\
 > 於百年中須有我\
@@ -73,7 +73,7 @@ Mùng hai tháng riêng năm Ất Tỵ (1905) chúng tôi ra Hải Phòng để 
 > 江山死矣生徒贅\
 > Giang sơn tử hĩ sinh đồ nhuế.\
 > 賢聖寥然誦亦痴\
-> Hiền thánh liêu nhiên tụng diệc si\
+> Hiền thánh liêu nhiên tụng diệc si.\
 > 願逐長風東海去\
 > Nguyện trục trường phong Đông hải khứ.\
 > 千重白浪一齊飛\

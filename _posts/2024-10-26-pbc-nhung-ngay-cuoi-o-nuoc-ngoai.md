@@ -41,7 +41,7 @@ Chỉ duy nhất một việc không bao giờ đổi, là vì sinh nhai ở đ�
 
 - Bản *"Dư Chí Phúc Âm"*, 12 chương lớn, chuyên thuộc về khai đạo cảnh giác cho Quốc Dân.
 - Bản *"Việt Nam Nghĩa Liệt Sử"*, chỉ ghi chép lại những việc cũ của các đồng chí đã chết. Những kẻ sĩ hy sinh vì nước mà tôi mắt thấy tai nghe.
-- Bản *"Á Châu Chi Phúc Âm"*, ước hơn 50 chương, chuyên phát huy tư tưởng Liên Á. Chủ yếu thì cốt ở Trung-Nhật đồng tâm. Đại lược cũng y như *"Liên Á xổ ngôn"*.
+- Bản *"Á Châu Chi Phúc Âm"*, ước hơn 50 chương, chuyên phát huy tư tưởng Liên Á. Chủ yếu thì cốt ở Trung - Nhật đồng tâm. Đại lược cũng y như *"Liên Á xổ ngôn"*.
 {: .text-justify}
 
 Năm Nhâm Tuất (1922), lúc bấy giờ tôi đang ở Bắc Kinh thì nhận được giấy của người bạn là Lâm Lượng Sinh đang làm biên tập của Tạp chí Quân Sự Hàng Châu. Tạp chí này được lập ra để Trung Hoa Chính phủ tiện thu dụng những người Việt từng tốt nghiệp trường sĩ quan ở Bắc Kinh mà không thể ở trong quân giới. Tiếp được giấy của Lâm tiên sinh tôi mới bỏ Bắc Kinh về lại Hàng Châu, gánh chức biên tập viên cho Tạp chí Quân Sự này, mỗi tháng được 70$.

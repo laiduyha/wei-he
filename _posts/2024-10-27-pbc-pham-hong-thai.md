@@ -90,7 +90,7 @@ Vài tuần sau, Công sứ Pháp ở Bắc Kinh giao thiệp với Chính phủ
 > Từ đây về sau Chính phủ Pháp muốn cho những việc nguy hiểm đó không phát sinh nữa, nên cho phép cảnh binh Trung Hoa vào tô giới bảo hộ cho người quý quốc thì hay lắm.
 {: .notice .text-justify}
 
-Sau Phạm tiên sinh tuận quốc đã hai tháng, tức tháng 7 năm Giáp Tý (1924), việc Trung-Pháp giao thiệp xong rồi, tôi về Quảng Đông trồng cái bia tạm ở trước mộ liệt sĩ.
+Sau Phạm tiên sinh tuận quốc đã hai tháng, tức tháng 7 năm Giáp Tý (1924), việc Trung - Pháp giao thiệp xong rồi, tôi về Quảng Đông trồng cái bia tạm ở trước mộ liệt sĩ.
 {: .text-justify}
 
 Đến tháng 12 năm ấy, các lãnh tụ của *"Trung Quốc Quốc Dân Đảng"* như Liêu Trọng Khải, Uông Tinh Vệ muốn kỷ niệm Phạm liệt sĩ để biểu thị cảm tình người Trung Quốc với Đảng ta. Mới đem 3000$ giao cho người Đảng ta, dời mộ Phạm liệt sĩ cải táng nơi một hòn núi nhỏ trước Hoàng Hoa Cương. Hoàng Hoa Cương là mộ 72 liệt sĩ, vì cách mạng với Mãn Thanh mà đồng thời tuận quốc. Bây giờ hợp táng nơi này, đối diện thì là mộ tiên sinh, kiến trúc tráng vĩ, có dựng bia đình, chữ mặt bia có đề rằng:
