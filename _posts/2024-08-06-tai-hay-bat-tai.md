@@ -69,8 +69,3 @@ Trang Tử cười rồi nói:
 Theo《Trang Tử – Sơn mộc》- Ôn Như Nguyễn Văn Ngọc, Trần Lê Nhân《Cổ học tinh hoa》(1926)
 </a>
 </cite>
-
-## Lời Bàn
-
-Cây sống vì gỗ không dùng được việc, nhạn chết vì không gáy được: cùng là *"bất tài"* mà sống chết khác nhau, bởi cái cần của người đốn gỗ khác cái cần của chủ nhà. Tài hay bất tài không ở trong thân cây hay con nhạn, mà ở chỗ người khác muốn gì nơi chúng. Trang Tử chọn đứng ở khoảng giữa tài và bất tài, rồi chính ông nói như thế chưa phải kế vẹn toàn. Hễ còn đứng trong khoảng ấy thì còn để người khác xét. Bậc đạo đức ông kể không đặt mình vào chuyện tài hay bất tài: tâm đứng ngoài đó thì không ai lấy cớ gì mà làm lụy được.
-{: .text-justify}

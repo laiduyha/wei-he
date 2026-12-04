@@ -12,13 +12,13 @@ tags:
 
 ![alt]({{ 'assets/images/fan-kuan-xi-shan-xing-lu.jpg' | absolute_url }})
 > <cite>
-<a target="_blank" href="https://www.artauctioner.com/web/auction/dL2554500100007">
+<a target="_blank" href="https://theme.npm.edu.tw/exh104/FanKuan/en/legacy.html">
 范寬《谿山行旅》- Phạm Khoan《Đoàn lữ khách giữa khe núi》
 </a>
 </cite>
 
 ## 走路
-走路才知走路难,\
+走路才知走路难，\
 Tẩu lộ tài tri tẩu lộ nan,\
 重山之外又重山。\
 Trùng sơn chi ngoại hựu trùng sơn.\
@@ -37,6 +37,6 @@ Thu vào tầm mắt muôn trùng nước non.
 
 > <cite>
 <a target="_blank" href="https://www.thivien.net/H%E1%BB%93-Ch%C3%AD-Minh/T%E1%BA%A9u-l%E1%BB%99/poem-UGxxolmIamJ7kqwTnIYUdA">
-胡志明《走路》- Hồ Chí Minh《Tẩu lộ》
+胡志明《走路》- Hồ Chí Minh《Tẩu lộ》 – Bản dịch: Nam Trân
 </a>
 </cite>
