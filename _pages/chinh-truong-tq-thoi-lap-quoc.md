@@ -57,7 +57,19 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-mao-moi-quan-su">Kỳ 12: Mao mời quân sư</a>
 
+### <a href="/dcstq-cong-ty-gang-thep">Kỳ 13: Công ty gang thép</a>
+
+### <a href="/dcstq-lan-thu-ba-tro-lai">Kỳ 14: Lần thứ ba trở lại</a>
+
+### <a href="/dcstq-dang-tieu-binh-di-nhat">Ngoại truyện: Đặng Tiểu Bình đi Nhật</a>
+
+### <a href="/dcstq-dang-tieu-binh-di-singapore">Ngoại truyện: Đặng Tiểu Bình đi Singapore</a>
+
 ## Phần 3: Chu Ân Lai khi Người rời khỏi Thánh đàn
+
+### <a href="/dcstq-khong-phai-chu-soai">Kỳ 15: Không phải chủ soái</a>
+
+### <a href="/dcstq-duong-toi-ban-dam-phan">Kỳ 16: Đường tới bàn đàm phán</a>
 
 ### <a href="/dcstq-uong-thay">Kỳ 17: Uống thay</a>
 

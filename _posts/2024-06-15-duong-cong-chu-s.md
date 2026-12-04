@@ -15,7 +15,7 @@ parent:
 </a>
 </cite>
 
-> *"Sóng lừng ngoài khơi Kanagawa"* là bức đầu trong loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* của Katsushika Hokusai. Bức tranh ra đời cuối năm 1831, thời Edo. Giữa tranh, một con sóng lớn đang dựng ngọn, cuộn thành xoắn ốc phía trên ba chiếc thuyền. Đó là những thuyền chở cá sống về chợ ở vịnh Edo, mỗi thuyền có tám người chèo. Núi Phú Sĩ hiện lên nhỏ ở phía sau. Loạt tranh này dùng xanh Phổ, chất màu tổng hợp đầu tiên của thời hiện đại, có lẽ được pha ra lần đầu ở Berlin khoảng năm 1706. Từ năm 1820, Nhật nhập màu này từ Hà Lan. Trước đó tranh khắc Nhật dùng chàm và xanh thài lài, những màu xanh mau phai; xanh thài lài dưới ánh nắng chỉ vài tháng đã ngả vàng lục. Xanh Phổ đậm và bền màu hơn hẳn. Hokusai dùng nó rất nhiều, và màu xanh mới này đã làm thay đổi tranh khắc Nhật Bản.
+> *"Sóng lừng ngoài khơi Kanagawa"*, ra đời cuối năm 1831, thời Edo, là bức đầu trong loạt tranh khắc gỗ *"Ba mươi sáu cảnh núi Phú Sĩ"* của Katsushika Hokusai. Giữa tranh, một con sóng lớn đang dựng ngọn, cuộn thành xoắn ốc phía trên ba chiếc thuyền chở cá, còn núi Phú Sĩ hiện lên nhỏ ở phía sau. Loạt tranh dùng xanh Phổ, chất màu tổng hợp Nhật nhập từ Hà Lan, đậm và bền hơn hẳn chàm và xanh thài lài, những màu xanh mau phai mà tranh khắc Nhật dùng trước đó. Xanh thài lài dưới ánh nắng chỉ vài tháng đã ngả vàng lục.
 {: .notice--info .text-justify}
 
 ![Đường cong chữ S]({{ 'assets/images/whitney-johnson-smart-grow-curve.jpg' | absolute_url }})
@@ -25,17 +25,14 @@ parent:
 </a>
 </cite>
 
-Trong sách *"Smart Growth"*, Whitney Johnson vẽ việc học một điều mới thành một đường cong chữ S: chậm ở chặng đầu, nhanh ở chặng giữa, rồi chậm lại khi gần đỉnh. Con sóng của Hokusai cũng có một đỉnh như thế, nơi nó không thể dâng cao hơn nữa.
-{: .text-justify}
-
-Tới đỉnh rồi, con sóng đổ, và chỗ nước rơi xuống lại là chân của con sóng sau. Người đã thành thạo một việc rời đỉnh của con sóng cũ, tìm cho mình một con sóng khác có đỉnh mới, và đi lên cùng nó từ chân, nơi nước còn dâng chậm.
+Trong sách *"Smart Growth"*, Whitney Johnson vẽ việc học một điều mới thành đường cong chữ S: người khám phá (Explorer) đi chậm vì còn đang tìm, rồi lớn nhanh, rồi neo lại (Anchor) gần đỉnh, nơi con sóng của Hokusai cũng không dâng cao hơn được nữa.
 {: .text-justify}
 
 > <cite>
 <a target="_blank" href="https://www.leadershipnow.com/leadingblog/2022/02/smart_growth.html">
 Whitney Johnson《Smart Growth》- LeadershipNow
-</a><br>
-<a target="_blank" href="https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa">The Great Wave off Kanagawa – Wikipedia tiếng Anh</a><br>
-<a target="_blank" href="https://en.wikipedia.org/wiki/Prussian_blue">Prussian blue – Wikipedia tiếng Anh</a><br>
-<a target="_blank" href="https://en.wikipedia.org/wiki/Commelina_communis">Commelina communis – Wikipedia tiếng Anh</a>
+</a> – đường cong chữ S, Explorer và Anchor<br>
+<a target="_blank" href="https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa">The Great Wave off Kanagawa – Wikipedia tiếng Anh</a> – tranh, thuyền cá, năm 1831, nhập xanh Phổ từ Hà Lan<br>
+<a target="_blank" href="https://en.wikipedia.org/wiki/Prussian_blue">Prussian blue – Wikipedia tiếng Anh</a> – xanh Phổ<br>
+<a target="_blank" href="https://en.wikipedia.org/wiki/Commelina_communis">Commelina communis – Wikipedia tiếng Anh</a> – xanh thài lài
 </cite>
