@@ -66,7 +66,9 @@ Lâm Bưu cùng vợ con đi máy bay bỏ trốn ra nước ngoài rạng sáng
 Tấm ảnh Đỗ Tu Hiền chụp trên thành lầu tối 1/5 thành tấm ảnh chung cuối cùng của Mao Trạch Đông và Lâm Bưu.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 10 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%B0%91%E7%9F%B3">Lý Thiếu Thạch – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2018/0507/c222139-29969007.html">Vài khoảnh khắc đáng nhớ ngoài bàn đàm phán (Đinh Anh Thuận) – Viện Nghiên cứu Lịch sử và Văn kiện Đảng Trung ương, 2018</a><br>
 <a target="_blank" href="https://www.chinanews.com.cn/mil/2014/01-28/5792580_4.shtml">Bài về đàm phán Trùng Khánh – Trung Quốc tân văn võng, 2014</a><br>
@@ -78,3 +80,4 @@ Tấm ảnh Đỗ Tu Hiền chụp trên thành lầu tối 1/5 thành tấm ả
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416089.html">Sự kiện năm 1971 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E4%B8%89%E4%BA%8B%E4%BB%B6">Sự kiện 13/9 – Wikipedia tiếng Trung</a>
 </cite>
+</details>

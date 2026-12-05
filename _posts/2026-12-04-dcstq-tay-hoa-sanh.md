@@ -68,7 +68,9 @@ Thư ký làm kiểm điểm. Rèm cửa được đổi về như cũ, giườn
 Bộ máy thư ký ở sân sau, hơn hai mươi người thời thập niên 50, 60, về sau giảm dần. Theo lời Kỷ Đông, một thư ký của Chu, có lúc bên Thủ tướng chỉ còn ba người: Tôn Nhạc, làm cơ yếu từ thời Diên An; Tiền Gia Đông, từ Bộ Ngoại giao về; và Trương Tác Văn, tham mưu tác chiến từ Bộ Tổng tham mưu về. Mấy tháng sau, Trương Tác Văn nghỉ một thời gian. Về sau, bên Chu chỉ còn hai thư ký là Tiền Gia Đông và Kỷ Đông.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 9 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://www.chinanews.com.cn/cul/2011/06-27/3139327.shtml">Tây Hoa sảnh: nơi Chu Ân Lai làm việc và sinh sống (trang 1) – Trung Quốc tân văn võng</a><br>
 <a target="_blank" href="https://www.chinanews.com.cn/cul/2011/06-27/3139327_2.shtml">Tây Hoa sảnh: nơi Chu Ân Lai làm việc và sinh sống (trang 2) – Trung Quốc tân văn võng</a><br>
 <a target="_blank" href="http://paper.people.com.cn/rmzk/pc/content/202510/22/content_30112018.html">Tây Hoa sảnh, ngôi nhà mãi mãi – Nhân dân chu san</a><br>
@@ -79,3 +81,4 @@ Bộ máy thư ký ở sân sau, hơn hai mươi người thời thập niên 50
 <a target="_blank" href="https://www.dswxyjy.org.cn/n/2015/0727/c222139-27365899.html">Bài về Chu Bỉnh Đức – Viện nghiên cứu lịch sử và văn hiến đảng</a><br>
 <a target="_blank" href="https://paper.people.com.cn/hqrw/html/2017-02/16/content_1760467.htm">Dưới hoa hải đường (phỏng vấn Triệu Vĩ) – Hoàn cầu nhân vật</a>
 </cite>
+</details>

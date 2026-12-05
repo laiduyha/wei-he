@@ -154,8 +154,9 @@ Một tháng sau Bắc Đới Hà, ngày 24/9/1962, Hội nghị Trung ương 10
 Sau hội nghị, cả nước dấy lên phong trào giáo dục và đấu tranh giai cấp. Tháng 2/1963, Mao quyết định làm "tứ thanh" ở nông thôn, "ngũ phản" ở thành phố, hai phong trào thanh tra sổ sách và chống tham ô, lãng phí, quan liêu. Tháng 5/1963, vợ Mao là Giang Thanh dựa vào chỉ thị đấu tranh giai cấp để tổ chức cho báo chí phê vở *"Lý Tuệ Nương"* là kịch ma quỷ, vì trong vở có hồn ma hiện lên. Tháng 11/1963, tại Hội nghị công tác Trung ương, Mao gọi Bộ Văn hóa là *"bộ đế vương tướng tá, bộ tài tử giai nhân, bộ người chết của nước ngoài"*. Sách kể những năm sau đó không ai dám viết bài hay diễn thuyết, Tân Hoa xã mỗi ngày chỉ có hai bản tin, và Bắc Kinh cùng cả nước ngột ngạt như báo trước một cơn giông bão sắp ập tới.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 20 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%85%AB%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A">Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc khóa 8 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%89%E9%9D%A2%E7%BA%A2%E6%97%97">Ba ngọn cờ hồng – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B7%83%E8%BF%9B">Đại nhảy vọt – Wikipedia tiếng Trung</a><br>
@@ -177,3 +178,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8C%97%E6%88%B4%E6%B2%B3%E5%8C%BA">Khu Bắc Đới Hà – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%94%B9%E7%BB%84%E6%96%87%E5%8C%96%E9%83%A8">Cải tổ Bộ Văn hóa – Wikipedia tiếng Trung</a>
 </cite>
+</details>

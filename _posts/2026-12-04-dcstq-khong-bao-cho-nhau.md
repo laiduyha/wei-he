@@ -66,7 +66,9 @@ Trang "Cộng sản đảng viên võng" chép rằng khi có người hỏi Đ�
 Năm 1982, Đặng viết một bài tưởng nhớ Chu, tên là *"Một đảng viên Cộng sản nghiêm giữ kỷ luật bảo mật"*. Bản tóm bài trên "Cộng sản đảng viên võng" cho biết hai vợ chồng thường nhắc nhau rằng trong bất cứ hoàn cảnh nào cũng phải nghiêm giữ kỷ luật Đảng, giữ bí mật của Đảng. Với họ, *"kỷ luật Đảng, với mỗi đảng viên, đều tuyệt không có ngoại lệ"*.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 7 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://www.chinanews.com.cn/news/2006/2006-02-17/8/691832.shtml">Chu Ân Lai và tình cảm của thời ấy (Lý Tinh, đăng lại 2006) – Trung Quốc tân văn võng</a><br>
 <a target="_blank" href="https://paper.people.com.cn/hqrw/html/2017-02/16/content_1760470.htm">Tình nhi nữ trong thời đại lớn (2017) – Hoàn cầu nhân vật</a><br>
 <a target="_blank" href="https://cpc.people.com.cn/n1/2024/0204/c64387-40172550.html">Kỷ niệm 120 năm ngày sinh đồng chí Đặng Dĩnh Siêu (2024) – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
@@ -75,3 +77,4 @@ Năm 1982, Đặng viết một bài tưởng nhớ Chu, tên là *"Một đản
 <a target="_blank" href="https://www.12371.cn/2024/06/17/ARTI1718591161292704.shtml">Chuyện các nhà cách mạng lão thành giữ quy củ, kỷ luật (2024) – Cộng sản đảng viên võng</a><br>
 <a target="_blank" href="https://www.xinhuanet.com/mil/2016-03/21/c_128816972.htm">Quả bom nguyên tử đầu tiên của Trung Quốc: vì sao có biệt danh "cô Khâu"? (2016) – Tân Hoa võng</a>
 </cite>
+</details>
