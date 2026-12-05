@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-japan-population-story-top.jpg' | absolute_url }})
+![Hai cụ bà Nhật Bản đi giữa dòng người trên phố, một cụ đẩy xe đẩy]({{ 'assets/images/lky-japan-population-story-top.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/03/02/127-ly-quang-dieu-viet-ve-nhat-ban/">
 Lee Kuan Yew (2013). "Japan: Strolling into Mediocrity", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 125-136
@@ -37,6 +37,11 @@ Vấn đề tỉ lệ sinh thấp của Singapore không quá khác biệt so v�
 Tôi đã tận mắt chứng kiến niềm tự hào thuần chủng này. Trong thời Nhật chiếm Singapore, tôi có một quãng thời gian làm biên tập viên tiếng Anh ở Tòa nhà Cathay. Vào ngày 8 tháng Mười Hai hằng năm luôn có một nghi lễ ở đó, trong nghi lễ này những người lính Nhật mang kiếm dài của Samurai sẽ hô: "Ware ware Nihonjin wa Amaterasu no Shison desu (Người Nhật chúng ta là con cháu Nữ thần Mặt Trời)". Nói cách khác, chúng tôi là thế còn các người thì không. Tôi nghi ngờ việc họ lặp lại câu nói đó nhiều lần như vậy ngày nay nhưng tôi không nghĩ niềm tin cơ bản đã thay đổi. Ngay cả George Takemura, một sĩ quan dân sự Nhật sinh ra và được giáo dục tại Mỹ, cũng không được tin tưởng hoàn toàn. Anh ta làm việc ở Hodobu (Bộ Thông tin và Tuyên truyền Nhật) trong suốt cuộc chiếm đóng của quân Nhật và có tiếp xúc với những biên tập viên tin điện tín như tôi. Anh ta nói chuyện lẫn cư xử đều nhẹ nhàng.
 {: .text-justify}
 
+![Đoàn sĩ quan Anh cầm cờ Anh và cờ trắng đi sang phía quân Nhật để đầu hàng]({{ 'assets/images/lky-nhat-singapore-1942.jpg' | absolute_url }})
+> <cite>
+Tướng Percival cùng đoàn tùy tùng cầm cờ Anh đi đầu hàng quân Nhật, Singapore, 15/2/1942 – <a href="https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Bảo tàng Chiến tranh Đế quốc (IWM HU 2781), phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Bám chắc vào một niềm tin như vậy có những hệ quả nghiêm trọng. Điều đó có nghĩa là những giải pháp hợp lý nhất theo lẽ thường cho thế tiến thoái lưỡng nan về dân số của họ có thể tự động bị loại bỏ. Ví dụ, nếu tôi là người Nhật, tôi sẽ tìm cách để thu hút nhập cư từ những dân tộc trông giống người Nhật và cố gắng hòa nhập họ – người Trung Quốc, người Hàn Quốc, có lẽ cả người Việt Nam nữa. Và sự thật là những nhóm dân như vậy đã tồn tại ở Nhật rồi. Có 566.000 người Triều Tiên và 687.000 người Trung Quốc sinh sống ở đất nước này. Nói sõi tiếng Nhật, họ hoàn toàn đã được đồng hóa vào phần còn lại của xã hội về lối sống lẫn thói quen và thiết tha được chấp nhận như một công dân Nhật hoàn chỉnh, được nhập tịch. Thực tế, nhiều người còn được sinh ra và lớn lên tại Nhật. Tuy vậy, xã hội Nhật vẫn không chấp nhận họ.
 {: .text-justify}
 
@@ -57,6 +62,11 @@ Tôi đã thăm Nhật Bản vào tháng Năm năm 2012 để tham dự một h�
 
 Người Nhật là một dân tộc gây ấn tượng mạnh. Khi trận động đất Tohoku xảy ra vào ngày 11 tháng Ba năm 2011, thế giới đã theo dõi đầy cảm phục cách người dân ở Nhật phản ứng – không hoảng loạn, không cướp bóc, chỉ có lòng tự trọng và vẻ khoan dung trên cảnh tàn phá, mọi người chăm sóc và giúp đỡ lẫn nhau. Rất ít xã hội nào có thể duy trì được sự bình tĩnh, trật tự và kỷ luật như thế trong suốt một thảm họa có tính nghiêm trọng như vậy. Nhật Bản hầu như là số một trong cách mà họ phấn đấu cho sự hoàn hảo đối với mọi thứ họ làm – từ việc sản xuất những chiếc ti vi và xe hơi không có lấy một lỗi nhỏ đến sự kết hợp của món sushi ngon lành nhất. Khả năng làm việc nhóm của nhân viên Nhật giúp họ vượt lên trên những quốc gia khác. Người Hàn Quốc và Trung Quốc có lẽ có thể sánh được với người Nhật ở cấp độ từng cá nhân. Nhưng theo đội nhóm thì không thể nào sánh được với người Nhật. Có thể chính ấn tượng này đã đưa tôi đến chỗ tin tưởng rằng một lúc nào đó người Nhật sẽ chuyển mình khỏi cơn ngủ mê về vấn đề dân số của họ – ngay khi thực tế khắc nghiệt nhìn thẳng vào mặt họ. Rốt cục thì làm sao có thể cho phép những người hàng xóm của bạn phát triển khi bạn dần lu mờ đi mà không có động thái gì về việc này?
 {: .text-justify}
+
+![Ảnh chụp từ trên cao: thị trấn ven vịnh đổ nát, rác gỗ dạt đầy bến cảng sau sóng thần]({{ 'assets/images/lky-nhat-otsuchi-2011.jpg' | absolute_url }})
+> <cite>
+Thị trấn Otsuchi (Iwate) sau động đất và sóng thần, 15/3/2011. Ảnh của Alexander Tidd, Hải quân Mỹ – <a href="https://commons.wikimedia.org/wiki/File:US_Navy_110315-N-5503T-307_An_aerial_view_of_damage_to_Otsuchi,_Japan,_after_a_9.0_magnitude_earthquake_and_subsequent_tsunami_devastated_the_area_in_northern_Japan.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Nhưng giờ tôi không còn tin vào việc Nhật chắc chắn sẽ có phản ứng. Nhiều năm trôi qua và tôi không thấy một chuyển biến nào. Có nhiều khả năng đây là một quốc gia đang dạo bước vào sự tầm thường. Cuộc sống, chắc chắn, sẽ vẫn thoải mái đối với những người Nhật trung lưu trong nhiều năm sắp tới. Không như những quốc gia đã phát triển ở phương Tây, Nhật Bản không tích những khoản nợ nước ngoài khổng lồ. Đất nước này cũng rất phát triển về công nghệ và người dân có học thức cao. Nhưng cuối cùng thì những vấn đề của Nhật Bản cũng sẽ đuổi kịp nó. Nếu tôi là một thanh niên người Nhật và tôi có thể nói tiếng Anh, có lẽ tôi sẽ chọn đường di cư ra nước ngoài.
 {: .text-justify}

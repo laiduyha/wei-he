@@ -10,7 +10,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-china-politics-congress.jpg' | absolute_url }})
+![Ba lính cảnh vệ đi trước Thiên An Môn, chân dung Mao Trạch Đông trên cổng thành]({{ 'assets/images/lky-china-politics-congress.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/09/03/ly-quang-dieu-viet-ve-chinh-tri-trung-quoc/">
 Lee Kuan Yew (2013). "China: A Strong Centre", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 14-27.
@@ -28,6 +28,11 @@ Một vài người phương Tây muốn nhìn thấy Trung Quốc trở thành 
 
 Vào mùa thu năm 2011, bạo động xảy ra tại làng chài Ô Khảm, tỉnh Quảng Đông. Nông dân mất đất vào tay các công ty bất động sản, những người đã thông đồng với quan chức địa phương. Lợi nhuận từ việc bán những mảnh đất này rơi vào tay bọn họ và các quan chức. Cuộc bạo động bắt đầu bằng một cuộc biểu tình có quy mô tương đối nhỏ của vài trăm nông dân bất bình trong tháng Chín. Đến tháng Mười hai, nó đã leo thang thành một cuộc bạo động toàn diện khi một người biểu tình bị chết trong khi bị cảnh sát giam giữ. Trong vòng vài ngày, 20.000 dân làng đã được huy động tham gia biểu tình. Họ trục xuất các quan chức ra khỏi làng bằng vũ lực, dựng các chướng ngại vật trên đường và tự vũ trang cho mình bằng các vũ khí thô sơ. Họ yêu cầu được trả lại đất đai. Mặc dù có sự kiểm duyệt về tất cả các tin tức liên quan đến Ô Khảm trên hệ thống truyền thông của Trung Quốc, rất nhiều người Trung Quốc có thể đọc được những gì đang diễn ra trên Internet, từ các nguồn tin nước ngoài. Cuối cùng, Phó Bí thư tỉnh ủy Quảng Đông đã gặp những người biểu tình và giải quyết vấn đề. Chính quyền công nhận rằng dân làng đã có những khiếu nại chính đáng, một số đất đai đã được trả lại cho họ và những dân làng bị bắt trong các cuộc biểu tình trước đó đã được thả ra. Sau đó, bầu cử tự do đã được tổ chức bằng hình thức bỏ phiếu kín. Một thủ lĩnh của phong trào biểu tình giành được thắng lợi lịch sử và trở thành lãnh đạo mới của làng. Ô Khảm trở thành một tin vui cho những người hi vọng sẽ nhìn thấy cải cách dân chủ ở Trung Quốc.
 {: .text-justify}
+
+![Khẩu hiệu viết bằng sơn đen trên mặt một tòa nhà ở cổng làng: "Hủy ruộng đất của tôi, quan tham ắt bị trừng trị"]({{ 'assets/images/lky-tq-o-kham-2012.jpg' | absolute_url }})
+> <cite>
+Khẩu hiệu "Hủy ruộng đất của tôi, quan tham ắt bị trừng trị" (毀我耕地，貪官必懲) ở cổng làng Ô Khảm, Lục Phong, Sán Vĩ, Quảng Đông, 4/3/2012. Ảnh của kc1446 – <a href="https://commons.wikimedia.org/wiki/File:Protests_of_Wukan.JPG" target="_blank">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank">CC BY-SA 3.0</a>, đã thu nhỏ
+</cite>
 
 Các tin tức cho chúng ta biết các cuộc biểu tình tương tự đang xảy ra hàng ngày ở các vùng khác của Trung Quốc. Vài người nghĩ rằng những sự kiện này là bằng chứng cho thấy một nhà nước Trung Quốc đang yếu đi. Nhưng sự thật là không một sự cố nào được phép phát triển trở thành phong trào quốc gia. Sự kiện Ô Khảm cho thấy điều này. Đảng Cộng sản đã cử ngay cấp Phó Bí thư Quảng Đông đến hòa giải và vãn hồi trật tự.
 {: .text-justify}

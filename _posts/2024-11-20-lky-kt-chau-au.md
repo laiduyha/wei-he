@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-euro-central-bank.jpg' | absolute_url }})
+![Biểu tượng đồng euro cỡ lớn trước tòa nhà Ngân hàng Trung ương châu Âu ở Frankfurt]({{ 'assets/images/lky-euro-central-bank.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
@@ -47,6 +47,18 @@ Vậy bạn sẽ có gì khi một đám đông hổ lốn cố gắng cùng di�
 Tới tháng Sáu năm 2013, cộng đồng Euro đã tránh được thảm họa vì đã chi đủ tiền để giải quyết vấn đề. Nhưng 17 chính phủ cần phải chấp nhận đối mặt với câu hỏi hóc búa hơn về việc phải làm gì để giải quyết được mâu thuẫn cơ bản nhất trong dự án đồng Euro – đó là vấn đề hội nhập tiền tệ nhưng không hội nhập về tài khóa. Đôi lúc có lẽ họ đã cố gắng trì hoãn tình trạng này, nhưng họ biết rằng không thể trì hoãn mãi, nếu không lịch sử sẽ lặp lại và một cuộc khủng hoảng khác sẽ xảy ra, đòi hỏi những gói giải cứu tài chính lớn hơn, và trong tình huống tồi tệ nhất, Đức có lẽ sẽ phải đứng ra bảo trợ. Hành động mau chóng tốt hơn nhiều so với sự chần chừ, nhất là trong tương lai, khi ký ức về nỗi đau và sợ hãi về khủng hoảng nợ đã phai dần trong tâm trí những cử tri, thì ý chí chính trị trong việc hành động một cách kiên quyết cũng có thể sẽ bị suy yếu.
 {: .text-justify}
 
+Mario Draghi nói tại London, 26/7/2012:
+{: .text-justify}
+
+> Within our mandate, the ECB is ready to do whatever it takes to preserve the euro. And believe me, it will be enough.\
+>  \
+> Trong phạm vi nhiệm vụ của mình, ECB sẵn sàng làm bất cứ điều gì cần thiết để giữ đồng euro. Và hãy tin tôi, như thế sẽ đủ.
+{: .notice .text-justify}
+> <cite>
+<a target="_blank" href="https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html">Verbatim of the remarks made by Mario Draghi, Global Investment Conference, London, 26/7/2012 – European Central Bank</a><br>
+Bản dịch: Wéi Hé
+</cite>
+
 Không may là hiện nay không có lựa chọn nào là dễ dàng. Biện pháp rõ ràng đó là các nước châu Âu phải chấp nhận sự hội nhập về tài khóa. Ngân hàng Trung ương châu Âu trở thành Cục Dự trữ Liên bang, và thay vì nhiều bộ trưởng tài chính khác nhau, thì chỉ có một người để giám sát ngân sách của toàn thể các nước trong khu vực đồng Euro. Điều này là một động thái tiến gần đến cái mà những người ủng hộ Liên minh châu Âu gọi là một "liên minh gần gũi hơn bao giờ hết" và sẽ khiến cho khu vực này trông ngày càng giống với nước Mỹ. Liệu điều này có xảy ra không? Liệu toàn bộ cử tri có sẵn sàng giao một phần quan trọng trong quyền lực về ngân sách quốc gia cho một chính quyền trung ương và tin tưởng rằng cơ quan này sẽ có những quyết định về việc đánh thuế và chi tiêu công bằng cho mỗi quốc gia và đồng thời có lợi cho toàn thể khu vực đồng Euro hay không? Đó là một khả năng xa vời, và thẳng thắn mà nói thì tôi không thấy điều đó sẽ xảy ra. Nhưng nếu có xảy ra, suy cho cùng có lẽ đó là kết quả tốt đẹp nhất cho phần còn lại của thế giới.
 {: .text-justify}
 
@@ -69,11 +81,21 @@ Ngay cả khi châu Âu cố gắng giải quyết các vấn đề liên quan �
 Là một sinh viên tại Anh sau cuộc chiến, tôi nhớ mình rất thích những nỗ lực của chính phủ Clement Attlee trong việc cung cấp những khoản trợ cấp từ a đến z cho tất cả mọi người. Ví dụ, tôi khá ngạc nhiên thích thú khi người ta bảo rằng tôi không phải chi trả cho cặp kiếng mới mà tôi vừa có được từ cửa hiệu kính, vì nó được phát miễn phí bởi Cơ quan Y tế Quốc gia (NHS). Lúc đó tôi nghĩ, thật là một xã hội văn minh. Điều tôi không hiểu được lúc bấy giờ, nhưng sau đó đã hiểu ra, đó là những gói trợ cấp toàn diện như vậy sẽ có xu hướng làm gia tăng sự kém hiệu quả và trì trệ.
 {: .text-justify}
 
+![Attlee mặc áo đen, đứng cạnh Vua George VI mặc lễ phục hải quân trong sân Cung Buckingham]({{ 'assets/images/lky-au-attlee-1945.jpg' | absolute_url }})
+> <cite>
+Clement Attlee và Vua George VI ở Cung Buckingham, 26/7/1945, sau khi Công đảng thắng cử – <a href="https://commons.wikimedia.org/wiki/File:Attlee_with_GeorgeVI_HU_59486.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Bảo tàng Chiến tranh Đế quốc (IWM HU 59486), phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Ý định của những gói trợ cấp đó hoàn toàn đáng trân trọng. Từng trải qua hai cuộc chiến tranh thế giới gần như phá hủy mọi thứ, chính phủ cũng như người dân châu Âu mong muốn một cuộc sống bình lặng cho tất cả mọi người và gánh nặng được sẻ chia một cách đồng đều. Những người ra trận và phải trả giá bằng xương máu phần đông là giai cấp vô sản, chứ không phải tầng lớp tinh hoa, dẫn đến một cảm giác hàm ơn mạnh mẽ đối với những tầng lớp thấp hơn trong xã hội. Vì vậy, khi các chính trị gia có động thái kêu gọi sự bình đẳng và các chính sách phúc lợi xã hội nhằm chăm sóc cho những người thất nghiệp, người ốm và người già, thì sự ủng hộ rộng khắp đã đạt được ngay mà không cần phải tốn quá nhiều công sức.
 {: .text-justify}
 
 Châu Âu có khả năng duy trì các chính sách này trong nhiều năm. Kế hoạch Marshall đã giúp hầu hết các nước Tây Âu có thể gượng dậy bằng cách tiếp sức cho một sự hồi phục mạnh mẽ sau những tàn phá của chiến tranh. Lương công nhân tăng và thuế mà họ nộp có khả năng chi trả cho nhà nước phúc lợi. Nhưng không có gì là ở yên tại chỗ. Cuộc chơi cuối cùng đã thay đổi đối với châu Âu. Khi thế giới trở nên toàn cầu hóa hơn, những người công nhân có tay nghề thấp hơn ở châu Âu phát hiện ra họ phải cạnh tranh không chỉ giữa họ với nhau mà còn với công nhân Nhật Bản, và sau đó là Trung Quốc và Ấn Độ nữa. Xuất khẩu bị cắt giảm và các ngành công nghiệp dần chuyển những trung tâm sản xuất của họ sang châu Á. Một cách tự nhiên, lương của công nhân châu Âu bị sụt giảm. Nếu không có sự thâm nhập của Trung Quốc, Ấn Độ và Nhật Bản, nhà nước phúc lợi có lẽ đã được duy trì trong một khoảng thời gian nữa. Nhưng với những sự thâm nhập này, không bao lâu sau phúc lợi đã trở nên không còn có thể duy trì được nữa.
 {: .text-justify}
+
+![Áp phích Kế hoạch Marshall: cối xay gió có cánh là cờ các nước châu Âu, dòng chữ "Whatever the weather we only reach welfare together"]({{ 'assets/images/lky-au-marshall-1950.jpg' | absolute_url }})
+> <cite>
+Áp phích Kế hoạch Marshall của Cơ quan Hợp tác Kinh tế Mỹ (ECA), họa sĩ E. Spreekmeester, khoảng năm 1950 – <a href="https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Đương nhiên người dân châu Âu cố gắng hết sức để phát triển theo hướng sản xuất ra những hàng hóa và dịch vụ có giá trị cao hơn, nhưng có một giới hạn về mức độ mà một quốc gia có thể đạt được trên mặt trận này. Có thể bạn muốn tiến lên nhưng có những bộ phận quan trọng trong dân cư lại không thể tiến vì quá trình này đòi hỏi việc học những kỹ năng mới, rất tốn thời gian, năng lượng, và trên hết là ý chí. Ngoài ra, người Nhật, người Trung Quốc và người Ấn hoàn toàn có khả năng nâng cấp bản thân họ. Đây là một cuộc cạnh tranh không ngớt về việc tự cải thiện, và hơn nữa, những gì mà bạn có thể đạt được so với các đối thủ trong một năm bất kỳ nào cũng thường rất nhỏ bé. Cuối cùng thì nó phụ thuộc vào các đặc tính bẩm sinh của một dân tộc và cách mà họ được tổ chức và quản lý. Nếu như đó là cuộc cạnh tranh giữa Châu Âu và đảo quốc Fiji hoặc Tonga, thì chắc chắn rằng hai quốc gia sau không có bất cứ cơ hội nào để bắt kịp. Nhưng ở đây chúng ta đang nói về cuộc đọ sức giữa châu Âu với Nhật Bản, châu Âu với Trung Quốc, và có lẽ là châu Âu với Ấn Độ. Đó là một câu chuyện hoàn toàn khác.
 {: .text-justify}

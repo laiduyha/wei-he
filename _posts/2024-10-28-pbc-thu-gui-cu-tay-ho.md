@@ -29,6 +29,11 @@ parent:
 Hy mã Đại Huynh,
 {: .text-justify}
 
+![Chân dung Phan Châu Trinh ngồi, mặc áo dài đen]({{ 'assets/images/pbc-phan-chau-trinh.jpg' | absolute_url }})
+> <cite>
+Phan Châu Trinh (cụ Tây Hồ), ảnh của Khánh Ký, in lại trong "Phan Tây Hồ tiên sinh lịch sử" của Huỳnh Thúc Kháng – <a href="https://commons.wikimedia.org/wiki/File:Phan_Chau_Trinh.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Ngó sang Đông thẹn thùng cùng nước Nhật, ngoảnh về Nam bùi ngùi với nước Nam, thẩn thơ chiếc bóng, bốn bể không nhà. Lúc này chính tôi đương lâm vào tình trạng dở chết dở sống, khạc chẳng ra mà nuốt chẳng vào.
 {: .text-justify}
 
@@ -37,6 +42,11 @@ Gần đây được tin Đại Huynh cùng các anh em đồng chí với nhữ
 
 Nhưng than ôi! Mấy mươi năm hụp lặn trong ao tù nô lệ, lý thuyết phong kiến, biết đâu những chuyện Lô Thoa Mạnh Đức.
 {: .text-justify}
+
+![Chân dung Jean-Jacques Rousseau trong bộ áo nâu, tóc bạc]({{ 'assets/images/pbc-rousseau-la-tour-1753.jpg' | absolute_url }})
+> <cite>
+Jean-Jacques Rousseau, tranh phấn màu của Maurice Quentin de La Tour, 1753 – <a href="https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_WGA12360.jpg" target="_blank">Wikimedia Commons</a>, tranh hết hạn bản quyền, đã thu nhỏ
+</cite>
 
 Nay nghe Đại Huynh đề xướng thuyết Dân Chủ như một tiếng sét xé trời, tâm sự ấy, lý luận ấy, ai mà chẳng thán phục.
 {: .text-justify}

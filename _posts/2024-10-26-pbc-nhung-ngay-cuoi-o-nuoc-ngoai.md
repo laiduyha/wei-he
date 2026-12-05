@@ -63,6 +63,11 @@ Tháng 7 năm Giáp Tý (1924), tôi về Quảng Đông ở lại ba tháng vì
 Vừa lúc ấy Tưởng Giới Thạch tiên sinh đang làm hiệu trưởng trường sĩ quan Hoàng Phố, Lý Tế Thâm thì làm giám đốc. Tưởng Giới Thạch trước kia cũng học ở Chấn Võ Học Viện nên cũng được coi là có quen biết. Tôi cùng Nguyễn Hải Thần vào hiệu kiến hai ông ấy, tham quan trường, lại mưu việc đưa học sinh ta vào học. Tưởng cùng Lý rất tán thành.
 {: .text-justify}
 
+![Tôn Trung Sơn ngồi ghế mây, ba quân nhân đứng phía sau, trong đó có Tưởng Giới Thạch]({{ 'assets/images/pbc-hoang-pho-1924.jpg' | absolute_url }})
+> <cite>
+Tôn Trung Sơn thăm Học viện Quân sự Hoàng Phố, 16/6/1924; đứng sau từ trái sang: Hạ Ưng Khâm, Tưởng Giới Thạch, Vương Bá Linh (tác giả không rõ) – <a href="https://commons.wikimedia.org/wiki/File:Sun_Yat-sen,_He_Yingqin,_Chiang_Kai-shek_&_Wang_Bo-ling_at_the_Whampoa_Military_Academy,_June_1924.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Tôi sau đó bèn thương thảo với các đồng chí, bỏ đi *"Quang Phục Hội"* mà cải tổ thành *"Quốc Dân Đảng"*. Sau thảo ra bản đề cương và chương trình đưa cho anh em trong xứ và cả *"Quốc Dân Đảng Trung Hoa"* xem. Nội dung chia làm 5 bộ:
 {: .text-justify}
 

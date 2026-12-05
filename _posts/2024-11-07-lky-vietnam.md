@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-vietnam.jpg' | absolute_url }})
+![Đội quân danh dự áo trắng cầm cờ đỏ sao vàng diễu hành, phía sau là Lăng Chủ tịch Hồ Chí Minh ở Hà Nội]({{ 'assets/images/lky-vietnam.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/01/14/ly-quang-dieu-ve-dna-va-vn/">
 Lee Kuan Yew (2013). "Southeast Asia", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 159-203.
@@ -53,6 +53,11 @@ Người Việt Nam là một trong những dân tộc nghị lực và có kh�
 
 **Đáp:** Đúng vậy. Leon Panetta, Bộ trưởng Quốc phòng Mỹ, đã thăm vịnh Cam Ranh năm 2012. Điều đó hàm ý là nó có thể đón cả người Mỹ. Có thể sẽ có ích khi có người Mỹ tại đó nếu có xung đột quanh quần đảo Hoàng Sa (nguyên văn), nhưng tôi không nghĩ người Mỹ sẽ trực tiếp đối đầu với người Trung Quốc. Điều tốt nhất mà người Việt Nam có thể hy vọng là áp dụng Công ước Liên Hợp Quốc về Luật Biển cho tranh chấp này.
 {: .text-justify}
+
+![Bộ trưởng Panetta đứng trên tàu, nhìn ra vịnh Cam Ranh]({{ 'assets/images/lky-vietnam-panetta-cam-ranh-2012.jpg' | absolute_url }})
+> <cite>
+Bộ trưởng Quốc phòng Mỹ Leon Panetta (đội mũ xanh) ở vịnh Cam Ranh, 3/6/2012. Ảnh của Erin A. Kirk-Cuomo, Bộ Quốc phòng Mỹ – <a href="https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_120603-D-BW835-256.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 **Hỏi:** *Cũng đã có tin về việc người Việt Nam có thể mua vũ khí của Mỹ.*
 {: .text-justify}

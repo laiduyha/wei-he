@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-europe-future.jpeg' | absolute_url }})
+![Hình minh họa "Future of Europe": những con chim giấy gấp màu xanh và các ngôi sao châu Âu]({{ 'assets/images/lky-europe-future.jpeg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
@@ -21,6 +21,18 @@ Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s Vie
 
 Khi châu Âu vực dậy từ đống hoang tàn của hai cuộc chiến tranh thế giới, ý tưởng về việc sáp nhập châu Âu là rất tự nhiên. Chúng ta có một châu lục với các quốc gia sở hữu nhiều điểm chung. Tất cả họ đều đã trải qua thời kỳ Phục Hưng và thời kỳ Khai Sáng và kết quả để lại là một nền văn hóa châu Âu, một cách tư duy giống nhau về bản thân họ và về thế giới. Thiên Chúa Giáo là tôn giáo thống trị. Quay trở lại lịch sử, những quốc gia này đã cùng chia sẻ di sản từ những năm tháng của đế chế La Mã, điều này mang lại cho họ một sự đồng nhất nào đó trong cách tổ chức xã hội. Tuy nhiên, mặc cho tất cả các điểm chung đó, điều đáng chú ý ở thế kỷ 20 chính là sự bất đồng và chia rẽ giữa họ, vì họ để phần xấu trong mình dẫn dắt vào những cuộc chiến tàn bạo, kéo dài, giết hại lẫn nhau, để lại hậu quả là hàng triệu người chết. Sau đó, hợp nhất trở thành sứ mệnh trung tâm của những nhà lãnh đạo châu Âu. Điều này thể hiện hy vọng tột cùng cho một nền hòa bình lâu dài. Cách rõ ràng nhất để thực hiện điều này là các quốc gia phát triển dựa trên những điểm tương đồng, bỏ qua một bên những khác biệt và ràng buộc vận mệnh dân tộc lại gần nhau hơn để họ không bao giờ phải chịu đựng những hệ quả kinh hoàng mà có thể nói là do chính họ gây nên.
 {: .text-justify}
+
+Tuyên bố Schuman, 9/5/1950:
+{: .text-justify}
+
+> L'Europe ne se fera pas d'un coup, ni dans une construction d'ensemble: elle se fera par des réalisations concrètes créant d'abord une solidarité de fait.\
+>  \
+> Châu Âu sẽ không thành hình ngay một lúc, cũng không bằng một công trình tổng thể: châu Âu sẽ thành hình qua những thành quả cụ thể, trước hết tạo ra một tình đoàn kết trên thực tế.
+{: .notice--warning .text-justify}
+> <cite>
+<a target="_blank" href="https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_fr">Déclaration Schuman - Mai 1950 – Union européenne</a><br>
+Bản dịch: Wéi Hé
+</cite>
 
 Khi đã quyết định đây là một dự án quan trọng, họ bắt đầu xây dựng những thể chế cần thiết. Họ ký Hiệp ước Paris năm 1951, thành lập Cộng đồng Than Thép châu Âu, tổ chức tiền thân của Liên minh châu Âu. Vào năm 1957, Hiệp ước Rome, văn bản đề xuất thành lập một thị trường chung, và các chính sách nông nghiệp và vận tải chung, đã được ký kết. Cộng đồng này sau đó phát triển thành Liên minh châu Âu và mở rộng ra bao gồm 27 quốc gia sau khi Chiến tranh Lạnh kết thúc. Trong số các quốc gia này, có 17 nước áp dụng đồng tiền chung, đồng Euro.
 {: .text-justify}
@@ -154,6 +166,11 @@ Những điều này tạo nên sự khác biệt. Nếu người Anh để lạ
 
 **Đáp:** Cũng khó nói. Về mặt lịch sử, Winston Churchill nổi bật nhất. Ông là một nhà lãnh đạo vĩ đại vì nếu như ông không bất chấp đối đầu với những khó khăn dường như không thể vượt qua để chống lại Đức, thì thế giới hẳn đã rất khác. Thái độ của ông hoàn toàn mang tính bất chấp. "Chúng ta sẽ chiến đấu trên những bãi biển, chúng ta sẽ chiến đấu trên các bãi đáp, chúng ta sẽ chiến đấu trên ruộng đồng, trên đường phố, chúng ta sẽ chiến đấu trên các ngọn đồi. Chúng ta sẽ không bao giờ đầu hàng." Lệnh tổng động viên của ông tuy phát ra với một giọng nói ngọng nhưng đã vận động được niềm tin và toàn thể dân tộc Anh ủng hộ ông, trong khi Pháp lại không có một vị lãnh đạo như vậy và họ đã nhượng bộ. Thống chế Petain sau khi rời quân ngũ đã tham gia chính trường và phục vụ cho chính quyền Vichy của Pháp. Winston Churchill là một nhân vật rất đặc biệt so với những người khác trong cùng thời kỳ lịch sử đó. Nếu như không có ông và Lực lượng Không quân Hoàng gia, nước Anh đã bị dày xéo bởi không quân Đức (Luftwaffe). Nhưng tinh thần và khí thế mà ông bơm vào các phi công của mình đã cứu được Anh. Sau đó Nhật tấn công Trân Châu Cảng và điều này đã dồn Mỹ vào cuộc chiến. Vì vậy đây là vận may cho ông. Nhưng ông vẫn một mình chống chọi lại đến một năm sau đó.
 {: .text-justify}
+
+![Churchill đội mũ phớt, giơ hai ngón tay hình chữ V trước cửa số 10 phố Downing]({{ 'assets/images/lky-au-churchill-1943.jpg' | absolute_url }})
+> <cite>
+Winston Churchill giơ dấu chữ V ở phố Downing, 5/6/1943 – <a href="https://commons.wikimedia.org/wiki/File:Churchill_V_sign_HU_55521.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Bảo tàng Chiến tranh Đế quốc (IWM HU 55521), phạm vi công cộng, đã thu nhỏ
+</cite>
 
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
