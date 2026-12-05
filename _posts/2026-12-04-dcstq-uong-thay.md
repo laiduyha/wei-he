@@ -62,8 +62,9 @@ Bài trên trang Chu Ân Lai của Nhân dân võng, trích tạp chí "Đảng 
 Nửa đêm hôm đó, bên Mao gọi điện mời Chu sang bàn việc.
 {: .text-justify}
 
-> <cite>
-Nguồn: Quyền Diên Xích, "Chu Ân Lai – khi Người rời khỏi Thánh đàn", trong *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: Quyền Diên Xích, "Chu Ân Lai – khi Người rời khỏi Thánh đàn", trong <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 8 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2017/1012/c244523-29583140-2.html">Mao Trạch Đông tới Trùng Khánh, tiệc ở Lâm Viên – Nghiên cứu Đảng sử</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2018/0507/c222139-29969007.html">Đinh Anh Thuận, "Mấy khoảnh khắc khó quên ngoài bàn đàm phán" – Nghiên cứu Đảng sử</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2024/0613/c423726-40255741.html">Chu Ân Lai chuẩn bị hội nghị Genève – Nghiên cứu Đảng sử</a><br>
@@ -73,3 +74,4 @@ Nguồn: Quyền Diên Xích, "Chu Ân Lai – khi Người rời khỏi Thánh 
 <a target="_blank" href="https://www.nixonlibrary.gov/research/almanac/february-21-1972">Nhật ký Haldeman, 21/2/1972 – Nixon Library</a><br>
 <a target="_blank" href="http://zhouenlai.people.cn/n1/2020/0914/c409117-31860706.html">Sinh nhật 81 tuổi của Mao năm 1974 – Nhân dân võng</a>
 </cite>
+</details>

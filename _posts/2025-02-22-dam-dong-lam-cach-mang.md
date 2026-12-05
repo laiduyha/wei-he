@@ -72,7 +72,9 @@ Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn th
 Đám đông bên dưới tự bùng cháy thì lật đổ nhóm cai trị, làm nên cách mạng. Còn lửa do người cầm quyền châm thì chỉ cháy trong vòng kiểm soát của người châm lửa. Hỗn loạn là thật, tổn thất là thật, nhưng cuộc cách mạng thì giả: lửa tắt rồi, quyền lực không đổi.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 8 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://nghiencuuquocte.org/wp-content/uploads/2014/07/Nghiencuuquocte.net-201-Ly-Quang-Dieu-ve-chinh-tri-Trung-Quoc.pdf">Lee Kuan Yew (2013). "China: A Strong Centre", in L.K. Yew, One Man's View of the World (Singapore: Straits Times Press), pp. 14-27. Trần Xuân Thủy dịch, Lê Hồng Hiệp hiệu đính – Nghiên cứu quốc tế</a> – lời hỏi đáp năm 2013<br>
 <a target="_blank" href="https://web.archive.org/web/20260716101326/https://www.aisixiang.com/data/96593.html">韩钢《考证与分析：毛泽东晚年的"两件事"谈话》- Hàn Cương, 中共党史研究 2015/3 (bản lưu Wayback)</a> – lời Mao về "hai việc", theo hồi ức y tá trưởng Ngô Húc Quân<br>
 <a target="_blank" href="https://www.thivien.net/Mao-Tr%E1%BA%A1ch-%C4%90%C3%B4ng/Ho%E1%BA%A1-Qu%C3%A1ch-M%E1%BA%A1t-Nh%C6%B0%E1%BB%A3c-%C4%91%E1%BB%93ng-ch%C3%AD/poem-pYxkXxCZxEqs4fGuy4VJsg">Hoàng Trung Thông, Nam Trân dịch – Thi Viện</a> – bản dịch bài thơ<br>
@@ -82,3 +84,4 @@ Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn th
 <a target="_blank" href="https://vi.wikipedia.org/wiki/Mao_Tr%E1%BA%A1ch_%C4%90%C3%B4ng">Mao Trạch Đông – Wikipedia tiếng Việt</a> – Mao giữ ghế Chủ tịch Đảng tới năm 1976<br>
 <a target="_blank" href="https://www.thepaper.cn/newsDetail_forward_1315005">孟昭瑞《亲历抗美援朝的战地摄影师镜头下那些"最寒冷的冬天"》 – 澎湃新闻, 26/3/2015</a> – Mạnh Chiêu Thụy, phóng viên "Giải phóng quân họa báo"
 </cite>
+</details>

@@ -168,8 +168,9 @@ Ngày 19/10/1935, quân của Mao tới Ngô Khởi trấn ở Thiểm Bắc. Ch
 Mười sáu chữ của quân Chu - Mao có bốn vế, và từ Vu Đô tới Ngô Khởi, suốt một năm, Hồng quân chỉ đi theo vế đầu. Người cùng viết ra bốn vế ấy mất quyền cầm quân ở Ninh Đô vào lúc Hồng quân thôi lui để giữ đất, rồi lấy lại quyền ấy giữa đường, khi lui là việc duy nhất đạo quân còn làm được.
 {: .text-justify}
 
-> <cite>
-Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang Wikipedia:
+<details>
+<summary>Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang Wikipedia – và 48 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%83%E6%9C%83%E8%AD%B0">八七会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%BC%80%E6%85%A7">杨开慧</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8E%9F%E5%A4%A7%E6%88%98">中原大战</a>,
@@ -219,3 +220,4 @@ Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Qu�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%A8%BC%E7%A5%A5">王稼祥</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AD%E7%9B%98%E5%B1%B1">六盘山</a>
 </cite>
+</details>

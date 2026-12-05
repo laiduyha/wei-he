@@ -87,7 +87,9 @@ Những tháng sau đó, mọi việc của Chu Ân Lai diễn ra trên giườn
 Ngày đầu năm 1976, Chu bảo nhân viên tìm cho mình lời bài *"Quốc tế ca"*. Kỷ Đông, thư ký của Chu, không có mặt trong viện; ông kể lại cảnh sau đó theo hồi ức của Kiều Kim Vượng, người cận vệ lâu năm của Chu. Chu nằm trên giường, Đặng Dĩnh Siêu ngồi ở đầu giường, ông nắm tay bà, và hai người hát khẽ *"Quốc tế ca"*. Họ không hát trọn được bài vì Chu không còn sức; câu hát nhiều nhất là *"Internationale nhất định sẽ thành hiện thực"*.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 11 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423726-30931814.html">Những năm cuối của Chu Ân Lai – Viện Nghiên cứu Lịch sử và Văn kiện Đảng Trung ương (dswxyjy.org.cn)</a><br>
 <a target="_blank" href="https://www.chinanews.com/cul/2014/01-20/5756192.shtml">Những "lần cuối cùng" trong đời Thủ tướng Chu Ân Lai, trang 1 – Trung Quốc tân văn võng (chinanews.com)</a><br>
 <a target="_blank" href="https://www.chinanews.com/cul/2014/01-20/5756192_2.shtml">Những "lần cuối cùng" trong đời Thủ tướng Chu Ân Lai, trang 2 – Trung Quốc tân văn võng (chinanews.com)</a><br>
@@ -100,3 +102,4 @@ Ngày đầu năm 1976, Chu bảo nhân viên tìm cho mình lời bài *"Quốc
 <a target="_blank" href="https://www.bjnews.com.cn/detail/1786966405019771.html">Kỷ Đông, trích "Bách niên triều" 2026 số 5 – Tân Kinh báo (bjnews.com.cn)</a><br>
 <a target="_blank" href="https://cpc.people.com.cn/n1/2016/0802/c69113-28603971.html">Đặng Dung, chương 45: Bình "Thủy hử" và Chu Ân Lai những ngày cuối – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a>
 </cite>
+</details>

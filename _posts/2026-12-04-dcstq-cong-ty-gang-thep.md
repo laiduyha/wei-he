@@ -202,8 +202,9 @@ Khoảng thời gian này, Mao nói Cách mạng Văn hóa là *"ba bảy"*, t�
 > Sau đó, Đặng bị dừng phần lớn công việc. Mao để ông chỉ lo đối ngoại.
 {: .notice--danger .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 17 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423964-30915167.html">Bài về thư Mao Trạch Đông gửi Giang Thanh, 27/3/1974 – Viện Nghiên cứu Lịch sử và Văn hiến Đảng (dswxyjy.org.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/n1/2018/0606/c69113-30038306.html">Bài về Giang Thanh nhận thư của Mao Trạch Đông – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/n1/2017/0914/c69113-29536597.html">Bài về Đặng Tiểu Bình nhận việc đi Liên Hiệp Quốc – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
@@ -222,3 +223,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%89%B9%E9%82%93%E3%80%81%E5%8F%8D%E5%87%BB%E5%8F%B3%E5%80%BE%E7%BF%BB%E6%A1%88%E9%A3%8E">Phong trào "Phê Đặng, phản kích gió lật án hữu khuynh" – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%8D%8E%E5%9B%BD%E9%94%8B">Hoa Quốc Phong – Wikipedia tiếng Trung</a>
 </cite>
+</details>

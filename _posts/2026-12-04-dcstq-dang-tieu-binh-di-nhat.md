@@ -104,7 +104,9 @@ Trong nhà máy, Đặng ăn thử một miếng xíu mại vừa hâm nóng b�
 Ngày 29/10, Đặng về Bắc Kinh, và tháng sau ông đi Singapore. Chín năm sau, năm 1987, một doanh nghiệp Trung Quốc cùng Matsushita Electric lập Công ty TNHH Đèn hình màu Matsushita Bắc Kinh.
 {: .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 18 tài liệu</summary>
+<cite>
 <a target="_blank" href="https://www.jnpc.or.jp/archive/conferences/19237/report">Họp báo của Đặng Tiểu Bình, 25/10/1978 – Japan National Press Club</a><br>
 <a target="_blank" href="https://s3-us-west-2.amazonaws.com/jnpc-prd-public-oregon/files/opdf/117.pdf">会見詳録 (bản ghi tiếng Nhật buổi họp báo) – Japan National Press Club</a><br>
 <a target="_blank" href="https://www.rmzxw.com.cn/yw/fd/2015/02/12/446838.shtml">Bản chép băng ghi âm họp báo 1978 – Nhân dân chính hiệp võng</a><br>
@@ -124,3 +126,4 @@ Ngày 29/10, Đặng về Bắc Kinh, và tháng sau ông đi Singapore. Chín n
 <a target="_blank" href="https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/gg/202208/t20220824_10750675.shtml">"Lời hẹn quân tử" của Đặng Tiểu Bình và Matsushita Kōnosuke – Bộ Ngoại giao Trung Quốc</a><br>
 <a target="_blank" href="https://www.chinanews.com/gn/news/2008/05-06/1240454.shtml">Trần Vĩnh Xương kể chuyện Đặng Tiểu Bình thăm Matsushita – Chinanews</a>
 </cite>
+</details>

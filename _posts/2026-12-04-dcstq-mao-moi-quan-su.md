@@ -139,8 +139,9 @@ Và quay sang nói thẳng với Đặng:
 Ngày 18/12, Bộ Chính trị, do Chu Ân Lai chủ trì, quyết định theo đề nghị của Mao. Ngày 22/12/1973, Trung ương, theo ý kiến Mao, ra thông báo Đặng Tiểu Bình là ủy viên Bộ Chính trị và ủy viên Quân ủy.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 25 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B9%9D%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A">Đại hội đại biểu toàn quốc lần thứ 9 Đảng Cộng sản Trung Quốc – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B9%9D%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A">Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc khóa 9 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416087.html">Thông báo sơ tán lãnh đạo lão thành, 10/1969 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
@@ -167,3 +168,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416104.html">Đại sự ký 1975 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/BIG5/64162/64165/74856/74963/5145341.html">Mao Trạch Đông chủ trì họp Bộ Chính trị, 12–22/12/1973 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a>
 </cite>
+</details>

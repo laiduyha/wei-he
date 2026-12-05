@@ -94,8 +94,9 @@ Lần thứ hai, Đặng nói về trật tự xã hội. Đầu năm 1992, tron
 Theo Lý, sau năm 1992 có hàng trăm đoàn từ Trung Quốc sang Singapore, phần lớn không chính thức. Hội đồng Di sản Quốc gia Singapore ghi rằng nhiều quan chức Trung Quốc được cử sang đó học. Lý kể có một đoàn do Phó trưởng ban Tuyên truyền Từ Duy Thành dẫn đầu, ở lại mười ngày để nghe giới thiệu. Ngày 26/2/1994, ở Bắc Kinh, Trung Quốc và Singapore ký hiệp định hợp tác xây dựng Khu công nghiệp Tô Châu.
 {: .text-justify}
 
-> <cite>
-Lee Kuan Yew, From Third World to First: The Singapore Story 1965–2000 (2000), chương 37 và chương 40<br>
+<details>
+<summary>Lee Kuan Yew, From Third World to First: The Singapore Story 1965–2000 (2000), chương 37 và chương 40 – và 17 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119484755_33.htm">Đặng Tiểu Bình văn tuyển, quyển 2 – Mấy ý kiến về công tác kinh tế (4/10/1979) – Cầu Thị</a><br>
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119485398_119.htm">Đặng Tiểu Bình văn tuyển, quyển 3 – Những điểm chính trong các buổi nói chuyện ở Vũ Xương, Thâm Quyến, Chu Hải, Thượng Hải – Cầu Thị</a><br>
 <a target="_blank" href="https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19781112.pdf">Diễn văn quốc yến của Lý Quang Diệu, 12/11/1978 – Lưu trữ Quốc gia Singapore</a><br>
@@ -114,3 +115,4 @@ Lee Kuan Yew, From Third World to First: The Singapore Story 1965–2000 (2000),
 <a target="_blank" href="https://zh.wikipedia.org/zh-cn/%E9%82%93%E5%B0%8F%E5%B9%B3">邓小平 – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://paper.people.com.cn/hwbwap/html/2024-06/05/content_26061853.htm">Hiệp định Khu công nghiệp Tô Châu – Nhân dân nhật báo bản hải ngoại</a>
 </cite>
+</details>

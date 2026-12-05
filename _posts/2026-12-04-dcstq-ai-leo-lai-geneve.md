@@ -125,8 +125,9 @@ Giới sử Anh, qua một trang khác của Wikipedia tiếng Anh, xếp thành
 Hiệp định được ký vào rạng sáng 21/7, nhưng văn bản ghi giờ ký là 24 giờ ngày 20/7, theo báo Nhân Dân là để Mendès France giữ được lời hứa trước Quốc hội và nhân dân Pháp là lập lại hòa bình trong vòng một tháng.
 {: .text-justify}
 
-> <cite>
-Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001.<br>
+<details>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001 – và 21 tài liệu khác</summary>
+<cite>
 <a target="_blank" href="https://special.nhandan.vn/hiep-dinh-geneva-1954/index.html">Hiệp định Geneva năm 1954 – Minh chứng cho bản lĩnh vững vàng của nền ngoại giao cách mạng Việt Nam – Báo Nhân Dân</a><br>
 <a target="_blank" href="https://special.nhandan.vn/visaolavituyen17/index.html">Vì sao là vĩ tuyến 17? – Báo Nhân Dân</a><br>
 <a target="_blank" href="https://baoquocte.vn/hoi-nghi-geneva-nam-1954-ve-dong-duong-15276.html">Hội nghị Geneva năm 1954 về Đông Dương – Báo Thế giới & Việt Nam</a><br>
@@ -149,3 +150,4 @@ Nguồn: *28 ngày đêm quyết định vận mệnh Trung Quốc*, Thái Nguy�
 <a target="_blank" href="https://vnexpress.net/hoi-nghi-geneve-70-nam-truoc-4770320.html">Hội nghị Geneve 70 năm trước – VnExpress</a><br>
 <a target="_blank" href="https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/jszgddzg/202208/t20220824_10750414.shtml">影片好极了，希望你们多拍这类片子——日内瓦会议期间的文化外交 – Bộ Ngoại giao Trung Quốc</a>
 </cite>
+</details>
