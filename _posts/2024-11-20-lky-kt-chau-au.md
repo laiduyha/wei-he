@@ -47,6 +47,18 @@ Vậy bạn sẽ có gì khi một đám đông hổ lốn cố gắng cùng di�
 Tới tháng Sáu năm 2013, cộng đồng Euro đã tránh được thảm họa vì đã chi đủ tiền để giải quyết vấn đề. Nhưng 17 chính phủ cần phải chấp nhận đối mặt với câu hỏi hóc búa hơn về việc phải làm gì để giải quyết được mâu thuẫn cơ bản nhất trong dự án đồng Euro – đó là vấn đề hội nhập tiền tệ nhưng không hội nhập về tài khóa. Đôi lúc có lẽ họ đã cố gắng trì hoãn tình trạng này, nhưng họ biết rằng không thể trì hoãn mãi, nếu không lịch sử sẽ lặp lại và một cuộc khủng hoảng khác sẽ xảy ra, đòi hỏi những gói giải cứu tài chính lớn hơn, và trong tình huống tồi tệ nhất, Đức có lẽ sẽ phải đứng ra bảo trợ. Hành động mau chóng tốt hơn nhiều so với sự chần chừ, nhất là trong tương lai, khi ký ức về nỗi đau và sợ hãi về khủng hoảng nợ đã phai dần trong tâm trí những cử tri, thì ý chí chính trị trong việc hành động một cách kiên quyết cũng có thể sẽ bị suy yếu.
 {: .text-justify}
 
+Mario Draghi nói tại London, 26/7/2012:
+{: .text-justify}
+
+> Within our mandate, the ECB is ready to do whatever it takes to preserve the euro. And believe me, it will be enough.\
+>  \
+> Trong phạm vi nhiệm vụ của mình, ECB sẵn sàng làm bất cứ điều gì cần thiết để giữ đồng euro. Và hãy tin tôi, như thế sẽ đủ.
+{: .notice .text-justify}
+> <cite>
+<a target="_blank" href="https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html">Verbatim of the remarks made by Mario Draghi, Global Investment Conference, London, 26/7/2012 – European Central Bank</a><br>
+Bản dịch: Wéi Hé
+</cite>
+
 Không may là hiện nay không có lựa chọn nào là dễ dàng. Biện pháp rõ ràng đó là các nước châu Âu phải chấp nhận sự hội nhập về tài khóa. Ngân hàng Trung ương châu Âu trở thành Cục Dự trữ Liên bang, và thay vì nhiều bộ trưởng tài chính khác nhau, thì chỉ có một người để giám sát ngân sách của toàn thể các nước trong khu vực đồng Euro. Điều này là một động thái tiến gần đến cái mà những người ủng hộ Liên minh châu Âu gọi là một "liên minh gần gũi hơn bao giờ hết" và sẽ khiến cho khu vực này trông ngày càng giống với nước Mỹ. Liệu điều này có xảy ra không? Liệu toàn bộ cử tri có sẵn sàng giao một phần quan trọng trong quyền lực về ngân sách quốc gia cho một chính quyền trung ương và tin tưởng rằng cơ quan này sẽ có những quyết định về việc đánh thuế và chi tiêu công bằng cho mỗi quốc gia và đồng thời có lợi cho toàn thể khu vực đồng Euro hay không? Đó là một khả năng xa vời, và thẳng thắn mà nói thì tôi không thấy điều đó sẽ xảy ra. Nhưng nếu có xảy ra, suy cho cùng có lẽ đó là kết quả tốt đẹp nhất cho phần còn lại của thế giới.
 {: .text-justify}
 

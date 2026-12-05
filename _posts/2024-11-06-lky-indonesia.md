@@ -50,6 +50,22 @@ Ngôn ngữ là một nhân tố giúp ngăn chặn sự tan rã, và Sukarno, d
 Sukarno đọc Tuyên ngôn Độc lập Indonesia, Jakarta, 17/8/1945. Ảnh của Frans Mendur – <a href="https://commons.wikimedia.org/wiki/File:SukarnoBacaProklamasi.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
 </cite>
 
+Lời thề Thanh niên của Đại hội Thanh niên Indonesia, 28/10/1928:
+{: .text-justify}
+
+> Pertama: KAMI POETRA DAN POETRI INDONESIA MENGAKOE, BERTOEMPAH DARAH JANG SATU, TANAH INDONESIA\
+> Kedoea: KAMI POETRA DAN POETRI INDONESIA MENGAKOE BERBANGSA JANG SATOE, BANGSA INDONESIA\
+> Ketiga: KAMI POETRA DAN POETRI INDONESIA MENDJOENDJOENG BAHASA PERSATOEAN, BAHASA INDONESIA\
+>  \
+> Thứ nhất: Chúng tôi, con trai và con gái Indonesia, thừa nhận có chung một tổ quốc, là đất Indonesia.\
+> Thứ hai: Chúng tôi, con trai và con gái Indonesia, thừa nhận cùng thuộc một dân tộc, là dân tộc Indonesia.\
+> Thứ ba: Chúng tôi, con trai và con gái Indonesia, đề cao ngôn ngữ chung, là tiếng Indonesia.
+{: .notice--warning .text-justify}
+> <cite>
+<a target="_blank" href="https://id.wikisource.org/wiki/Putusan_Kongres_Pemuda-pemuda_Indonesia">Poetoesan Congres Pemoeda-pemoeda Indonesia (Sumpah Pemuda), Jakarta, 28/10/1928 – Wikisource</a><br>
+Bản dịch: Wéi Hé
+</cite>
+
 Tuy nhiên, một ngôn ngữ chung duy nhất là không đủ. Suharto còn duy trì đất nước thông qua một lực lượng quân sự hùng hậu, ví dụ ông đã từng sử dụng quân đội để đàn áp các cuộc nổi dậy ở Aceh. Điều này chỉ mang lại ổn định chừng nào việc sử dụng vũ lực còn có thể được duy trì. Nhưng vai trò của quân đội đã thay đổi. Trong những ngày cuối cùng của nhiệm kỳ Tổng thống, Suharto muốn vị Tổng tư lệnh của mình, Tướng Wiranto, đàn áp cuộc nổi dậy của sinh viên và công nhân. Tuy  nhiên, Tướng Wiranto đã từ chối vì ông hiểu những giới hạn của hành động quân sự. Khi Habibie kế nhiệm cương vị Tổng thống của Suharto, đã có một nỗi lo sợ thật sự rằng hàng loạt các phong trào ly khai trên khắp đất nước có thể lợi dụng tình hình chính trị thay đổi để đòi độc lập.
 {: .text-justify}
 

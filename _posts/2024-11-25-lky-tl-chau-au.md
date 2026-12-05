@@ -25,6 +25,18 @@ Khi châu Âu vực dậy từ đống hoang tàn của hai cuộc chiến tranh
 Khi đã quyết định đây là một dự án quan trọng, họ bắt đầu xây dựng những thể chế cần thiết. Họ ký Hiệp ước Paris năm 1951, thành lập Cộng đồng Than Thép châu Âu, tổ chức tiền thân của Liên minh châu Âu. Vào năm 1957, Hiệp ước Rome, văn bản đề xuất thành lập một thị trường chung, và các chính sách nông nghiệp và vận tải chung, đã được ký kết. Cộng đồng này sau đó phát triển thành Liên minh châu Âu và mở rộng ra bao gồm 27 quốc gia sau khi Chiến tranh Lạnh kết thúc. Trong số các quốc gia này, có 17 nước áp dụng đồng tiền chung, đồng Euro.
 {: .text-justify}
 
+Tuyên bố Schuman, 9/5/1950:
+{: .text-justify}
+
+> L'Europe ne se fera pas d'un coup, ni dans une construction d'ensemble: elle se fera par des réalisations concrètes créant d'abord une solidarité de fait.\
+>  \
+> Châu Âu sẽ không thành hình ngay một lúc, cũng không theo một công trình tổng thể: châu Âu sẽ thành hình qua những thành quả cụ thể, trước hết tạo ra một tình đoàn kết trên thực tế.
+{: .notice--warning .text-justify}
+> <cite>
+<a target="_blank" href="https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_fr">Déclaration Schuman - Mai 1950 – Union européenne</a><br>
+Bản dịch: Wéi Hé
+</cite>
+
 Hội nhập mang lại một triển vọng rất lớn bên cạnh hòa bình. Một châu Âu đạt được sự đồng nhất về mặt mục tiêu sẽ đạt được sức mạnh kinh tế lớn hơn, và quan trọng hơn là một tiếng nói nặng ký hơn trong các vấn đề quốc tế. Hay nói đơn giản, đó sẽ là một châu Âu hùng mạnh hơn. Nếu người châu Âu tăng cường việc hội nhập và tiến tới có một bộ trưởng tài chính, và có lẽ có luôn một bộ trưởng ngoại giao và một bộ trưởng quốc phòng, thì họ sẽ gia tăng được sức mạnh cứng ở một mức độ khổng lồ. Hãy xét trường hợp người Mỹ. Cơ bản họ là những người châu Âu được chuyển đến một châu lục khác và bỏ đi lòng trung thành với bộ tộc riêng và ngôn ngữ riêng của mình. Nếu châu Âu hội nhập tới một mức độ tương tự và trở thành Hiệp chủng quốc châu Âu, thì không có gì người Mỹ có thể làm mà người châu Âu lại không thể làm. Châu Âu là một thực thể đông dân cư hơn Mỹ (500 triệu người so với 310 triệu) và nền kinh tế lớn hơn một phần sáu so với Mỹ. Một châu Âu như vậy chắc chắn sẽ chạy đua cho vị trí siêu cường hàng đầu thế giới.
 {: .text-justify}
 

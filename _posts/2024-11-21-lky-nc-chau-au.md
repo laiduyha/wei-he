@@ -64,6 +64,18 @@ Người châu Âu không cởi mở đối với vấn đề người nhập c�
 Trong hai ba năm trở lại đây, các nhà lãnh đạo châu Âu – bao gồm David Cameron, Nicolas Sarkozy và Angela Merkel – lần lượt tuyên bố chính sách đa văn hóa đã thất bại tại những nước này. Nói cách khác, người gốc Thổ Nhĩ Kỳ định cư ở Đức đã không trở thành người Đức, cũng như người Algeria và Tunisia ở Pháp không trở thành người Pháp. Càng ngày người châu Âu càng thấy khó có thể hòa nhập những con người này. Chủng tộc là gốc rễ cho khả năng khó hội nhập đó, mặc dù tôn giáo, văn hóa và ngôn ngữ cũng là các tác nhân. Nhưng châu Âu cũng không thể ngưng những dòng người nhập cư này vì họ đáp ứng một nhu cầu nội địa cấp thiết. Vì vậy có lẽ chúng ta sẽ chứng kiến việc các chính phủ châu Âu để cho dân nhập cư vào nước mình khi họ có thể, và chỉ ngừng lại khi chu kỳ bầu cử sắp đến và các đảng cực hữu công kích những đối thủ ôn hòa của mình bằng những luận điệu giận dữ. Dù thế nào, họ đang ở trong một tình thế khó, không dễ tìm ra lối thoát.
 {: .text-justify}
 
+David Cameron nói tại Hội nghị An ninh Munich, 5/2/2011:
+{: .text-justify}
+
+> Under the doctrine of state multiculturalism, we have encouraged different cultures to live separate lives, apart from each other and apart from the mainstream.\
+>  \
+> Theo học thuyết đa văn hóa của nhà nước, chúng ta đã khuyến khích các nền văn hóa khác nhau sống riêng rẽ, tách khỏi nhau và tách khỏi dòng chảy chung của xã hội.
+{: .notice .text-justify}
+> <cite>
+<a target="_blank" href="https://www.gov.uk/government/speeches/pms-speech-at-munich-security-conference">PM's speech at Munich Security Conference, 5/2/2011 – GOV.UK</a><br>
+Bản dịch: Wéi Hé
+</cite>
+
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Biên dịch: Vương Thảo Vy | Hiệu đính: Lê Hồng Hiệp
