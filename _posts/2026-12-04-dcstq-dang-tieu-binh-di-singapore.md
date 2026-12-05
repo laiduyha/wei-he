@@ -95,7 +95,7 @@ Theo Lý, sau năm 1992 có hàng trăm đoàn từ Trung Quốc sang Singapore,
 {: .text-justify}
 
 <details>
-<summary>Lee Kuan Yew, From Third World to First: The Singapore Story 1965–2000 (2000), chương 37 và chương 40 – và 17 tài liệu khác</summary>
+<summary>Nguồn: Lee Kuan Yew, <em>From Third World to First: The Singapore Story 1965–2000</em> (2000), chương 37, 40 – cùng 17 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119484755_33.htm">Đặng Tiểu Bình văn tuyển, quyển 2 – Mấy ý kiến về công tác kinh tế (4/10/1979) – Cầu Thị</a><br>
 <a target="_blank" href="https://www.qstheory.cn/books/2019-07/31/c_1119485398_119.htm">Đặng Tiểu Bình văn tuyển, quyển 3 – Những điểm chính trong các buổi nói chuyện ở Vũ Xương, Thâm Quyến, Chu Hải, Thượng Hải – Cầu Thị</a><br>

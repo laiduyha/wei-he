@@ -169,7 +169,7 @@ Mười sáu chữ của quân Chu - Mao có bốn vế, và từ Vu Đô tới 
 {: .text-justify}
 
 <details>
-<summary>Dữ kiện theo sách 《28 ngày đêm quyết định vận mệnh Trung Quốc》 (Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001); ngày tháng và chi tiết quân sự theo các trang Wikipedia – và 48 tài liệu khác</summary>
+<summary>Nguồn: <em>28 ngày đêm quyết định vận mệnh Trung Quốc</em>, Thái Nguyễn Bạch Liên biên dịch, NXB Mũi Cà Mau, 2001; ngày tháng và chi tiết quân sự theo Wikipedia – cùng 48 tài liệu khác</summary>
 <cite>
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%83%E6%9C%83%E8%AD%B0">八七会议</a>,
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E6%9D%A8%E5%BC%80%E6%85%A7">杨开慧</a>,
