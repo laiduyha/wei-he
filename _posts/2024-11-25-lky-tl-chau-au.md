@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-europe-future.jpeg' | absolute_url }})
+![Hình minh họa "Future of Europe": những con chim giấy gấp màu xanh và các ngôi sao châu Âu]({{ 'assets/images/lky-europe-future.jpeg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
@@ -154,6 +154,11 @@ Những điều này tạo nên sự khác biệt. Nếu người Anh để lạ
 
 **Đáp:** Cũng khó nói. Về mặt lịch sử, Winston Churchill nổi bật nhất. Ông là một nhà lãnh đạo vĩ đại vì nếu như ông không bất chấp đối đầu với những khó khăn dường như không thể vượt qua để chống lại Đức, thì thế giới hẳn đã rất khác. Thái độ của ông hoàn toàn mang tính bất chấp. "Chúng ta sẽ chiến đấu trên những bãi biển, chúng ta sẽ chiến đấu trên các bãi đáp, chúng ta sẽ chiến đấu trên ruộng đồng, trên đường phố, chúng ta sẽ chiến đấu trên các ngọn đồi. Chúng ta sẽ không bao giờ đầu hàng." Lệnh tổng động viên của ông tuy phát ra với một giọng nói ngọng nhưng đã vận động được niềm tin và toàn thể dân tộc Anh ủng hộ ông, trong khi Pháp lại không có một vị lãnh đạo như vậy và họ đã nhượng bộ. Thống chế Petain sau khi rời quân ngũ đã tham gia chính trường và phục vụ cho chính quyền Vichy của Pháp. Winston Churchill là một nhân vật rất đặc biệt so với những người khác trong cùng thời kỳ lịch sử đó. Nếu như không có ông và Lực lượng Không quân Hoàng gia, nước Anh đã bị dày xéo bởi không quân Đức (Luftwaffe). Nhưng tinh thần và khí thế mà ông bơm vào các phi công của mình đã cứu được Anh. Sau đó Nhật tấn công Trân Châu Cảng và điều này đã dồn Mỹ vào cuộc chiến. Vì vậy đây là vận may cho ông. Nhưng ông vẫn một mình chống chọi lại đến một năm sau đó.
 {: .text-justify}
+
+![Churchill đội mũ phớt, giơ hai ngón tay hình chữ V trước cửa số 10 phố Downing]({{ 'assets/images/lky-au-churchill-1943.jpg' | absolute_url }})
+> <cite>
+Winston Churchill giơ dấu chữ V ở phố Downing, 5/6/1943 – <a href="https://commons.wikimedia.org/wiki/File:Churchill_V_sign_HU_55521.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Bảo tàng Chiến tranh Đế quốc (IWM HU 55521), phạm vi công cộng, đã thu nhỏ
+</cite>
 
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">

@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-europe-immigration.jpg' | absolute_url }})
+![Nhóm người nhập cư quấn chăn đỏ ngồi dựa tường, chữ "Unión Europea – Nueva reforma migratoria"]({{ 'assets/images/lky-europe-immigration.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.

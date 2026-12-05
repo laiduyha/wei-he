@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-euro-central-bank.jpg' | absolute_url }})
+![Biểu tượng đồng euro cỡ lớn trước tòa nhà Ngân hàng Trung ương châu Âu ở Frankfurt]({{ 'assets/images/lky-euro-central-bank.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/06/15/ly-quang-dieu-ve-chau-au/">
 Lee Kuan Yew (2013). "Europe: Decline and Discord", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 94-123.
@@ -69,11 +69,21 @@ Ngay cả khi châu Âu cố gắng giải quyết các vấn đề liên quan �
 Là một sinh viên tại Anh sau cuộc chiến, tôi nhớ mình rất thích những nỗ lực của chính phủ Clement Attlee trong việc cung cấp những khoản trợ cấp từ a đến z cho tất cả mọi người. Ví dụ, tôi khá ngạc nhiên thích thú khi người ta bảo rằng tôi không phải chi trả cho cặp kiếng mới mà tôi vừa có được từ cửa hiệu kính, vì nó được phát miễn phí bởi Cơ quan Y tế Quốc gia (NHS). Lúc đó tôi nghĩ, thật là một xã hội văn minh. Điều tôi không hiểu được lúc bấy giờ, nhưng sau đó đã hiểu ra, đó là những gói trợ cấp toàn diện như vậy sẽ có xu hướng làm gia tăng sự kém hiệu quả và trì trệ.
 {: .text-justify}
 
+![Attlee mặc áo đen, đứng cạnh Vua George VI mặc lễ phục hải quân trong sân Cung Buckingham]({{ 'assets/images/lky-au-attlee-1945.jpg' | absolute_url }})
+> <cite>
+Clement Attlee và Vua George VI ở Cung Buckingham, 26/7/1945, sau khi Công đảng thắng cử – <a href="https://commons.wikimedia.org/wiki/File:Attlee_with_GeorgeVI_HU_59486.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Bảo tàng Chiến tranh Đế quốc (IWM HU 59486), phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Ý định của những gói trợ cấp đó hoàn toàn đáng trân trọng. Từng trải qua hai cuộc chiến tranh thế giới gần như phá hủy mọi thứ, chính phủ cũng như người dân châu Âu mong muốn một cuộc sống bình lặng cho tất cả mọi người và gánh nặng được sẻ chia một cách đồng đều. Những người ra trận và phải trả giá bằng xương máu phần đông là giai cấp vô sản, chứ không phải tầng lớp tinh hoa, dẫn đến một cảm giác hàm ơn mạnh mẽ đối với những tầng lớp thấp hơn trong xã hội. Vì vậy, khi các chính trị gia có động thái kêu gọi sự bình đẳng và các chính sách phúc lợi xã hội nhằm chăm sóc cho những người thất nghiệp, người ốm và người già, thì sự ủng hộ rộng khắp đã đạt được ngay mà không cần phải tốn quá nhiều công sức.
 {: .text-justify}
 
 Châu Âu có khả năng duy trì các chính sách này trong nhiều năm. Kế hoạch Marshall đã giúp hầu hết các nước Tây Âu có thể gượng dậy bằng cách tiếp sức cho một sự hồi phục mạnh mẽ sau những tàn phá của chiến tranh. Lương công nhân tăng và thuế mà họ nộp có khả năng chi trả cho nhà nước phúc lợi. Nhưng không có gì là ở yên tại chỗ. Cuộc chơi cuối cùng đã thay đổi đối với châu Âu. Khi thế giới trở nên toàn cầu hóa hơn, những người công nhân có tay nghề thấp hơn ở châu Âu phát hiện ra họ phải cạnh tranh không chỉ giữa họ với nhau mà còn với công nhân Nhật Bản, và sau đó là Trung Quốc và Ấn Độ nữa. Xuất khẩu bị cắt giảm và các ngành công nghiệp dần chuyển những trung tâm sản xuất của họ sang châu Á. Một cách tự nhiên, lương của công nhân châu Âu bị sụt giảm. Nếu không có sự thâm nhập của Trung Quốc, Ấn Độ và Nhật Bản, nhà nước phúc lợi có lẽ đã được duy trì trong một khoảng thời gian nữa. Nhưng với những sự thâm nhập này, không bao lâu sau phúc lợi đã trở nên không còn có thể duy trì được nữa.
 {: .text-justify}
+
+![Áp phích Kế hoạch Marshall: cối xay gió có cánh là cờ các nước châu Âu, dòng chữ "Whatever the weather we only reach welfare together"]({{ 'assets/images/lky-au-marshall-1950.jpg' | absolute_url }})
+> <cite>
+Áp phích Kế hoạch Marshall của Cơ quan Hợp tác Kinh tế Mỹ (ECA), họa sĩ E. Spreekmeester, khoảng năm 1950 – <a href="https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Đương nhiên người dân châu Âu cố gắng hết sức để phát triển theo hướng sản xuất ra những hàng hóa và dịch vụ có giá trị cao hơn, nhưng có một giới hạn về mức độ mà một quốc gia có thể đạt được trên mặt trận này. Có thể bạn muốn tiến lên nhưng có những bộ phận quan trọng trong dân cư lại không thể tiến vì quá trình này đòi hỏi việc học những kỹ năng mới, rất tốn thời gian, năng lượng, và trên hết là ý chí. Ngoài ra, người Nhật, người Trung Quốc và người Ấn hoàn toàn có khả năng nâng cấp bản thân họ. Đây là một cuộc cạnh tranh không ngớt về việc tự cải thiện, và hơn nữa, những gì mà bạn có thể đạt được so với các đối thủ trong một năm bất kỳ nào cũng thường rất nhỏ bé. Cuối cùng thì nó phụ thuộc vào các đặc tính bẩm sinh của một dân tộc và cách mà họ được tổ chức và quản lý. Nếu như đó là cuộc cạnh tranh giữa Châu Âu và đảo quốc Fiji hoặc Tonga, thì chắc chắn rằng hai quốc gia sau không có bất cứ cơ hội nào để bắt kịp. Nhưng ở đây chúng ta đang nói về cuộc đọ sức giữa châu Âu với Nhật Bản, châu Âu với Trung Quốc, và có lẽ là châu Âu với Ấn Độ. Đó là một câu chuyện hoàn toàn khác.
 {: .text-justify}

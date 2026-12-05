@@ -59,6 +59,11 @@ Mặc dù rất khâm phục tinh thần yêu nước thiết tha của cụ Pha
 Sau khi đến với chủ nghĩa Mác-Lênin, trở thành người cộng sản Việt Nam đầu tiên, khẳng định sự nghiệp giải phóng dân tộc theo con đường cách mạng vô sản, Nguyễn Ái Quốc rời Liên Xô, về tới Quảng Châu (Trung Quốc) vào ngày 11/11/1924. Trước khi Nguyễn Ái Quốc về Quảng Châu, Phan Bội Châu cũng có mặt ở Quảng Châu để liên hệ xin cho thanh niên Việt Nam vào học Trường Quân sự Hoàng Phố.
 {: .text-justify}
 
+![Chân dung Nguyễn Ái Quốc mặc vest, thắt cà vạt tối]({{ 'assets/images/pbc-nguyen-ai-quoc-1921.jpg' | absolute_url }})
+> <cite>
+Nguyễn Ái Quốc, đại biểu Đông Dương dự Đại hội Đảng Xã hội Pháp ở Marseille, 26/12/1921. Ảnh của hãng Meurisse, lưu tại Thư viện Quốc gia Pháp (BnF Gallica) – <a href="https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4'C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Thời gian này, nhận ra xu thế cách mạng đã nghiêng về cách mạng thế giới, Phan Bội Châu định cải tổ *"Việt Nam Quang Phục Hội"* thành *"Việt Nam Quốc Dân Đảng"*, thảo Đảng cương và Chương trình đại lược cũng theo như chương trình *"Quốc dân đảng Trung Hoa"*. Nhưng thực ra sự chuyển biến này vẫn còn hời hợt, nặng về mặt hình thức.
 {: .text-justify}
 
@@ -83,6 +88,11 @@ Khi Phan Bội Châu bị bắt, Nguyễn Ái Quốc đã viết bài *"Những 
 
 Sau khi bị bắt (18/06/1925) [bài báo ghi vậy; sử liệu thường ghi 30/6/1925, như ở Kỳ 15], bị đưa về Huế giam lỏng với cuộc đời *"Ông già Bến Ngự"*, tuy rơi vào một tâm trạng cô quạnh, buồn rầu, bi quan tiêu cực của một con người đã bị thời đại vượt qua và cảm thấy mình hoàn toàn bất lực, nhưng mỗi khi nghe ai nhắc tới Nguyễn Ái Quốc thì cụ Phan lại bừng lên một niềm tin tưởng. Cuối đời, chính Phan Bội Châu đã thừa nhận: 
 {: .text-justify}
+
+![Phan Bội Châu ngồi trên ghế gỗ chạm, mặc áo dài, râu dài]({{ 'assets/images/pbc-phan-boi-chau-1926.jpg' | absolute_url }})
+> <cite>
+Phan Bội Châu, ảnh của tiệm Hương Ký, in trong "Tấm lòng vì nước: Sào Nam Phan Bội Châu tiên sinh lịch sử", 1926 – <a href="https://commons.wikimedia.org/wiki/File:Phan_B%E1%BB%99i_Ch%C3%A2u_sitting_2.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 > Đời hoạt động cách mạng của tôi rốt cuộc là một thất bại lớn, đó là bởi tôi tuy có lòng mà thật bất tài. Nhưng dân tộc ta thế nào rồi cũng độc lập, nhất định phải thế.\
 >  \

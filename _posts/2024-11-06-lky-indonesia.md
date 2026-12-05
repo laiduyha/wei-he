@@ -9,7 +9,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-indonesia.jpg' | absolute_url }})
+![Lễ chào cờ trước một dinh thự lớn có mái lưới đen hình cánh chim, hàng quân nghi lễ áo đỏ hai bên (địa điểm chưa xác nhận)]({{ 'assets/images/lky-indonesia.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2014/01/14/ly-quang-dieu-ve-dna-va-vn/">
 Lee Kuan Yew (2013). "Southeast Asia", in L.K Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 159-203.
@@ -34,11 +34,21 @@ Trong nhiều năm, hệ thống này đã có hiệu quả khá tốt dưới s
 Indonesia đã có những bước phát triển quan trọng trong khoảng 30 năm dưới thời Suharto, ông đã bổ nhiệm các nhà quản trị có trình độ và những nhà kinh tế học nghiêm chỉnh để điều hành đất nước. Phải so sánh Myanmar và Indonesia để có thể hiểu được tầm quan trọng của những đóng góp của Suharto. Hai quốc gia đã có xuất phát điểm giống nhau về mức độ phát triển. Cả hai đều là những đất nước trù phú và được điều hành bởi những nhà lãnh đạo quân sự. Tuy nhiên, Tướng Ne Win của Myanmar, hay Miến Điện thời bấy giờ, đã đi theo con đường Xã hội Chủ nghĩa. Nếu không có những chính sách cứng rắn nhằm thúc đẩy phát triển của Suharto, Indonesia đã giống Myanmar. Suharto có thể đã thất bại vì tham nhũng và chủ nghĩa gia đình trị. Nhưng lịch sử cũng sẽ đánh giá ông vì những thành quả đã đạt được, tự chúng đã minh chứng điều đó: mang lại giáo dục cho người dân, phát triển kinh tế và xây dựng giao thông và cơ sở hạ tầng.
 {: .text-justify}
 
+![Chân dung chính thức Tổng thống Suharto đội mũ songkok đen]({{ 'assets/images/lky-indonesia-suharto-1988.jpg' | absolute_url }})
+> <cite>
+Tổng thống Suharto, ảnh chân dung chính thức năm 1988 – <a href="https://commons.wikimedia.org/wiki/File:President_Suharto,_1988.jpg" target="_blank">Wikimedia Commons</a>, ảnh của Chính phủ Indonesia (không ghi tên), đã thu nhỏ
+</cite>
+
 Tuy nhiên, hệ thống tập quyền mà Suharto dựa vào không phải là lựa chọn tốt nhất để thống nhất một đất nước đa dạng như vậy. Đất nước Indonesia được hình thành bởi 17.500 hòn đảo trải dài trên 5.000 km và là nơi sinh sống của hơn 200 nhóm sắc tộc khác nhau. Trong những năm 1960, Goh Keng Swee đã nhấn mạnh rằng sự tan rã cuối cùng của Indonesia gần như là "không thể tránh khỏi". Ông đã nhận ra các lực lượng đang hoạt động trên quần đảo này khó có thể được mô tả như là đang chia sẻ một nhận thức bản sắc chung, dù là về khía cạnh văn hóa hay lịch sử.
 {: .text-justify}
 
 Ngôn ngữ là một nhân tố giúp ngăn chặn sự tan rã, và Sukarno, dù có những sai lầm và hạn chế, có thể được khen ngợi về điều này. Sukarno đã chọn tiếng Malay là quốc ngữ, không phải tiếng Java. Nếu muốn chọn tiếng Java, ông đã có thể dẫn ra nhiều lý do thỏa đáng cho lựa chọn đó. Người Java là nhóm sắc tộc chiếm đa số ở Indonesia. Ngôn ngữ của họ tinh tế với một nền văn học lâu đời. Bản thân Sukarno cũng là người Java và Jakarta, thủ đô đồng thời cũng là trung tâm kinh tế và văn hóa của đất nước, được đặt tại đảo Java. Tuy nhiên, Sukarno hiểu rằng tiếng Java sẽ không liên kết đất nước, bởi vì nó đã bị xem là tiếng nước ngoài ở nhiều nơi trên đất nước Indonesia. Những đảo khác sẽ xem nó là một gánh nặng và điều này sẽ chia cắt đất nước. Mặt khác, tiếng Malay đã được sử dụng rộng rãi như là ngôn ngữ thứ hai vì nó là ngôn ngữ của các thương nhân và các thủy thủ, những người không chỉ đã đi khắp đất nước mà còn cả khu vực Đông Nam Á. Ông đã chọn tiếng Malay và quyết định tất cả các trường học sẽ dạy nó như tiếng mẹ đẻ, còn tiếng địa phương hay phương ngữ là ngôn ngữ thứ hai. Kết quả là bất kỳ người nào phát ngôn ở Jakarta ngày nay đều được hiểu bởi người dân ở khắp đất nước. Đó là một hành động đúng đắn và là món quà lớn nhất mà Sukarno dành cho Indonesia.
 {: .text-justify}
+
+![Sukarno đứng trước micro đọc bản Tuyên ngôn Độc lập của Indonesia]({{ 'assets/images/lky-indonesia-sukarno-1945.jpg' | absolute_url }})
+> <cite>
+Sukarno đọc Tuyên ngôn Độc lập Indonesia, Jakarta, 17/8/1945. Ảnh của Frans Mendur – <a href="https://commons.wikimedia.org/wiki/File:SukarnoBacaProklamasi.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Tuy nhiên, một ngôn ngữ chung duy nhất là không đủ. Suharto còn duy trì đất nước thông qua một lực lượng quân sự hùng hậu, ví dụ ông đã từng sử dụng quân đội để đàn áp các cuộc nổi dậy ở Aceh. Điều này chỉ mang lại ổn định chừng nào việc sử dụng vũ lực còn có thể được duy trì. Nhưng vai trò của quân đội đã thay đổi. Trong những ngày cuối cùng của nhiệm kỳ Tổng thống, Suharto muốn vị Tổng tư lệnh của mình, Tướng Wiranto, đàn áp cuộc nổi dậy của sinh viên và công nhân. Tuy  nhiên, Tướng Wiranto đã từ chối vì ông hiểu những giới hạn của hành động quân sự. Khi Habibie kế nhiệm cương vị Tổng thống của Suharto, đã có một nỗi lo sợ thật sự rằng hàng loạt các phong trào ly khai trên khắp đất nước có thể lợi dụng tình hình chính trị thay đổi để đòi độc lập.
 {: .text-justify}

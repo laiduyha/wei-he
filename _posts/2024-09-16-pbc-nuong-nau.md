@@ -155,6 +155,11 @@ Hồi này rảnh rang nhàn rỗi, tôi soạn ra được nhiều bài văn Qu
 Tháng 10 năm ấy (Tân Hợi, 1911) Phan Bá Ngọc ở Hồng Kông sang Thái, đem cái tin Võ Xương khởi nghĩa nói cho tôi nghe. Quân cách mạng Trung Hoa thu phục xong Võ Xương, chưa đầy ba tháng mà đánh đổ được Triều Mãn Thanh, dựng thành Dân Quốc ở Nam Kinh. Thực là một việc mà tôi không dám nghĩ tới.
 {: .text-justify}
 
+![Hàng lính cầm súng đứng trước tòa nhà Chính phủ quân sự Hồ Bắc, hai lá cờ mười tám sao bắt chéo phía trên]({{ 'assets/images/pbc-vo-xuong-1911.jpg' | absolute_url }})
+> <cite>
+Quân Cách mạng trước Chính phủ quân sự Hồ Bắc ở Vũ Xương, tháng 10/1911, dưới lá cờ mười tám sao (tác giả không rõ) – <a href="https://commons.wikimedia.org/wiki/File:Hubei_Military_Government.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Hồi trước tôi còn ở bên Nhật, từng có cơ hội kết giao với những vị cốt cán của cách mạng Trung Hoa như Hoàng Khắc Cường, Chương Thái Viêm. Lại cùng bọn Trương Kế và chí sĩ các nước Triều Tiên, Nhật Bản, Ấn Độ và Philippines, tổ chức ra *"Đông Á Đồng Minh Hội"* .
 {: .text-justify}
 

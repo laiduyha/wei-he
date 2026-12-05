@@ -10,7 +10,7 @@ parent:
   url: ly-quang-dieu
 ---
 
-![alt]({{ 'assets/images/lky-beijing-china-language-society-main.jpg' | absolute_url }})
+![Điện Kỳ Niên ở Thiên Đàn, Bắc Kinh]({{ 'assets/images/lky-beijing-china-language-society-main.jpg' | absolute_url }})
 > <cite>
 <a target="_blank" href="https://nghiencuuquocte.org/2015/03/12/ly-quang-dieu-xa-hoi-kinh-te-trung-quoc/">
 Lee Kuan Yew (2013). "The New China: People, Society, Economy", in L.K. Yew, One Man’s View of the World (Singapore: Straits Times Press), pp. 51-67.

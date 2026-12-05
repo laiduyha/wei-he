@@ -126,8 +126,18 @@ Tại Hồng Kông thấy học trò đi học vui vẻ đông đảo, cảnh bu
 Lúc này tôi nghe nói quan Hiệp đốc đại thần Nguyễn Thiện Thuật trước kia vì quốc nạn mà chạy sang Quảng Đông, giờ đang ngụ trong nhà thờ họ Lưu ở Sa Hà. Nguyễn công là người ngang hàng với bậc thân phụ tôi, lại là một tay Cần Vương ngày trước, nay tôi sang tới đây, chẳng lẽ không nói cho cụ biết.
 {: .text-justify}
 
+![Chân dung Nguyễn Thiện Thuật ngồi trên ghế, đội khăn đóng]({{ 'assets/images/pbc-nguyen-thien-thuat.jpg' | absolute_url }})
+> <cite>
+Nguyễn Thiện Thuật, thủ lĩnh khởi nghĩa Bãi Sậy (ảnh chụp trước năm 1926, tác giả không rõ) – <a href="https://commons.wikimedia.org/wiki/File:Tham_t%C3%A1n_qu%C3%A2n_v%E1%BB%A5_Nguy%E1%BB%85n_Thi%E1%BB%87n_Thu%E1%BA%ADt.jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
+
 Tôi bèn đi Quảng Đông, tìm tới viếng cụ. Thấy tôi, cụ hết sức vui mừng, rồi dắt tôi đến yết kiến Uyên Đình Lưu Vĩnh Phúc. Lưu bây giờ đã già, nhưng cùng tôi nói lại chuyện cũ ở Bắc Kỳ, thỉnh thoảng Lưu còn vỗ bàn hàn hét lớn, khiến cho tôi tưởng thấy cái hùng phong như hồi đánh nhau với quân Tây ở Cầu Giấy gần Hà Nội vậy.
 {: .text-justify}
+
+![Chân dung Lưu Vĩnh Phúc ngồi trên ghế, mặc áo choàng, đội mũ quan]({{ 'assets/images/pbc-luu-vinh-phuc-1896.jpg' | absolute_url }})
+> <cite>
+Lưu Vĩnh Phúc, thủ lĩnh quân Cờ Đen, năm 1896. Ảnh trong "Chinh Đài quân khải toàn kỷ niệm thiếp" do Viễn Đằng Thành biên soạn – <a href="https://commons.wikimedia.org/wiki/File:%E5%8A%89%E6%B0%B8%E7%A6%8F_(cropped).jpg" target="_blank">Wikimedia Commons</a>, phạm vi công cộng, đã thu nhỏ
+</cite>
 
 Lúc tôi đến tỉnh thành Quảng Đông, chính là lúc Sầm Xuân Huyên đang làm tổng đốc lưỡng Quảng (Quảng Đông, Quảng Tây).
 {: .text-justify}
