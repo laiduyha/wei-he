@@ -81,8 +81,6 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 
 ### <a href="/dcstq-khong-bao-cho-nhau">Kỳ 20: Không báo cho nhau</a>
 
-### <a href="/dcstq-dem-hoi">Kỳ 21: Đêm hội</a>
-
 ### <a href="/dcstq-lan-cuoi">Kỳ 22: Lần cuối</a>
 
 ## Phần 4: 28 ngày đêm quyết định vận mệnh Trung Quốc
