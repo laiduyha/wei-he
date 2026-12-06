@@ -69,9 +69,6 @@ Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
 Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn tháng 9 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
 {: .text-justify}
 
-Đám đông bên dưới tự bùng cháy thì lật đổ nhóm cai trị, làm nên cách mạng. Còn lửa do người cầm quyền châm thì chỉ cháy trong vòng kiểm soát của người châm lửa. Hỗn loạn là thật, tổn thất là thật, nhưng cuộc cách mạng thì giả: lửa tắt rồi, quyền lực không đổi.
-{: .text-justify}
-
 <details>
 <summary>Nguồn – 8 tài liệu</summary>
 <cite>

@@ -13,7 +13,8 @@ parent:
 ![Long Quốc Bình, Lên núi nghe suối]({{ 'assets/images/long-guo-ping-deng-shan-ting-quan.jpg' | absolute_url }})
 > <cite>
 龍國屏《登山聽泉》- Long Quốc Bình《Lên Núi Nghe Suối》, tranh trục đứng, chưa rõ nơi giữ<br>
-<a href="https://www.baike.com/wikiid/5644319668872120399" target="_blank">Mục từ về họa sĩ Long Quốc Bình – Khoái đổng bách khoa</a>
+<a href="https://www.baike.com/wikiid/5644319668872120399" target="_blank">Mục từ về họa sĩ Long Quốc Bình – Khoái đổng bách khoa</a><br>
+<a href="http://collection.sina.com.cn/yjjj/20110211/171614688.shtml" target="_blank">Bài "Thành Đô vãn báo" về họa sĩ Long Quốc Bình, 11/2/2011 – Sina Sưu tầm</a>
 </cite>
 
 > Long Quốc Bình 龍國屏, tên khác là Long Trị 龍治, hiệu Đạm Trai 淡齋, người Nham Môn, Nghi Tân, Tứ Xuyên. Bảy tuổi ông theo người chú là họa sĩ Long Kiếm Ngâm học vẽ. Năm 1939, ở cung Thượng Thanh trên núi Thanh Thành, ông bái Trương Đại Thiên làm thầy, chuyên học sơn thủy, kiêm hoa điểu, và được đọc sách, xem di mặc của người xưa trong Đại Phong Đường. Theo "Thành Đô vãn báo", nghề chính cả đời ông lại là kế toán, chẳng dính gì tới vẽ.\
@@ -55,11 +56,9 @@ Thiền sư trả lời:
 > Quan hệ giữa có và không là bất biến ứng vạn biến. Tôi *"vô biến"* đương nhiên là thắng *"hữu biến"*!
 {: .notice .text-justify}
 
-> <cite>
+<details>
+<summary>Nguồn – 1 tài liệu</summary>
+<cite>
 Dương Danh Dy -《Tuyển tập truyện cực ngắn hay Trung Quốc》
 </cite>
-
-## Lời Bàn
-
-Mưa gió hôm nay, đom đóm hôm sau: đạo sĩ đổi phép, và mỗi phép đã thử là một phép bớt đi trong số ông còn. Thiền sư không đáp lại phép nào nên không mất gì; câu trả lời của ông ngày nào cũng như ngày nào, là ở lại. Hơn mười năm chẳng ai làm gì đạo sĩ, vậy mà sức ông cạn dần, tiêu hết vào mưa gió và đom đóm ông gọi ra để dọa chúng tăng.
-{: .text-justify}
+</details>
