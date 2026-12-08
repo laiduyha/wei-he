@@ -28,13 +28,7 @@ Năm 2013, trong một cuộc hỏi đáp về chính trị Trung Quốc, Lý Qu
 > **Đáp:** Tôi nghĩ ở Trung Quốc, sự linh động xã hội vẫn tồn tại ở đó. Nó không phải là một xã hội phân tầng trong theo nghĩa này. Nếu lấy ví dụ về nước Anh, nước mà tôi hiểu rõ, mỗi thế hệ sẽ sản sinh ra một nhóm thượng lưu. Nhóm này lớn lên và cưới nhau, và tạo thành giới thượng lưu. Và con cái của họ, bởi vì cả di truyền và cơ hội giáo dục, tiếp tục ở trong tầng lớp thượng lưu. Trung Quốc sẽ phải mất một thời gian dài để có được tình trạng đó. Singapore đang có nguy cơ đạt đến tình trạng đó sớm hơn dự kiến do sự tiến bộ nhanh chóng về mặt giáo dục. Vì thế con người vươn lên rất nhanh, những đứa con của tài xế taxi lớn lên vào đại học, con trai lấy con gái, cả hai đều có xuất thân từ (gia đình) bán hàng rong hoặc lái xe taxi, và khi cưới nhau, họ vươn đến giai cấp thượng lưu. Sau đó đặc tính di truyền cộng với các cơ hội giáo dục mà họ mang lại cho con cái họ sẽ tạo ra sự phân tầng giai cấp đó. Điều này xảy ra với mọi xã hội. Rồi cuối cùng, **khi sự bất mãn lên cao, nhóm bên dưới sẽ nói: "Được rồi, hãy xáo lại bài". Đó là cách mà cuộc cách mạng cộng sản đã diễn ra**. Quốc Dân đảng bị lật đổ. Bây giờ, một tầng lớp tinh hoa của cộng sản nổi lên. Nhưng chúng ta chưa đạt đến vị trí đó.
 {: .notice .text-justify}
 
-Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm lửa cho đám đông bùng lên. Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, ông nói:
-{: .text-justify}
-
-> Đời tôi chỉ làm có hai việc: một là đuổi Tưởng Giới Thạch ra cái đảo nhỏ ấy, hai là phát động Cách mạng Văn hóa.
-{: .notice .text-justify}
-
-Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
+Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm lửa cho đám đông bùng lên. Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
 {: .text-justify}
 
 > **Họa Quách Mạt Nhược đồng chí – Mao Trạch Đông**\
@@ -66,7 +60,16 @@ Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
 > Chỉ vì yêu khí mới hồi sinh.
 {: .notice--warning .text-justify}
 
-Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn tháng 9 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa. Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
+Những người giơ Tiểu Hồng Thư ở quảng trường Thiên An Môn tháng 9 năm 1966 là học sinh trung học và đại học, những Tôn Đại Thánh được gọi ra để quét *"yêu khí"*. Họ muốn đập bỏ những thành quả của tư tưởng, văn hóa, phong tục và tập quán cũ trong một cuộc cách mạng văn hóa.
+{: .text-justify}
+
+Tháng 2 năm 1972, theo hồi ức của y tá trưởng Ngô Húc Quân, Mao nói:
+{: .text-justify}
+
+> Đời tôi chỉ làm có hai việc: một là đuổi Tưởng Giới Thạch ra cái đảo nhỏ ấy, hai là phát động Cách mạng Văn hóa.
+{: .notice .text-justify}
+
+Mao giữ ghế Chủ tịch Đảng cho tới khi mất năm 1976. Năm 1981, chính Đảng Cộng sản Trung Quốc thừa nhận cuộc cách mạng này đã khiến Đảng, nhà nước và nhân dân gặp trắc trở và chịu tổn thất nghiêm trọng nhất kể từ khi lập nước.
 {: .text-justify}
 
 <details>
