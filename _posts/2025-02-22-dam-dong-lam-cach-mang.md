@@ -28,7 +28,7 @@ Năm 2013, trong một cuộc hỏi đáp về chính trị Trung Quốc, Lý Qu
 > **Đáp:** Tôi nghĩ ở Trung Quốc, sự linh động xã hội vẫn tồn tại ở đó. Nó không phải là một xã hội phân tầng trong theo nghĩa này. Nếu lấy ví dụ về nước Anh, nước mà tôi hiểu rõ, mỗi thế hệ sẽ sản sinh ra một nhóm thượng lưu. Nhóm này lớn lên và cưới nhau, và tạo thành giới thượng lưu. Và con cái của họ, bởi vì cả di truyền và cơ hội giáo dục, tiếp tục ở trong tầng lớp thượng lưu. Trung Quốc sẽ phải mất một thời gian dài để có được tình trạng đó. Singapore đang có nguy cơ đạt đến tình trạng đó sớm hơn dự kiến do sự tiến bộ nhanh chóng về mặt giáo dục. Vì thế con người vươn lên rất nhanh, những đứa con của tài xế taxi lớn lên vào đại học, con trai lấy con gái, cả hai đều có xuất thân từ (gia đình) bán hàng rong hoặc lái xe taxi, và khi cưới nhau, họ vươn đến giai cấp thượng lưu. Sau đó đặc tính di truyền cộng với các cơ hội giáo dục mà họ mang lại cho con cái họ sẽ tạo ra sự phân tầng giai cấp đó. Điều này xảy ra với mọi xã hội. Rồi cuối cùng, **khi sự bất mãn lên cao, nhóm bên dưới sẽ nói: "Được rồi, hãy xáo lại bài". Đó là cách mà cuộc cách mạng cộng sản đã diễn ra**. Quốc Dân đảng bị lật đổ. Bây giờ, một tầng lớp tinh hoa của cộng sản nổi lên. Nhưng chúng ta chưa đạt đến vị trí đó.
 {: .notice .text-justify}
 
-Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông, đang đứng trên đỉnh quyền lực, tự tay châm lửa cho đám đông bùng lên. Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
+Thế nhưng, Đảng Cộng sản Trung Quốc đã từng có một hành vi chơi với lửa, khi Mao Trạch Đông tự tay châm lửa cho đám đông bùng lên. Năm 1961, ông làm thơ hoan hô Tôn Đại Thánh:
 {: .text-justify}
 
 > **Họa Quách Mạt Nhược đồng chí – Mao Trạch Đông**\
