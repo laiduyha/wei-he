@@ -28,10 +28,6 @@ Ta nay theo vết kiến quang trần đời.\
 Ta nay tìm khắp đất trời,\
 Ta nay chép lại chuyện đời tích xưa.
 
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé</a>
-</cite>
-
 ## Danh sách
 {% assign pages = site.pages | where_exp: "item", "item.categories contains 'chuyen-nguoi-xua'" %}
 {% for post in pages %}

@@ -73,8 +73,7 @@ David Cameron nói tại Hội nghị An ninh Munich, 5/2/2011:
 > Theo học thuyết đa văn hóa của nhà nước, chúng ta đã khuyến khích các nền văn hóa khác nhau sống riêng rẽ, tách khỏi nhau và tách khỏi dòng chảy chung của xã hội.
 {: .notice .text-justify}
 > <cite>
-<a target="_blank" href="https://www.gov.uk/government/speeches/pms-speech-at-munich-security-conference">PM's speech at Munich Security Conference, 5/2/2011 – GOV.UK</a><br>
-Bản dịch: Wéi Hé
+<a target="_blank" href="https://www.gov.uk/government/speeches/pms-speech-at-munich-security-conference">PM's speech at Munich Security Conference, 5/2/2011 – GOV.UK</a>
 </cite>
 
 > <cite>

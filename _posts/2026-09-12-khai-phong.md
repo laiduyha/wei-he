@@ -21,7 +21,7 @@ Zdic giải chữ 開:
 
 > 會意。小篆字形，兩邊是兩扇門，中間一橫是門閂，下面是一雙手，表示兩手打開門閂之意。本義:開門\
 >  \
-> Chữ hội ý. Hình tiểu triện: hai bên là hai cánh cửa, một nét ngang ở giữa là then cửa, bên dưới là một đôi tay. Ý nói hai tay mở then cửa. Nghĩa gốc: mở cửa. – Wéi Hé dịch
+> Chữ hội ý. Hình tiểu triện: hai bên là hai cánh cửa, một nét ngang ở giữa là then cửa, bên dưới là một đôi tay. Ý nói hai tay mở then cửa. Nghĩa gốc: mở cửa.
 {: .notice--warning .text-justify}
 
 Cách giải hội ý này là của đời sau.
@@ -37,16 +37,16 @@ Zdic giải chữ 放:
 
 > 形聲。從攴，方聲。本義:驅逐，流放\
 >  \
-> Chữ hình thanh: 攴 cho nghĩa, 方 cho âm. Nghĩa gốc: đuổi đi, lưu đày. – Wéi Hé dịch\
+> Chữ hình thanh: 攴 cho nghĩa, 方 cho âm. Nghĩa gốc: đuổi đi, lưu đày.\
 >  \
 > **Hai nghĩa xưa của 開放, zdic dẫn**\
 > 釋放。開放無罪之人。——《尚書·多方》孔傳\
 >  \
-> Thả ra. Thả người vô tội. – Khổng truyện đời Hán chú thiên Đa Phương sách Thượng Thư; Wéi Hé dịch\
+> Thả ra. Thả người vô tội. – Khổng truyện đời Hán chú thiên Đa Phương sách Thượng Thư\
 >  \
 > 打開關閉的門或設施。宋江先叫開放大牢，救出史進。——《水滸傳》第六九回\
 >  \
-> Mở cánh cửa hoặc cơ sở đang đóng kín. Tống Giang trước hết sai mở nhà lao lớn, cứu Sử Tiến ra. – Thủy Hử hồi 69; Wéi Hé dịch
+> Mở cánh cửa hoặc cơ sở đang đóng kín. Tống Giang trước hết sai mở nhà lao lớn, cứu Sử Tiến ra. – Thủy Hử hồi 69
 {: .notice--warning .text-justify}
 
 Nghĩa chữ 放 đi từ đuổi (逐) sang bỏ (棄), rồi thả lỏng (縱).

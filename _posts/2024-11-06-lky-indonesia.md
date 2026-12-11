@@ -63,8 +63,7 @@ Lời thề Thanh niên của Đại hội Thanh niên Indonesia, 28/10/1928:
 > Thứ ba: Chúng tôi, con trai và con gái Indonesia, đề cao ngôn ngữ chung, là tiếng Indonesia.
 {: .notice--warning .text-justify}
 > <cite>
-<a target="_blank" href="https://id.wikisource.org/wiki/Putusan_Kongres_Pemuda-pemuda_Indonesia">Poetoesan Congres Pemoeda-pemoeda Indonesia (Sumpah Pemuda), Jakarta, 28/10/1928 – Wikisource</a><br>
-Bản dịch: Wéi Hé
+<a target="_blank" href="https://id.wikisource.org/wiki/Putusan_Kongres_Pemuda-pemuda_Indonesia">Poetoesan Congres Pemoeda-pemoeda Indonesia (Sumpah Pemuda), Jakarta, 28/10/1928 – Wikisource</a>
 </cite>
 
 Tuy nhiên, một ngôn ngữ chung duy nhất là không đủ. Suharto còn duy trì đất nước thông qua một lực lượng quân sự hùng hậu, ví dụ ông đã từng sử dụng quân đội để đàn áp các cuộc nổi dậy ở Aceh. Điều này chỉ mang lại ổn định chừng nào việc sử dụng vũ lực còn có thể được duy trì. Nhưng vai trò của quân đội đã thay đổi. Trong những ngày cuối cùng của nhiệm kỳ Tổng thống, Suharto muốn vị Tổng tư lệnh của mình, Tướng Wiranto, đàn áp cuộc nổi dậy của sinh viên và công nhân. Tuy  nhiên, Tướng Wiranto đã từ chối vì ông hiểu những giới hạn của hành động quân sự. Khi Habibie kế nhiệm cương vị Tổng thống của Suharto, đã có một nỗi lo sợ thật sự rằng hàng loạt các phong trào ly khai trên khắp đất nước có thể lợi dụng tình hình chính trị thay đổi để đòi độc lập.

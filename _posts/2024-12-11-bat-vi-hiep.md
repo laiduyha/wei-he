@@ -70,7 +70,3 @@ Uất Trì Cố Tử
 > <cite>
 潮汐《不谓侠》- Triều Tịch《Bất Vị Hiệp》(Chẳng phải Hiệp Khách)
 </cite>
-
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé dịch</a>
-</cite>

@@ -24,10 +24,6 @@ Là một trong những cái nôi văn minh lâu đời nhất nhân loại, Tru
 Được tổng hợp từ tác phẩm "28 ngày đêm quyết định vận mệnh Trung Quốc" của Thái Nguyễn Bạch Liên, chuỗi bài viết dưới đây tái hiện lại những sự kiện then chốt, những toan tính mang tính lịch sử, những mảnh ghép đời thường của các nhà lãnh đạo Đảng Cộng sản Trung Quốc từ thuở sơ khai cho đến khi khép lại cuộc Cách mạng Văn hóa. Qua đó, chúng ta có thể cảm nhận rõ nét con người thực của các nhân vật lịch sử, một cách đời thường và gần gũi nhất, không còn bị bao phủ bởi hào quang lý tưởng hóa như trong các ấn phẩm chính thống.
 {: .text-justify}
 
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé</a>
-</cite>
-
 ## Danh sách
 ## Phần 1: Cuộc cờ thế kỷ (Mao Trạch Đông và Tưởng Giới Thạch)
 

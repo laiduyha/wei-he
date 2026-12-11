@@ -36,9 +36,7 @@ Elon Musk, AMA Reddit tháng 1/2015, theo fs.blog:
 
 > One bit of advice: it is important to view knowledge as sort of a semantic tree — make sure you understand the fundamental principles, ie the trunk and big branches, before you get into the leaves/details or there is nothing for them to hang on to.\
 >  \
-> Một lời khuyên: điều quan trọng là xem kiến thức như một thứ cây ngữ nghĩa – hãy chắc rằng bạn hiểu các nguyên lý nền tảng, tức thân cây và những cành lớn, trước khi đi vào lá/chi tiết, nếu không chúng sẽ chẳng có gì để bám vào.\
->  \
-> *Wéi Hé dịch*
+> Một lời khuyên: điều quan trọng là xem kiến thức như một thứ cây ngữ nghĩa – hãy chắc rằng bạn hiểu các nguyên lý nền tảng, tức thân cây và những cành lớn, trước khi đi vào lá/chi tiết, nếu không chúng sẽ chẳng có gì để bám vào.
 {: .notice--warning .text-justify}
 
 <details>

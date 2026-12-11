@@ -56,8 +56,7 @@ Mario Draghi nói tại London, 26/7/2012:
 > Trong phạm vi nhiệm vụ của mình, ECB sẵn sàng làm bất cứ điều gì cần thiết để giữ đồng euro. Và hãy tin tôi, như thế sẽ đủ.
 {: .notice .text-justify}
 > <cite>
-<a target="_blank" href="https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html">Verbatim of the remarks made by Mario Draghi, Global Investment Conference, London, 26/7/2012 – European Central Bank</a><br>
-Bản dịch: Wéi Hé
+<a target="_blank" href="https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html">Verbatim of the remarks made by Mario Draghi, Global Investment Conference, London, 26/7/2012 – European Central Bank</a>
 </cite>
 
 Không may là hiện nay không có lựa chọn nào là dễ dàng. Biện pháp rõ ràng đó là các nước châu Âu phải chấp nhận sự hội nhập về tài khóa. Ngân hàng Trung ương châu Âu trở thành Cục Dự trữ Liên bang, và thay vì nhiều bộ trưởng tài chính khác nhau, thì chỉ có một người để giám sát ngân sách của toàn thể các nước trong khu vực đồng Euro. Điều này là một động thái tiến gần đến cái mà những người ủng hộ Liên minh châu Âu gọi là một "liên minh gần gũi hơn bao giờ hết" và sẽ khiến cho khu vực này trông ngày càng giống với nước Mỹ. Liệu điều này có xảy ra không? Liệu toàn bộ cử tri có sẵn sàng giao một phần quan trọng trong quyền lực về ngân sách quốc gia cho một chính quyền trung ương và tin tưởng rằng cơ quan này sẽ có những quyết định về việc đánh thuế và chi tiêu công bằng cho mỗi quốc gia và đồng thời có lợi cho toàn thể khu vực đồng Euro hay không? Đó là một khả năng xa vời, và thẳng thắn mà nói thì tôi không thấy điều đó sẽ xảy ra. Nhưng nếu có xảy ra, suy cho cùng có lẽ đó là kết quả tốt đẹp nhất cho phần còn lại của thế giới.

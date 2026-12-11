@@ -51,10 +51,6 @@ Trong thế giới mà nhị nguyên làm chủ,\
 Thì đường mòn rồi cũng sẽ hiện ra,\
 Dẫn lối thoát khỏi mê cung nhận thức.
 
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé</a>
-</cite>
-
 ## Danh sách
 {% assign posts = site.posts | where_exp: "item", "item.categories contains 'duong-cua-dao'" %}
 {% for post in posts %}

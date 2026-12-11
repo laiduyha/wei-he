@@ -31,8 +31,7 @@ Tuyên bố Schuman, 9/5/1950:
 > Châu Âu sẽ không thành hình ngay một lúc, cũng không bằng một công trình tổng thể: châu Âu sẽ thành hình qua những thành quả cụ thể, trước hết tạo ra một tình đoàn kết trên thực tế.
 {: .notice--warning .text-justify}
 > <cite>
-<a target="_blank" href="https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_fr">Déclaration Schuman - Mai 1950 – Union européenne</a><br>
-Bản dịch: Wéi Hé
+<a target="_blank" href="https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_fr">Déclaration Schuman - Mai 1950 – Union européenne</a>
 </cite>
 
 Khi đã quyết định đây là một dự án quan trọng, họ bắt đầu xây dựng những thể chế cần thiết. Họ ký Hiệp ước Paris năm 1951, thành lập Cộng đồng Than Thép châu Âu, tổ chức tiền thân của Liên minh châu Âu. Vào năm 1957, Hiệp ước Rome, văn bản đề xuất thành lập một thị trường chung, và các chính sách nông nghiệp và vận tải chung, đã được ký kết. Cộng đồng này sau đó phát triển thành Liên minh châu Âu và mở rộng ra bao gồm 27 quốc gia sau khi Chiến tranh Lạnh kết thúc. Trong số các quốc gia này, có 17 nước áp dụng đồng tiền chung, đồng Euro.

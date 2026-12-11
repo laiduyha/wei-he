@@ -145,6 +145,3 @@ Ba mặt trận cho thấy hai đại thế chưa tách được khỏi nhau: đ
 Sức nặng của số người vì thế chưa hết giá; nó chuyển từ người đứng máy sang người tạo ra điện, dựng nhà máy và làm ra con chip.
 {: .text-justify}
 
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé</a>
-</cite>

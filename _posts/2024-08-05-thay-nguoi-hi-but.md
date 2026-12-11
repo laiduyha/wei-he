@@ -67,10 +67,6 @@ Phồn hoa đô hội dài năm tháng,\
 Chẳng quản trời Nam mấy bụi trần.
 {: .text-justify}
 
-> <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé dịch</a>
-</cite>
-
 ## Tham khảo thêm
 - <a target="_blank" href="https://vanviet.info/nghien-cuu-phe-binh/h-bt-m-sao-buot-tm-can-ve-bi-tho-dai-nhn-h-bt-cua-nguyen-du/">
 "Hí bút" mà sao buốt tâm can (Về bài thơ "đại nhân hí bút" của Nguyễn Du)

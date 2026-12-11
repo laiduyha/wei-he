@@ -27,9 +27,6 @@ parent:
 > Bút đi nhanh, ít chi tiết, mực đậm chỉ dồn vào chấm rêu, cây thông và viền vách. Bài thơ đề nằm trong khoảng trời trống ở góc trên bên trái. Bài viết về bức tranh trên Wikipedia tiếng Anh tả người thi sĩ trên đỉnh núi như đang nhìn vào bài thơ.
 {: .notice--info .text-justify}
 
-Bản dịch của Wéi Hé:
-{: .text-justify}
-
 > **Thơ đề tranh – Thẩm Chu**\
 >  \
 > 白雲如帶束山腰，\

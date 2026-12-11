@@ -107,5 +107,5 @@ Con thuyền của người ấy trống rỗng.
 {: .text-justify}
 
 > <cite>
-<a target="_blank" href="https://wei-he.xyz">Wéi Hé diễn dịch lại theo bản dịch trong cuốn《Thuyền Rỗng》của Osho</a>
+Diễn dịch lại theo bản dịch trong cuốn《Thuyền Rỗng》của Osho
 </cite>
