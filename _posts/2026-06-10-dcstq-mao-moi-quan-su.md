@@ -229,7 +229,7 @@ Ngày 18/12, Bộ Chính trị, do Chu Ân Lai chủ trì, quyết định theo 
 <a target="_blank" href="https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%8D%81%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A">Đại hội đại biểu toàn quốc lần thứ 10 Đảng Cộng sản Trung Quốc – Wikipedia tiếng Trung</a><br>
 <a target="_blank" href="https://www.dswxyjy.org.cn/n1/2019/0228/c423725-30948689.html">Bài về cách Mao đánh giá Stalin, "ba bảy" – Viện Nghiên cứu Lịch sử và Văn hiến Đảng (dswxyjy.org.cn)</a><br>
 <a target="_blank" href="http://cpc.people.com.cn/GB/64162/64164/4416104.html">Đại sự ký 1975 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
-<a target="_blank" href="http://cpc.people.com.cn/BIG5/64162/64165/74856/74963/5145341.html">Mao Trạch Đông chủ trì họp Bộ Chính trị, 12–22/12/1973 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
+<a target="_blank" href="http://cpc.people.com.cn/BIG5/64162/64165/74856/74963/5145341.html">Mao Trạch Đông chủ trì họp Bộ Chính trị, 12 - 22/12/1973 – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
 <a target="_blank" href="https://www.thepaper.cn/newsDetail_forward_1262386">Đặng Tiểu Bình và gia đình: mấy phen mưa gió, mấy độ xuân thu – Bành Bái (thepaper.cn)</a><br>
 <a target="_blank" href="https://paper.people.com.cn/rmwz/html/2011-01/01/content_791476.htm">Bài về gia đình Đặng Tiểu Bình ở Giang Tây – Nhân dân văn trích (paper.people.com.cn)</a><br>
 <a target="_blank" href="https://cpc.people.com.cn/n1/2018/0912/c69113-30287580.html">Hồi ức Thân Tái Vọng về dịp năm mới 1972 ở nhà Đặng Tiểu Bình – Mạng Đảng Cộng sản Trung Quốc (cpc.people.com.cn)</a><br>
