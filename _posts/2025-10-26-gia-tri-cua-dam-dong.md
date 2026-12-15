@@ -61,6 +61,6 @@ Nhiều học giả ngày nay cho rằng cơn sốt không tàn phá như Mackay
 <a target="_blank" href="https://en.wikipedia.org/wiki/Hendrik_Gerritsz_Pot">Hendrik Gerritsz Pot – Wikipedia tiếng Anh</a> – năm mất<br>
 <a target="_blank" href="https://en.wikipedia.org/wiki/Tulip_mania">Tulip mania – Wikipedia tiếng Anh</a><br>
 <a target="_blank" href="https://penelope.uchicago.edu/encyclopaedia_romana/aconite/semperaugustus.html">Semper Augustus – Encyclopaedia Romana, Đại học Chicago</a> – giá chào 10.000 guilder, lương thợ xén dạ và thợ mộc<br>
-<a target="_blank" href="https://www.gutenberg.org/ebooks/24518">Charles Mackay《Memoirs of Extraordinary Popular Delusions and the Madness of Crowds》– Project Gutenberg</a> – chương The Tulipomania
+<a target="_blank" href="https://www.gutenberg.org/ebooks/24518">Charles Mackay《Memoirs of Extraordinary Popular Delusions and the Madness of Crowds》 – Project Gutenberg</a> – chương The Tulipomania
 </cite>
 </details>
